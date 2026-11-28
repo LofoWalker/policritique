@@ -1,0 +1,426 @@
+{
+  "partyId": "les-republicains",
+  "coverage": "incomplete",
+  "coverageNote": "Recensement en cours, collecté par IA et en relecture communautaire : la liste peut être lacunaire.",
+  "updatedAt": "2026-11",
+  "records": [
+    {
+      "id": "sarkozy-2024-ecoutes",
+      "person": "Nicolas Sarkozy",
+      "partyId": "les-republicains",
+      "roleAtTime": "Ancien président de la République",
+      "category": "Probité",
+      "offence": "Corruption et trafic d'influence",
+      "penalty": "3 ans d'emprisonnement dont 1 an ferme sous bracelet électronique ; 3 ans d'inéligibilité",
+      "offenceShort": "Corruption et trafic d'influence",
+      "penaltyShort": "3 ans dont 1 ferme sous bracelet",
+      "decidedAt": "2024-12-18",
+      "procedure": "final",
+      "procedureNote": "Arrêt de la cour d'appel de Paris du 17 mai 2023 ; pourvoi rejeté par la Cour de cassation le 18 décembre 2024. Saisine de la CEDH annoncée par la défense (Public Sénat).",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Ancien président de la République ; « n'exerce aucune fonction élective » (20 minutes, 28 octobre 2026)",
+      "sources": [
+        {
+          "url": "https://www.leclubdesjuristes.com/en-bref/affaire-des-ecoutes-nicolas-sarkozy-definitivement-condamne-a-trois-ans-de-prison-dont-un-ferme-sous-bracelet-electronique-8502/",
+          "title": "Affaire des écoutes : Nicolas Sarkozy définitivement condamné à trois ans de prison dont un ferme sous bracelet électronique",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/societe/affaire-des-ecoutes-nicolas-sarkozy-condamne-definitivement-a-un-an-sous-bracelet-electronique-une-premiere-pour-un-ex-president",
+          "title": "Affaire des écoutes : Nicolas Sarkozy définitivement condamné à un an sous bracelet électronique, une première pour un ex-président",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.boursorama.com/actualite-economique/actualites/sarkozy-toujours-incontournable-a-droite-malgre-ses-deboires-judiciaires-dde89b5c023571d368ce6005dbe910ea",
+          "title": "Sarkozy, toujours incontournable à droite, malgré ses déboires judiciaires (AFP, 28 novembre 2026)",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.20min.ch/fr/story/france-sarkozy-le-parrain-discret-de-l-union-des-droites-103657615",
+          "title": "France : Sarkozy à la manœuvre pour unir la droite et le RN (20 minutes, 28 octobre 2026)",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Appartenance actuelle implicite : seule la dépêche AFP du 28 novembre 2026 (Boursorama) écrit « son parti Les Républicains » et le qualifie d'« ancien leader » ; 20 minutes (28 octobre 2026) écrit seulement qu'il « ne dirige plus Les Républicains ». Il n'aurait pas renouvelé son adhésion en 2022 (source non sauvegardée). Décision humaine : garder ou exclure.",
+        "appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/Nicolas_Sarkozy, modifiée le 2026-11-25) ; infobox : « LR (depuis 2015) ».",
+        "Faits : « pacte de corruption » noué en 2014 avec Gilbert Azibert (Public Sénat) ; rôle « ancien président » déduit de la date des faits, non écrit tel quel.",
+        "Qualification lue dans la presse ; texte de l'arrêt et communiqué de la Cour de cassation non lus.",
+        "Issue de la requête devant la CEDH non vérifiée."
+      ]
+    },
+    {
+      "id": "sarkozy-2025-bygmalion",
+      "person": "Nicolas Sarkozy",
+      "partyId": "les-republicains",
+      "roleAtTime": "Candidat à l'élection présidentielle de 2012",
+      "category": "Financement",
+      "offence": "Financement illégal de campagne électorale (campagne présidentielle de 2012)",
+      "penalty": "1 an d'emprisonnement dont 6 mois avec sursis (partie ferme aménagée)",
+      "offenceShort": "Financement illégal de campagne",
+      "penaltyShort": "1 an dont 6 mois avec sursis",
+      "decidedAt": "2025-11-26",
+      "procedure": "final",
+      "procedureNote": "Arrêt de la cour d'appel de Paris du 14 février 2024 ; pourvoi rejeté par la Cour de cassation le 26 novembre 2025 (pourvoi n° 24-82.486)",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Ancien président de la République ; « n'exerce aucune fonction élective » (20 minutes, 28 octobre 2026)",
+      "sources": [
+        {
+          "url": "https://www.leclubdesjuristes.com/en-bref/affaire-bygmalion-la-cour-de-cassation-rejette-le-pourvoi-de-nicolas-sarkozy-13123/",
+          "title": "Affaire Bygmalion : la Cour de cassation rejette le pourvoi de Nicolas Sarkozy",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lemondedudroit.fr/judiciaire/326-droit-penal/101842-affaire-bygmalion-nicolas-sarkozy-definitivement-condamne.html",
+          "title": "Affaire Bygmalion : Nicolas Sarkozy définitivement condamné",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.leclubdesjuristes.com/justice/affaire-bygmalion-une-nouvelle-condamnation-definitive-pour-nicolas-sarkozy-13139/",
+          "title": "Affaire Bygmalion : une nouvelle condamnation définitive pour Nicolas Sarkozy",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.boursorama.com/actualite-economique/actualites/sarkozy-toujours-incontournable-a-droite-malgre-ses-deboires-judiciaires-dde89b5c023571d368ce6005dbe910ea",
+          "title": "Sarkozy, toujours incontournable à droite, malgré ses déboires judiciaires (AFP, 28 novembre 2026)",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.20min.ch/fr/story/france-sarkozy-le-parrain-discret-de-l-union-des-droites-103657615",
+          "title": "France : Sarkozy à la manœuvre pour unir la droite et le RN (20 minutes, 28 octobre 2026)",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Appartenance actuelle implicite : seule la dépêche AFP du 28 novembre 2026 (Boursorama) écrit « son parti Les Républicains » et le qualifie d'« ancien leader » ; 20 minutes (28 octobre 2026) écrit seulement qu'il « ne dirige plus Les Républicains ». Il n'aurait pas renouvelé son adhésion en 2022 (source non sauvegardée). Décision humaine : garder ou exclure.",
+        "appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/Nicolas_Sarkozy, modifiée le 2026-11-25) ; infobox : « LR (depuis 2015) ».",
+        "Qualification lue dans la presse (« financement illégal de sa campagne présidentielle de 2012 ») ; texte de l'arrêt de la Cour de cassation non lu.",
+        "Aménagement de la partie ferme : d'après Club des Juristes (art. 132-19 du code pénal), non lu dans l'arrêt."
+      ]
+    },
+    {
+      "id": "sarkozy-2025-financement-libyen",
+      "person": "Nicolas Sarkozy",
+      "partyId": "les-republicains",
+      "roleAtTime": "Candidat à l'élection présidentielle",
+      "category": "Financement",
+      "offence": "Association de malfaiteurs",
+      "penalty": "5 ans d'emprisonnement ferme avec mandat de dépôt ; 100 000 € d'amende",
+      "offenceShort": "Association de malfaiteurs",
+      "penaltyShort": "5 ans ferme, 100 000 € d'amende",
+      "decidedAt": "2025-09-25",
+      "procedure": "appeal-pending",
+      "procedureNote": "Jugement du tribunal correctionnel de Paris du 25 septembre 2025 (relaxe pour corruption passive, détournement de fonds publics et financement illicite de campagne) ; procès en appel du 16 mars au 3 juin 2026 devant la cour d'appel de Paris, arrêt non lu.",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Ancien président de la République ; « n'exerce aucune fonction élective » (20 minutes, 28 octobre 2026)",
+      "sources": [
+        {
+          "url": "https://www.leclubdesjuristes.com/en-bref/financement-libyen-le-proces-en-appel-de-nicolas-sarkozy-souvre-ce-16-mars-14928/",
+          "title": "Financement libyen : le procès en appel de Nicolas Sarkozy s'ouvre ce 16 mars",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.boursorama.com/actualite-economique/actualites/sarkozy-toujours-incontournable-a-droite-malgre-ses-deboires-judiciaires-dde89b5c023571d368ce6005dbe910ea",
+          "title": "Sarkozy, toujours incontournable à droite, malgré ses déboires judiciaires (AFP, 28 novembre 2026)",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.20min.ch/fr/story/france-sarkozy-le-parrain-discret-de-l-union-des-droites-103657615",
+          "title": "France : Sarkozy à la manœuvre pour unir la droite et le RN (20 minutes, 28 octobre 2026)",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Appartenance actuelle implicite : seule la dépêche AFP du 28 novembre 2026 (Boursorama) écrit « son parti Les Républicains » et le qualifie d'« ancien leader » ; 20 minutes (28 octobre 2026) écrit seulement qu'il « ne dirige plus Les Républicains ». Il n'aurait pas renouvelé son adhésion en 2022 (source non sauvegardée). Décision humaine : garder ou exclure.",
+        "appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/Nicolas_Sarkozy, modifiée le 2026-11-25) ; infobox : « LR (depuis 2015) ».",
+        "Arrêt d'appel annoncé pour le 30 novembre 2026 selon le manifeste : non lu. Mettre à jour procedure, peine et date après cette date.",
+        "Année de la campagne : Club des Juristes écrit « campagne présidentielle de 2012 », Public Sénat (affaire des écoutes) écrit « 2007 ». roleAtTime laissé sans année.",
+        "Catégorie « Financement » choisie d'après le contexte de l'affaire ; la seule qualification retenue est l'association de malfaiteurs.",
+        "Seule source pour la condamnation : Club des Juristes (résumé) ; jugement non lu."
+      ]
+    },
+    {
+      "id": "fillon-2025-emplois-fictifs",
+      "person": "François Fillon",
+      "anActorId": "PA1310",
+      "partyId": "les-republicains",
+      "roleAtTime": "Député",
+      "category": "Probité",
+      "offence": "Détournement de fonds publics",
+      "penalty": "4 ans d'emprisonnement avec sursis ; 375 000 € d'amende ; 5 ans d'inéligibilité",
+      "offenceShort": "Détournement de fonds publics",
+      "penaltyShort": "4 ans avec sursis, 5 ans d'inéligibilité",
+      "decidedAt": "2025-06-17",
+      "procedure": "final",
+      "procedureNote": "Culpabilité définitive depuis l'arrêt de la Cour de cassation du 24 avril 2024 ; peines fixées par la cour d'appel de Paris sur renvoi le 17 juin 2025 ; désistement du pourvoi en cassation (AFP, 16 février 2026), qui « confère désormais à cette décision un caractère définitif » (Club des Juristes). Recours CEDH rejeté le 23 octobre 2025.",
+      "sources": [
+        {
+          "url": "https://www.leclubdesjuristes.com/en-bref/penelopegate-francois-fillon-se-desiste-de-son-pourvoi-en-cassation-14293/",
+          "title": "« Penelopegate » : François Fillon se désiste de son pourvoi en cassation",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-emplois-fictifs-francois-fillon-condamne-en-appel-a-quatre-ans-de-prison-avec-sursis-et-cinq-ans-dineligibilite",
+          "title": "Affaire des emplois fictifs : François Fillon condamné en appel à quatre ans de prison avec sursis et cinq ans d'inéligibilité",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.leclubdesjuristes.com/en-bref/affaire-fillon-lancien-premier-ministre-definitivement-juge-coupable-par-la-cour-de-cassation-un-nouveau-proces-aura-lieu-pour-les-peines-5793/",
+          "title": "Affaire Fillon : l'ancien Premier ministre définitivement jugé coupable par la Cour de cassation, un nouveau procès aura lieu pour les peines",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lemondedudroit.fr/judiciaire/326-droit-penal/101108-emplois-fictifs-la-cedh-rejette-le-recours-de-francois-fillon.html",
+          "title": "Emplois fictifs : la CEDH rejette le recours de François Fillon",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Fillon, modifiée le 2026-11-09) ; infobox : « LR (2015-2017 ; depuis 2022) ».",
+        "La dépêche AFP du 17 octobre 2026 (La Gazette France) le montre soutenant Bruno Retailleau, sans écrire qu'il est membre de LR.",
+        "Qualification : « détournement de fonds publics » (Club des Juristes, 2024) ; Le Monde du Droit écrit « détournement de fonds publics ou complicité et recel de ce délit » pour les trois prévenus. Texte des arrêts non lu.",
+        "roleAtTime « Député » déduit (emploi de son épouse comme assistante parlementaire, « ancien suppléant à l'Assemblée nationale ») ; non écrit tel quel.",
+        "Période des faits non écrite dans les pages lues : vérifier qu'ils ne relèvent pas seulement du RPR (avant novembre 2002).",
+        "anActorId PA1310 : homonyme unique (convictions:lookup), plus député depuis 2017."
+      ]
+    },
+    {
+      "id": "gueant-2019-primes-liquide",
+      "person": "Claude Guéant",
+      "partyId": "les-republicains",
+      "roleAtTime": "Directeur de cabinet du ministre de l'Intérieur",
+      "category": "Probité",
+      "offence": "Complicité de détournement de fonds publics et recel de ce délit",
+      "penalty": "2 ans d'emprisonnement dont 1 an avec sursis et mise à l'épreuve ; 75 000 € d'amende ; 5 ans d'interdiction d'exercer toute fonction publique",
+      "offenceShort": "Complicité de détournement de fonds publics",
+      "penaltyShort": "2 ans dont 1 ferme, 75 000 € d'amende",
+      "decidedAt": "2019-01-16",
+      "procedure": "final",
+      "procedureNote": "Arrêt de la cour d'appel de Paris du 23 janvier 2017 ; pourvoi rejeté par la Cour de cassation le 16 janvier 2019.",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Ancien ministre de l'Intérieur ; aucune fonction en cours mentionnée dans les pages lues",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/claude-gueant-definitivement-condamne-dans-l-affaire-des-primes-en-liquide-de-l",
+          "title": "Claude Guéant définitivement condamné dans l'affaire des primes en liquide de l'Intérieur",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.europe1.fr/politique/primes-en-liquide-de-beauvau-claude-gueant-definitivement-condamne-a-un-an-ferme-3839834",
+          "title": "Primes en liquide de Beauvau : Claude Guéant définitivement condamné à un an ferme",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/Claude_Gu%C3%A9ant, modifiée le 2026-09-23) ; infobox : « UMP (jusqu'en 2015) LR (depuis 2015) ».",
+        "Faits de 2002 à 2004 comme directeur de cabinet de Nicolas Sarkozy au ministère de l'Intérieur (haut fonctionnaire) : appartenance à l'UMP à cette date non écrite dans les pages lues.",
+        "Qualification lue dans Public Sénat (AFP) ; arrêt non lu.",
+        "stillInOffice : absence de fonction actuelle non confirmée par une source datée."
+      ]
+    },
+    {
+      "id": "tron-2021-viol",
+      "person": "Georges Tron",
+      "anActorId": "PA2843",
+      "partyId": "les-republicains",
+      "roleAtTime": "Maire de Draveil",
+      "category": "Violences",
+      "offence": "Viol et agression sexuelle en réunion",
+      "penalty": "5 ans d'emprisonnement dont 3 ans ferme",
+      "offenceShort": "Viol et agression sexuelle en réunion",
+      "penaltyShort": "5 ans dont 3 ferme",
+      "decidedAt": "2021-02-17",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamné en appel par la cour d'assises de Paris le 17 février 2021 (acquitté en première instance en 2018) ; issue du pourvoi en cassation non établie par une page de presse ou de juridiction sauvegardée.",
+      "sources": [
+        {
+          "url": "https://www.europe1.fr/societe/georges-tron-condamne-en-appel-a-cinq-ans-de-prison-dont-trois-ans-ferme-pour-viol-et-agression-sexuelle-4025999",
+          "title": "Georges Tron condamné en appel à cinq ans de prison, dont trois ans ferme, pour viol et agression sexuelle",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/Georges_Tron, modifiée le 2026-08-23) ; infobox : « UMP (2002-2015) LR (depuis 2015) ».",
+        "Wikipédia indique un pourvoi rejeté le 8 décembre 2021 (condamnation définitive) : non confirmé par une source sauvegardée. Sauvegarder une page de presse ou l'arrêt pour passer en « final ».",
+        "Une seule source (Europe 1 avec AFP) pour la condamnation.",
+        "Faits de novembre 2009 et janvier 2010 sur une collaboratrice de sa mairie de Draveil ; appartenance UMP à cette date seulement d'après Wikipédia.",
+        "anActorId PA2843 : homonyme unique (convictions:lookup), plus député depuis 2012."
+      ]
+    },
+    {
+      "id": "balkany-2020-fraude-fiscale",
+      "person": "Patrick Balkany",
+      "anActorId": "PA346",
+      "partyId": "les-republicains",
+      "roleAtTime": "Maire de Levallois-Perret",
+      "category": "Fraude fiscale",
+      "offence": "Fraude fiscale",
+      "penalty": "4 ans d'emprisonnement dont 1 an avec sursis ; 10 ans d'inéligibilité avec exécution provisoire ; 10 ans d'interdiction de gérer une société",
+      "offenceShort": "Fraude fiscale",
+      "penaltyShort": "4 ans dont 3 ferme, 10 ans d'inéligibilité",
+      "decidedAt": "2020-03-04",
+      "procedure": "final",
+      "procedureNote": "Arrêt de la cour d'appel de Paris du 4 mars 2020 ; « Cette décision est désormais définitive » (communiqué du parquet général de la cour d'appel de Paris, 28 mai 2020).",
+      "sources": [
+        {
+          "url": "https://www.cours-appel.justice.fr/sites/default/files/2020-05/2020%2005%2027%20CP%20Balkany%20-%20condamnation%20blanchiment_0.pdf",
+          "title": "Cour d'appel de Paris, communiqué de presse du 28 mai 2020 : condamnation en appel des époux Balkany pour blanchiment habituel de fraude fiscale",
+          "kind": "decision"
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/fraude-fiscale-patrick-et-isabelle-balkany-condamnes-en-appel-a-3-ans-ferme",
+          "title": "Fraude fiscale : Patrick et Isabelle Balkany condamnés en appel à 3 ans ferme, inéligibilité immédiate",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/fraude-fiscale-prison-ferme-et-bannissement-politique-pour-les-balkany-181073",
+          "title": "Fraude fiscale : prison ferme et bannissement politique pour les Balkany",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/Patrick_Balkany, modifiée le 2026-11-27) ; infobox : « UMP (2002-2014) LR (depuis 2015) ».",
+        "Public Sénat (4 mars 2020) le dit « maire LR de Levallois-Perret » au moment de l'arrêt.",
+        "Faits : ISF non payé de 2010 à 2015, impôt sur le revenu sous-évalué de 2009 à 2014 (Public Sénat).",
+        "anActorId PA346 : homonyme unique (convictions:lookup), plus député depuis 2017."
+      ]
+    },
+    {
+      "id": "balkany-2024-blanchiment",
+      "person": "Patrick Balkany",
+      "anActorId": "PA346",
+      "partyId": "les-republicains",
+      "roleAtTime": "Maire de Levallois-Perret",
+      "category": "Fraude fiscale",
+      "offence": "Blanchiment habituel de fraude fiscale, déclaration mensongère à la Haute autorité pour la transparence de la vie publique et prise illégale d'intérêt",
+      "penalty": "5 ans d'emprisonnement ; 100 000 € d'amende ; 10 ans d'inéligibilité et d'interdiction de gérer une entreprise avec exécution provisoire ; interdiction définitive d'exercer toute fonction dans un organisme gérant des fonds publics ; confiscations immobilières",
+      "offenceShort": "Blanchiment habituel de fraude fiscale",
+      "penaltyShort": "5 ans, 100 000 €, 10 ans d'inéligibilité",
+      "decidedAt": "2024-05-07",
+      "procedure": "final",
+      "procedureNote": "Jugement du tribunal correctionnel de Paris (octobre 2019) ; arrêt de la cour d'appel de Paris du 27 mai 2020 ; volet pénal « définitivement clos depuis l'arrêt de la Cour de cassation rendu le 7 mai 2024 », qui a confirmé les peines et annulé 400 000 € de dommages et intérêts (Club des Juristes).",
+      "sources": [
+        {
+          "url": "https://www.cours-appel.justice.fr/sites/default/files/2020-05/2020%2005%2027%20CP%20Balkany%20-%20condamnation%20blanchiment_0.pdf",
+          "title": "Cour d'appel de Paris, communiqué de presse du 28 mai 2020 : condamnation en appel des époux Balkany pour blanchiment habituel de fraude fiscale",
+          "kind": "decision"
+        },
+        {
+          "url": "https://www.leclubdesjuristes.com/en-bref/affaire-balkany-letat-renonce-a-demander-des-dommages-et-interets-13147/",
+          "title": "Affaire Balkany : l'État renonce à demander des dommages et intérêts",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.dalloz-actualite.fr/flash/seconde-condamnation-pour-patrick-balkany",
+          "title": "Seconde condamnation pour Patrick Balkany",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/Patrick_Balkany, modifiée le 2026-11-27) ; infobox : « UMP (2002-2014) LR (depuis 2015) ».",
+        "Caractère définitif et date du 7 mai 2024 lus seulement dans Club des Juristes (27 novembre 2025) ; arrêt de la Cour de cassation non lu.",
+        "Peines et qualifications reprises du communiqué de la cour d'appel (27 mai 2020) ; leur maintien intégral par la Cour de cassation n'est écrit que de façon résumée (« peines d'emprisonnement, amendes, inéligibilité et confiscations »).",
+        "Faits de 2007 à 2014 (communiqué de la cour d'appel). Volet civil devant la cour d'appel, décision annoncée le 21 janvier 2026 : non lue.",
+        "anActorId PA346 : homonyme unique (convictions:lookup), plus député depuis 2017."
+      ]
+    },
+    {
+      "id": "cesari-2025-bygmalion",
+      "person": "Éric Cesari",
+      "partyId": "les-republicains",
+      "roleAtTime": "Directeur de l'UMP",
+      "category": "Financement",
+      "offence": "Complicité d'escroquerie, abus de confiance et complicité de financement illégal de campagne",
+      "penalty": "2 ans d'emprisonnement dont 18 mois avec sursis ; 5 ans d'inéligibilité",
+      "offenceShort": "Complicité de financement illégal",
+      "penaltyShort": "2 ans dont 18 mois avec sursis",
+      "decidedAt": "2025-11-26",
+      "procedure": "final",
+      "procedureNote": "Arrêt de la cour d'appel de Paris du 14 février 2024 ; pourvoi rejeté par la Cour de cassation le 26 novembre 2025 (pourvoi n° 24-82.486).",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Ancien directeur de l'UMP ; a perdu ses mandats après la condamnation (Wikipédia, d'après Le Parisien du 15 décembre 2025)",
+      "sources": [
+        {
+          "url": "https://www.lemondedudroit.fr/judiciaire/326-droit-penal/101842-affaire-bygmalion-nicolas-sarkozy-definitivement-condamne.html",
+          "title": "Affaire Bygmalion : Nicolas Sarkozy définitivement condamné",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.rtbf.be/article/affaire-bygmalion-la-condamnation-de-sarkozy-confirmee-sa-deuxieme-definitive-11637952",
+          "title": "Affaire Bygmalion : la condamnation de Sarkozy confirmée, sa deuxième définitive",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/affaire-bygmalion-vers-une-nouvelle-condamnation-definitive-pour-nicolas-sarkozy",
+          "title": "Affaire Bygmalion : vers une nouvelle condamnation définitive pour Nicolas Sarkozy",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/%C3%89ric_Cesari, modifiée le 2025-12-15) ; infobox : « UMP , LR », sans dates ni date de fin.",
+        "Qualification et peine lues dans Le Monde du Droit (résumé, article réservé aux abonnés) ; arrêts non lus.",
+        "Rôle : « directeurs de l'UMP » (Le Monde du Droit), « ex-cadres de l'UMP » (RTBF, Public Sénat) ; Wikipédia écrit « directeur général ».",
+        "stillInOffice : perte des mandats seulement d'après un titre de référence Wikipédia (Le Parisien, 15 décembre 2025, non sauvegardé)."
+      ]
+    },
+    {
+      "id": "cochet-2024-detournement-fonds-publics",
+      "person": "Philippe Cochet",
+      "anActorId": "PA267775",
+      "partyId": "les-republicains",
+      "roleAtTime": "Député du Rhône",
+      "category": "Probité",
+      "offence": "Détournement de fonds publics",
+      "penalty": "3 ans d'emprisonnement dont 1 an ferme ; 5 ans d'inéligibilité avec exécution provisoire",
+      "offenceShort": "Détournement de fonds publics",
+      "penaltyShort": "3 ans dont 1 ferme, 5 ans d'inéligibilité",
+      "decidedAt": "2024-12-11",
+      "procedure": "appeal-pending",
+      "procedureNote": "Jugement du tribunal correctionnel de Paris (11e chambre) du 11 décembre 2024 ; appel annoncé par l'intéressé le jour même (Lyon Capitale, LyonMag). Issue de l'appel non établie.",
+      "sources": [
+        {
+          "url": "https://www.lyoncapitale.fr/actualite/metropole-de-lyon-condamne-pour-detournements-de-fonds-publics-philippe-cochet-fait-appel",
+          "title": "Métropole de Lyon : condamné pour détournements de fonds publics, Philippe Cochet fait appel",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lyonmag.com/article/139964/condamne-philippe-cochet-fait-appel-et-ses-adieux-a-caluire",
+          "title": "Condamné, Philippe Cochet fait appel (et ses adieux à Caluire)",
+          "kind": "press"
+        },
+        {
+          "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/apres-la-fin-mouvementee-de-l-ere-philippe-cochet-en-2025-ce-bastion-de-la-droite-republicaine-pourrait-il-tomber-3290700.html",
+          "title": "Après la fin mouvementée de l'ère Philippe Cochet en 2025, ce bastion de la droite républicaine pourrait-il tomber ? (France 3 Régions, 30 janvier 2026)",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Appartenance actuelle : « Philippe Cochet (LR) » (France 3 Régions, 30 janvier 2026, 10 mois) ; Wikipédia (https://fr.wikipedia.org/wiki/Philippe_Cochet, modifiée le 2026-11-23) le dit « membre des Républicains ».",
+        "Statut contradictoire : France 3 (30 janvier 2026) écrit « condamnation pénale définitive » ; Lyon Capitale, LyonMag et Wikipédia indiquent un appel. Ni arrêt d'appel ni désistement sauvegardé : laissé en appeal-pending.",
+        "Commentaire de lecteur LyonMag : « Le Parquet a fait appel » ; non confirmé.",
+        "Faits : emploi de son épouse comme assistante parlementaire lorsqu'il était député du Rhône (LyonMag) ; période non écrite.",
+        "A quitté la mairie de Caluire-et-Cuire en juillet 2025 (France 3, LyonMag). anActorId PA267775 : homonyme unique (convictions:lookup), plus député depuis 2017."
+      ]
+    }
+  ]
+}

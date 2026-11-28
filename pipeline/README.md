@@ -76,8 +76,9 @@ de construction est donc fait dans le workflow de mise à jour lui-même, pas pa
 
 ## Condamnations
 
-Contrairement aux votes, **rien n'est automatisé ni publié sans vérification** : une condamnation
-nomme une personne.
+Une condamnation nomme une personne. Les entrées collectées par IA sont publiées avec la mention
+« Non relu par un humain » et leurs points à vérifier (`reviewNotes`) ; la relecture communautaire
+remplace `verifiedBy: "[à valider]"` par le nom du relecteur.
 
 | Étape      | Commande                                               | Rôle                                                                                                                                                                                        |
 | ---------- | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -90,7 +91,9 @@ Règles imposées par `pipeline/convictions/schema.ts` :
 - au moins une **source** par cas ; une condamnation **définitive** exige une décision de justice
   ou deux médias distincts ;
 - décision datée **à partir de 2002** ;
-- `partyId` = parti **au moment des faits** ;
+- `partyId` = parti dont la personne est **membre aujourd'hui**, même si les faits sont antérieurs à son adhésion ;
+  une source de moins de 12 mois doit établir cette appartenance (date dans `verifiedAt`) ; à défaut de presse,
+  une page Wikipédia modifiée depuis moins de 12 mois est acceptée, signalée dans les notes de relecture ;
 - `procedure` : `final` (seule comptée) ou non définitive, affichée à part avec son statut et la mention
   de présomption d'innocence : `first-instance`, `appeal-court`, `appeal-pending`, `cassation-pending`.
   Une décision non définitive exige au moins une source ; `procedureNote` précise le statut connu

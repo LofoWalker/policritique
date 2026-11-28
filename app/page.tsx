@@ -1,5 +1,6 @@
 import { getParties } from "@/lib/api";
 import { PartyCard } from "@/components/party-card";
+import { PartyCarousel } from "@/components/party-carousel";
 
 export default async function HomePage() {
   const parties = await getParties();
@@ -20,18 +21,16 @@ export default async function HomePage() {
 
       <section className="flex flex-col gap-5">
         <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
-          <h2 className="font-display text-[26px] font-bold">
-            Les trois premiers partis
-          </h2>
+          <h2 className="font-display text-[26px] font-bold">Les partis</h2>
           <span className="text-sm text-muted">
-            Les autres partis seront ajoutés ensuite.
+            {parties.length} partis, de gauche à droite
           </span>
         </div>
-        <div className="grid grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-5">
+        <PartyCarousel>
           {parties.map((party) => (
             <PartyCard key={party.id} party={party} />
           ))}
-        </div>
+        </PartyCarousel>
       </section>
 
       <section className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-5 border-t border-line pt-10">

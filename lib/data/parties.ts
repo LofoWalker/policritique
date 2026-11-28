@@ -16,7 +16,7 @@ export const PARTIES: PartyBase[] = [
     name: "Renaissance",
     role: "majority",
     logo: "/logos/renaissance.svg",
-    spectrumRank: 2,
+    spectrumRank: 4,
     // Gabriel Attal a annoncé sa candidature le 22 mai 2026 (AFP, LCP, Europe 1) ; aucun
     // programme complet publié à la date de vérification (octobre 2026).
     candidate: "Gabriel Attal",
@@ -27,11 +27,12 @@ export const PARTIES: PartyBase[] = [
     name: "Rassemblement national",
     role: "opposition",
     logo: "/logos/rassemblement-national.svg",
-    spectrumRank: 3,
+    spectrumRank: 7,
     candidate: null,
     program: {
       status: "published",
-      publishedAt: "[date]",
+      publishedAt: "24 juin 2024 (législatives)",
+      url: "https://rassemblementnational.fr/documents/202406-programme.pdf",
       analysis: "available",
     },
   },
@@ -50,6 +51,57 @@ export const PARTIES: PartyBase[] = [
       url: "https://melenchon2027.fr/programme/decouvrir/",
       analysis: "available",
     },
+  },
+  {
+    id: "les-ecologistes",
+    name: "Les Écologistes",
+    role: "opposition",
+    logo: "/logos/les-ecologistes.svg",
+    spectrumRank: 2,
+    // Candidature de Marine Tondelier soumise au vote des militants le 13 décembre 2026.
+    candidate: null,
+    program: {
+      status: "published",
+      publishedAt: "juillet 2026",
+      url: "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      analysis: "available",
+    },
+  },
+  {
+    id: "parti-socialiste",
+    name: "PS – Place publique",
+    role: "opposition",
+    logo: "/logos/parti-socialiste.svg",
+    spectrumRank: 3,
+    // Raphaël Glucksmann (Place publique) a remporté la primaire du PS et alliés le 11 octobre 2026 (LCP).
+    // Aucun programme complet publié (novembre 2026) ; meeting de lancement annoncé le 6 décembre 2026.
+    candidate: "Raphaël Glucksmann",
+    program: { status: "unpublished", lastCheckedAt: "novembre 2026" },
+  },
+  {
+    id: "horizons",
+    name: "Horizons",
+    role: "majority",
+    logo: "/logos/horizons.svg",
+    spectrumRank: 5,
+    candidate: "Édouard Philippe",
+    // « Croire en nous », volume 1 (18 novembre 2026) ; volume 2 annoncé pour janvier 2027.
+    program: {
+      status: "published",
+      publishedAt: "18 novembre 2026 (volume 1)",
+      url: "https://edouardphilippe.fr/programme",
+      analysis: "available",
+    },
+  },
+  {
+    id: "les-republicains",
+    name: "Les Républicains",
+    role: "majority",
+    logo: "/logos/les-republicains.svg",
+    spectrumRank: 6,
+    // Bruno Retailleau désigné par les adhérents (novembre 2026).
+    candidate: "Bruno Retailleau",
+    program: { status: "unpublished", lastCheckedAt: "novembre 2026" },
   },
 ];
 

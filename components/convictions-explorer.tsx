@@ -194,6 +194,11 @@ function ConvictionCard({ conviction: c }: { conviction: Conviction }) {
             </span>
           </Tooltip>
           <span className="text-xs text-muted">{c.decidedAt}</span>
+          {!c.reviewed && (
+            <span className="rounded-full bg-[#EEF0F4] px-2.5 py-0.5 text-xs font-semibold text-[#3A4357]">
+              Non relu par un humain
+            </span>
+          )}
         </div>
       </header>
 
@@ -266,7 +271,19 @@ function ConvictionCard({ conviction: c }: { conviction: Conviction }) {
               </a>
             ))}
           </div>
-          <p className="text-xs text-muted">Vérifié en {c.verifiedAt}</p>
+          {c.reviewNotes && c.reviewNotes.length > 0 && (
+            <div className="flex flex-col gap-1">
+              <span className="font-semibold">Points à vérifier</span>
+              <ul className="list-disc pl-5">
+                {c.reviewNotes.map((note) => (
+                  <li key={note}>{note}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+          <p className="text-xs text-muted">
+            {c.reviewed ? "Vérifié" : "Collecté par IA"} en {c.verifiedAt}
+          </p>
         </div>
       </details>
     </article>

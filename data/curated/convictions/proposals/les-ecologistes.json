@@ -1,0 +1,125 @@
+{
+  "_readme": "PROPOSITIONS À RELIRE. Ce dossier n'est PAS lu par le build : rien ici n'est publié. Pour publier une entrée : vérifier chaque information dans les sources, remplacer verifiedBy par votre nom, corriger si besoin, puis la copier dans data/curated/convictions/les-ecologistes.json. Les sources ci-dessous sont celles qui ont servi à la recherche ; les cases « à confirmer » n'ont pas pu l'être. Règle de rattachement : partyId est le parti dont la personne est membre AUJOURD'HUI ; une page de presse de moins de 12 mois doit l'établir. Exception : à défaut de page de presse, une page Wikipédia en français modifiée il y a moins de 12 mois peut établir l'appartenance actuelle ; elle n'entre jamais dans « sources » et l'entrée porte alors une note de relecture « appartenance actuelle établie seulement par Wikipédia ». Une personne qui a quitté le parti, en a été exclue ou est décédée est rangée dans « excluded ». Hors cette exception, les pages Wikipédia servent de pistes seulement, jamais de sources. Une relaxe n'est pas une condamnation : seule la décision de condamnation est saisie.",
+  "proposals": [
+    {
+      "id": "piolle-2023-favoritisme",
+      "person": "Éric Piolle",
+      "wikidataId": "Q16007948",
+      "partyId": "les-ecologistes",
+      "roleAtTime": "Maire de Grenoble",
+      "category": "Probité",
+      "offence": "Favoritisme",
+      "penalty": "8 000 € d'amende avec sursis",
+      "offenceShort": "Favoritisme",
+      "penaltyShort": "8 000 € d'amende avec sursis",
+      "decidedAt": "2023-09-06",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamné par la chambre correctionnelle de la cour d'appel de Grenoble après une relaxe en première instance (tribunal correctionnel de Valence, 2022) ; absence de pourvoi en cassation non établie par une source enregistrée",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Ne s'est pas représenté aux municipales de 2026 (Public Sénat, 23/02/2026) ; présenté comme « ex-maire écologiste de Grenoble » (LCP, 29/07/2026)",
+      "sources": [
+        {
+          "url": "https://www.lyoncapitale.fr/regions/aura/isere/affaire-de-la-fete-des-thuiles-le-maire-de-grenoble-condamne-a-8-000-euros-d-amende",
+          "title": "Affaire de la fête des Thuiles : le maire de Grenoble condamné à 8 000 euros d'amende",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lyonmag.com/article/132692/eric-piolle-condamne-la-droite-reclame-sa-demission",
+          "title": "Eric Piolle condamné : la droite réclame sa démission",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/municipales-2026-a-grenoble-une-gauche-desunie-pour-garder-la-mairie",
+          "title": "Municipales 2026 : à Grenoble, une gauche désunie pour garder la mairie",
+          "kind": "press"
+        },
+        {
+          "url": "https://lcp.fr/actualites/barbara-butch-l-ex-maire-ecologiste-de-grenoble-demande-a-jean-luc-melenchon-de-prendre",
+          "title": "Barbara Butch : l'ex-maire écologiste de Grenoble demande à Jean-Luc Mélenchon de prendre...",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/%C3%89ric_Piolle, modifiée le 29 octobre 2026) : infobox « Parti politique EELV/LE », catégorie « Maire membre des Écologistes ». Aucune page de presse de moins de 12 mois n'énonce son appartenance ; suspendu puis retiré du poste de porte-parole des Écologistes (Place Gre'net, 18/09/2026), sans mention de sortie du parti.",
+        "Caractère définitif non établi : Wikipédia écrit « L'édile ne se pourvoit pas en cassation » (réf. Le Dauphiné, non enregistré) ; le communiqué de la ville cité en recherche renvoie une 404. Passer en « final » seulement avec une source lue.",
+        "Qualification exacte retenue par la cour non lue (la presse écrit « pour favoritisme ») : vérifier l'intitulé du délit (atteinte à la liberté d'accès et à l'égalité des candidats dans les marchés publics).",
+        "Titre de la source LCP reconstitué à partir de l'URL et du manifeste : relire le titre exact.",
+        "Wikidata Q16007948 relevé sur la page Wikipédia (piste)."
+      ]
+    },
+    {
+      "id": "onesta-2006-destruction-mais-ogm",
+      "person": "Gérard Onesta",
+      "wikidataId": "Q1351147",
+      "partyId": "les-ecologistes",
+      "roleAtTime": "Député européen",
+      "category": "Autre",
+      "offence": "Participation à la destruction d'un champ de maïs génétiquement modifié",
+      "penalty": "3 mois de prison avec sursis et 100 000 € d'amende",
+      "offenceShort": "Destruction d'un champ de maïs OGM",
+      "penaltyShort": "3 mois avec sursis, 100 000 € d'amende",
+      "decidedAt": "2006-11",
+      "procedure": "cassation-pending",
+      "procedureNote": "Condamné par la chambre des appels correctionnels de Toulouse ; affaire « devant la Cour de cassation » au 15/11/2006 (Acteurs Publics), issue du pourvoi non trouvée",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Mandat de député européen terminé en 2009 selon Wikipédia (piste, non source)",
+      "sources": [
+        {
+          "url": "https://acteurspublics.fr/articles/immunite-le-parlement-soutient-gerard-onesta/",
+          "title": "Immunité : le Parlement soutient Gérard ONESTA",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/G%C3%A9rard_Onesta, modifiée le 31 mars 2026) : « membre d'Europe Écologie Les Verts (EELV) », infobox « EELV (depuis 2010) », catégorie « Personnalité des Écologistes ». Aucune page de presse de moins de 12 mois.",
+        "decidedAt = mois de l'article (15/11/2006) : la date de l'arrêt de Toulouse n'est pas donnée par la source ; à corriger.",
+        "Qualification exacte non lue : la source décrit les faits (« avoir participé à la destruction d'un champ de maïs génétiquement modifié »), pas l'intitulé du délit retenu.",
+        "Issue du pourvoi en cassation (décision attendue « début 2007 ») non trouvée : statut à mettre à jour.",
+        "Une seule source de presse ; rôle « Député européen » déduit du soutien du Parlement européen décrit par l'article et de Wikipédia (député européen 1999-2009).",
+        "Wikidata Q1351147 relevé sur la page Wikipédia (piste)."
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "person": "Hassen Hammou",
+      "reason": "current membership not established (suspended 2025-10) — Deux condamnations rapportées par Reporterre (09/01/2026) : corruption de mineur (16/12/2025, appel formé) et usurpation d'identité (08/01/2026, première instance). franceinfo (16/10/2025, plus de 12 mois) le dit suspendu ; Reporterre le présente comme « ex-chef de file ». Sa sortie du parti n'apparaît que dans un extrait de recherche non enregistré. Repassé le 2026-11-28 avec la règle Wikipédia : aucune page Wikipédia enregistrée pour cette personne."
+    },
+    {
+      "person": "Patrick Chaimovitch",
+      "reason": "current membership not established — Condamné le 06/07/2021 par le tribunal de Nanterre à 3 000 € d'amende pour « injures publiques envers un dépositaire de l'autorité publique » (VL Média, Euronews), alors « maire EELV » de Colombes ; caractère définitif non lu. Reporterre (22/03/2026) le dit « candidat écologiste », « à la tête d'une union de la gauche (Les Écologistes, PS, LFI) » : cela décrit une liste multipartite, pas son adhésion. Aucune page de moins de 12 mois n'énonce son appartenance actuelle aux Écologistes. Repassé le 2026-11-28 avec la règle Wikipédia : aucune page Wikipédia enregistrée pour cette personne."
+    },
+    {
+      "person": "Aurélien Taché",
+      "reason": "left the party — Datan (page actuelle) : siège au groupe La France insoumise - NFP et rattaché financièrement à La France insoumise. Piste d'amende (2022) non lue."
+    },
+    {
+      "person": "Stéphane Pocrain",
+      "reason": "left the party — Condamnation pour violences (2 mois avec sursis, Morandini 25/01/2008) ; adhésion au PS en 2007 selon Wikipédia (piste) et écarté d'EELV pour comportement inapproprié selon Reporterre (14/09/2020)."
+    },
+    {
+      "person": "Noël Mamère",
+      "reason": "left the party — A quitté EELV (La Libre, 25/09/2013). Aucune page lue sur l'issue de ses poursuites dans l'affaire du maïs OGM."
+    },
+    {
+      "person": "Denis Baupin",
+      "reason": "left the party — A démissionné d'EELV (Reporterre, 18/04/2016). Aucune condamnation pénale de l'intéressé lue ; Wikipédia (piste) cite une condamnation civile pour procédure abusive (19/04/2019)."
+    },
+    {
+      "person": "Jean-Vincent Placé",
+      "reason": "left the party — Avait démissionné d'EELV avant 2018 selon Public Sénat (10/04/2018). Condamnations (diffamation 2012, violences 2018) vues seulement sur Wikipédia ou en recherche, non lues dans une page de presse."
+    },
+    {
+      "person": "Karim Zéribi",
+      "reason": "left the party — Condamnation pour abus de confiance et abus de biens sociaux (Marseille 2020, aggravée en appel à Aix-en-Provence 17/11/2021) vue seulement sur Wikipédia (piste) ; Wikipédia limite son passage à EELV aux années 2010. Ozap (26/08/2025) ne donne aucune information de parti."
+    },
+    {
+      "person": "Liste Poligraph du parti",
+      "reason": "Page bloquée par une vérification Vercel, rien enregistré : autres cas non recensés."
+    }
+  ]
+}

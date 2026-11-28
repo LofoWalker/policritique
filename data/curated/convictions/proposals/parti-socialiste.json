@@ -1,0 +1,104 @@
+{
+  "_readme": "PROPOSITIONS À RELIRE. Ce dossier n'est PAS lu par le build : rien ici n'est publié. Pour publier une entrée : vérifier chaque information dans les sources, remplacer verifiedBy par votre nom, corriger si besoin, puis la copier dans data/curated/convictions/parti-socialiste.json. Les sources ci-dessous sont celles qui ont servi à la recherche ; les cases « à confirmer » n'ont pas pu l'être. Le parti retenu est celui auquel la personne appartient AUJOURD'HUI (Parti socialiste ou Place publique), établi par une page de presse de moins de 12 mois. Exception : à défaut de page de presse, une page Wikipédia en français modifiée il y a moins de 12 mois peut établir l'appartenance actuelle ; elle n'entre jamais dans « sources » et l'entrée porte alors une note de relecture « appartenance actuelle établie seulement par Wikipédia ». Une personne qui a quitté le parti, en a été exclue ou est décédée figure dans « excluded ».",
+  "proposals": [
+    {
+      "id": "urvoas-2019-violation-secret-professionnel",
+      "person": "Jean-Jacques Urvoas",
+      "partyId": "parti-socialiste",
+      "roleAtTime": "Garde des Sceaux, ministre de la Justice",
+      "category": "Autre",
+      "offence": "Violation du secret professionnel",
+      "penalty": "1 mois de prison avec sursis et 5 000 € d'amende",
+      "offenceShort": "Violation du secret professionnel",
+      "penaltyShort": "1 mois avec sursis, 5 000 € d'amende",
+      "decidedAt": "2019-09-30",
+      "procedure": "first-instance",
+      "procedureNote": "Décision de la Cour de justice de la République, non susceptible d'appel ; pourvoi en cassation possible dans les cinq jours (Public Sénat, 30/09/2019). Absence de pourvoi non confirmée par une source.",
+      "stillInOffice": false,
+      "stillInOfficeNote": "« L'ancien garde des Sceaux » (Public Sénat, 2019) ; aucun mandat actuel établi par les fichiers bruts.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/violation-du-secret-l-ex-garde-des-sceaux-urvoas-condamne-a-un-mois-de-prison-avec",
+          "title": "« Violation du secret » : l'ex-garde des Sceaux Urvoas condamné à un mois de prison avec sursis",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.leclubdesjuristes.com/archives-cdj/condamnation-de-lancien-garde-des-sceaux-jean-jacques-urvoas-la-cour-de-justice-de-la-republique-choisit-une-peine-symbolique-2556/",
+          "title": "Condamnation de l'ancien garde des Sceaux, Jean-Jacques Urvoas : la Cour de justice de la République choisit une peine symbolique",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/Jean-Jacques_Urvoas, modifiée le 2026-11-12) : « Membre du Parti socialiste (PS) », infobox « Parti politique : PS ». Aucune page de presse de moins de 12 mois.",
+        "Caractère définitif non établi : Public Sénat indique un délai de cinq jours pour un pourvoi en cassation ; aucune page lue sur un pourvoi ou son issue. Passer en « final » seulement sur source.",
+        "« procedure » = first-instance faute de valeur dédiée : la CJR juge en premier et dernier ressort (pas d'appel).",
+        "Catégorie « Autre » choisie car la violation du secret professionnel n'est pas une atteinte à la probité au sens du Code pénal : à confirmer.",
+        "« roleAtTime » : les faits (transmission à Thierry Solère d'éléments d'une enquête, 2017) ont été commis comme garde des Sceaux selon Public Sénat et le Club des juristes."
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "person": "Jérôme Cahuzac",
+      "reason": "A quitté le parti : exclu du PS en 2013. Condamné en appel le 15 mai 2018 (cour d'appel de Paris) pour fraude fiscale et blanchiment ; aucune page de moins de 12 mois sur son appartenance actuelle."
+    },
+    {
+      "person": "Jean-Noël Guérini",
+      "reason": "A quitté le parti en 2014 (Public Sénat le désigne « ex-PS »). Condamné en appel le 30 mars 2022 (cour d'appel d'Aix-en-Provence) pour prise illégale d'intérêts."
+    },
+    {
+      "person": "Philippe Kaltenbach",
+      "reason": "Appartenance actuelle non établie et condamnation saisie annulée. Wikipédia (modifiée le 2026-11-26) le dit « homme politique socialiste », infobox « Parti socialiste », sans dire qu'il est membre aujourd'hui ; Public Sénat (30/06/2017) le dit « suspendu du PS ». La seule page enregistrée (Public Sénat, arrêt de la cour d'appel de Versailles du 30/06/2017, corruption passive) porte sur un arrêt cassé selon Wikipédia ; la nouvelle condamnation (cour d'appel de Versailles, 18/10/2019) n'est vue que sur Wikipédia. À rouvrir avec une page de presse ou de juridiction sur l'arrêt de 2019 et une page établissant l'appartenance actuelle."
+    },
+    {
+      "person": "Jean-Christophe Cambadélis",
+      "reason": "Aucune condamnation appuyée sur une page enregistrée : condamnation de 2025 sans page de presse ni de juridiction ; condamnation MNEF de 2006 vue seulement dans des extraits de recherche. Wikipédia (modifiée le 2026-10-06) le donne PS, ce qui ne suffit pas sans page sur la condamnation."
+    },
+    {
+      "person": "Jean-Paul Huchon",
+      "reason": "Décédé : mort annoncée le 23 octobre 2026 (LCP, Région Île-de-France). Condamnation de 2007 vue seulement sur un blog."
+    },
+    {
+      "person": "Julien Dray",
+      "reason": "A quitté le parti : plus membre du PS depuis 2018 selon Wikipédia, qui cite Mediapart (17 juin 2026) ; la page Mediapart n'est pas enregistrée. Aucune condamnation pénale trouvée."
+    },
+    {
+      "person": "Gérard Dalongeville",
+      "reason": "A quitté le parti : exclu du PS en 2009 (Wikipédia ; Public Sénat le désigne « divers gauche »)."
+    },
+    {
+      "person": "Jean-Pierre Kucheida",
+      "reason": "A quitté le parti : exclu du PS le 29 mai 2012 (Wikipédia). Non recherché."
+    },
+    {
+      "person": "Olivier Dussopt",
+      "reason": "A quitté le parti : Renaissance (Acteurs publics, 2024). Condamnation en appel du 7 février 2025 annulée par la Cour de cassation (L'Informé, 16 juin 2026)."
+    },
+    {
+      "person": "Stéphane Trompille",
+      "reason": "A quitté le parti : LREM/Renaissance depuis 2016 (Wikipédia). Décision prud'homale, non pénale ; aucune page lue."
+    },
+    {
+      "person": "M'jid El Guerrab",
+      "reason": "A quitté le parti : Mouvement radical depuis 2018 (Wikipédia). Aucune page sur la condamnation lue."
+    },
+    {
+      "person": "Aurélien Taché",
+      "reason": "A quitté le parti : député La France insoumise - NFP (Datan). Décision prud'homale, non pénale ; aucune page lue."
+    },
+    {
+      "person": "Jean-Louis Fousseret",
+      "reason": "A quitté le parti : « l'ancien socialiste puis macroniste » (Keystone-ATS/bluewin, 9 juillet 2026). Condamné en appel le 9 juillet 2026 pour prise illégale d'intérêt (10 000 € d'amende avec sursis, 2 ans d'inéligibilité)."
+    },
+    {
+      "person": "Eugène Binaisse",
+      "reason": "Appartenance actuelle non établie : aucune page fr.wikipedia ni page de presse sur son parti ; Public Sénat le présente comme « divers gauche »."
+    },
+    {
+      "person": "Georges Frêche, Dominique Strauss-Kahn",
+      "reason": "Manifeste « unconfirmed » : non recherchés ; aucune page lue."
+    }
+  ]
+}

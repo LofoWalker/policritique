@@ -10,6 +10,10 @@ export const PARTY_IDS = [
   "renaissance",
   "rassemblement-national",
   "la-france-insoumise",
+  "les-ecologistes",
+  "parti-socialiste",
+  "horizons",
+  "les-republicains",
 ] as const;
 
 export const CATEGORIES = [
@@ -40,7 +44,7 @@ export const ConvictionRecordSchema = z
       .string()
       .regex(/^Q\d+$/)
       .optional(),
-    /** Parti au moment des FAITS (pas le parti actuel). */
+    /** Parti dont la personne est membre aujourd'hui (pas celui au moment des faits). */
     partyId: z.enum(PARTY_IDS),
     roleAtTime: z.string().min(3),
     category: z.enum(CATEGORIES),
@@ -80,6 +84,8 @@ export const ConvictionRecordSchema = z
     sources: z.array(SourceSchema).min(1),
     verifiedAt: isoDate,
     verifiedBy: z.string().min(2),
+    /** Points que la relecture humaine doit encore vérifier (affichés sur le site). */
+    reviewNotes: z.array(z.string().min(3)).optional(),
   })
   .superRefine((r, ctx) => {
     if (

@@ -1,0 +1,135 @@
+{
+  "_readme": "PROPOSITIONS À RELIRE. Ce dossier n'est PAS lu par le build : rien ici n'est publié. Pour publier une entrée : vérifier chaque information dans les sources, remplacer verifiedBy par votre nom, corriger si besoin, puis la copier dans data/curated/convictions/horizons.json. Les sources ci-dessous sont celles qui ont servi à la recherche ; les cases « à confirmer » n'ont pas pu l'être. partyId désigne le parti dont la personne est membre aujourd'hui (attesté par une page de moins de 12 mois) ; les faits peuvent être antérieurs à son adhésion à Horizons. Les personnes qui ont quitté le parti, en ont été exclues ou sont décédées figurent dans « excluded ».",
+  "proposals": [
+    {
+      "id": "degallaix-2026-prise-illegale-interets",
+      "person": "Laurent Degallaix",
+      "partyId": "horizons",
+      "roleAtTime": "Maire de Valenciennes",
+      "category": "Probité",
+      "offence": "Prise illégale d'intérêts et subornation de témoin",
+      "penalty": "2 ans de prison avec sursis, 20 000 € d'amende et 5 ans d'inéligibilité à effet immédiat",
+      "offenceShort": "Prise illégale d'intérêts, subornation",
+      "penaltyShort": "2 ans avec sursis, 5 ans inéligible",
+      "decidedAt": "2026-04-30",
+      "procedure": "appeal-pending",
+      "procedureNote": "Jugement de première instance ; appel formé selon Politis, l'inéligibilité s'applique malgré l'appel",
+      "stillInOffice": false,
+      "stillInOfficeNote": "A dû quitter la mairie de Valenciennes après sa condamnation, l'inéligibilité ayant un effet immédiat (Politis, 6 mai 2026)",
+      "sources": [
+        {
+          "url": "https://www.politis.fr/articles/2026/05/valenciennes-a-peine-reelu-le-maire-aussitot-condamne/",
+          "title": "Valenciennes : à peine réélu, le maire aussitôt condamné",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Source unique recevable : Politis (6 mai 2026), qui le dit « cadre du mouvement Horizons ». Les deux articles info.fr du manifeste sont écrits par une IA et ne sont pas retenus comme sources.",
+        "Date de la décision (30 avril 2026) et juridiction (tribunal correctionnel de Lille) : seuls les articles info.fr les donnent ; Politis ne date pas le jugement. À confirmer.",
+        "Qualification : Politis écrit « subordination de témoin » ; « subornation de témoin » (terme juridique) vient d'info.fr. Libellé exact du jugement non lu.",
+        "Dates des faits non établies (« plusieurs années » selon info.fr, citant Anadolu) ; roleAtTime « Maire de Valenciennes » supposé, à confirmer.",
+        "Appartenance à Horizons aujourd'hui : dernière page recevable du 6 mai 2026 ; vérifier qu'il n'a pas quitté le parti depuis sa démission d'office (juillet 2026 selon info.fr).",
+        "Issue de l'appel pénal non connue."
+      ]
+    },
+    {
+      "id": "brosse-2025-violences-harcelement",
+      "person": "Laurent Brosse",
+      "partyId": "horizons",
+      "roleAtTime": "Maire de Conflans-Sainte-Honorine",
+      "category": "Violences",
+      "offence": "Tentative d'agression sexuelle, violences et harcèlement sur son ancienne compagne",
+      "penalty": "10 mois de prison avec sursis, assortis de deux ans de sursis probatoire ; pas d'inéligibilité en appel (5 ans d'inéligibilité en première instance) ; relaxe pour séquestration",
+      "offenceShort": "Tentative d'agression sexuelle, violences",
+      "penaltyShort": "10 mois avec sursis",
+      "decidedAt": "2025-12-01",
+      "procedure": "appeal-court",
+      "procedureNote": "Arrêt de la cour d'appel de Versailles confirmant la condamnation de première instance ; pourvoi en cassation non établi",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Maire sortant battu au second tour des municipales le 22 mars 2026 à Conflans-Sainte-Honorine (Infos Yvelines)",
+      "sources": [
+        {
+          "url": "https://www.infosyvelines.fr/articles/yvelines-condamne-en-appel-pour-violences-et-harcelement-le-maire-de-conflans-sainte-honorine-reste-en-fonction",
+          "title": "Yvelines : Condamné en appel pour violences et harcèlement, le maire de Conflans-Sainte-Honorine reste en fonction",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.infosyvelines.fr/articles/municipales-laurent-brosse-face-a-une-alliance-contre-nature-gauche-centre-a-conflans-sainte-honorine",
+          "title": "Municipales : Laurent Brosse face à une alliance contre nature gauche-centre à Conflans-Sainte-Honorine",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.infosyvelines.fr/articles/municipales-raphael-prats-renverse-laurent-brosse-et-remporte-conflans-sainte-honorine",
+          "title": "Municipales : Raphaël Prats renverse Laurent Brosse et remporte Conflans-Sainte-Honorine",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Un seul média (Infos Yvelines) pour la condamnation et l'appartenance à Horizons (20 et 22 mars 2026 : « Laurent Brosse (Horizons) », « LDVD, Horizons »).",
+        "Qualification exacte de l'arrêt non citée ; libellé repris de l'article (tentative d'agression sexuelle, violences, harcèlement).",
+        "Date : « ce lundi » dans un article du 2 décembre 2025 et « verdict du 1er décembre ».",
+        "Pourvoi en cassation : non mentionné ; impossible de passer en « final » sans source.",
+        "Faits de novembre 2020 au printemps 2022 ; appartenance à Horizons à cette période non établie (sans effet sur partyId).",
+        "Mandat actuel : battu comme maire en mars 2026 ; siège éventuel de conseiller municipal non vérifié."
+      ]
+    },
+    {
+      "id": "vincendet-2023-diffamation",
+      "person": "Alexandre Vincendet",
+      "partyId": "horizons",
+      "roleAtTime": "Maire de Rillieux-la-Pape au moment des faits, député du Rhône lors de l'arrêt",
+      "category": "Diffamation",
+      "offence": "Diffamation envers Abdelaziz Boumediene, président de l'association Mouvement de solidarité internationale (MSI)",
+      "penalty": "500 € de dommages et intérêts à Abdelaziz Boumediene et 500 € à l'association MSI, plus ses frais de justice",
+      "offenceShort": "Diffamation",
+      "penaltyShort": "1 000 € de dommages et intérêts",
+      "decidedAt": "2023-05-23",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamnation confirmée par la cour d'appel de Lyon ; les deux médias écrivent que la procédure a pris fin, sans mentionner l'absence de pourvoi",
+      "stillInOffice": true,
+      "stillInOfficeNote": "Maire Horizons de Rillieux-la-Pape, réélu au premier tour en mars 2026 (Lyon Capitale, 17 mars 2026)",
+      "sources": [
+        {
+          "url": "https://www.lyoncapitale.fr/justice/lex-maire-de-rillieux-alexandre-vincendet-condamne-en-appel-pour-diffamation",
+          "title": "L'ex-maire de Rillieux Alexandre Vincendet condamné en appel pour diffamation",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lyonmag.com/article/130161/alexandre-vincendet-condamne-en-appel-pour-diffamation",
+          "title": "Alexandre Vincendet condamné en appel pour diffamation",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lyonmag.com/article/137413/alexandre-vincendet-nomme-referent-regional-d-horizons",
+          "title": "Alexandre Vincendet nommé référent régional d'Horizons",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lyoncapitale.fr/actualite/si-nous-ne-gagnons-pas-le-deuxieme-tour-il-ny-aura-pas-de-troisieme-tour-tempere-alexandre-vincendet-horizons",
+          "title": "\"Si nous ne gagnons pas le deuxième tour, il n'y aura pas de troisième tour\", tempère Alexandre Vincendet (Horizons)",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Procédure : Lyon Capitale (« a vu une procédure se terminer ») et LyonMag (« prenait fin une longue bataille judiciaire ») suggèrent une décision définitive, sans écrire qu'aucun pourvoi n'a été formé. Deux médias distincts : passage en « final » possible si un relecteur l'établit.",
+        "Qualification exacte non citée (diffamation publique envers un particulier ?) ; seule la « diffamation » est écrite.",
+        "Peine : seules des sommes au profit des parties civiles sont citées, aucune peine pénale (amende) ; LyonMag précise que la condamnation « n'apparaîtra pas dans le casier judiciaire ». Vérifier la nature (pénale ou civile) de la décision.",
+        "Faits liés à la crise sanitaire (Lyon Capitale), « remontent à 2021 » (LyonMag), poursuites depuis février 2021 ; condamnation en première instance environ un an avant l'arrêt. Faits antérieurs à son adhésion à Horizons (2024, LyonMag).",
+        "anActorId omis volontairement : PA794914 (député 2022-2024, sans homonyme) donnerait « mandat de député terminé » alors qu'il est maire en exercice ; stillInOffice saisi à la main. À arbitrer."
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "person": "Joël Guerriau",
+      "reason": "left the party (expelled)",
+      "note": "Euronews 2026-01-28: « was expelled from the centre-right Horizons party ». First-instance conviction 2026-01-27 (tribunal correctionnel de Paris), appeal announced."
+    }
+  ]
+}

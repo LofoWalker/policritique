@@ -1,0 +1,941 @@
+{
+  "_readme": "PROPOSITIONS À RELIRE. Ce dossier n'est PAS lu par le build : rien ici n'est publié. Pour publier une entrée : vérifier chaque information dans les sources, remplacer verifiedBy par votre nom, corriger si besoin, puis la copier dans data/curated/convictions/rassemblement-national.json. Les sources ci-dessous sont celles qui ont servi à la recherche (presse uniquement, aucune décision de justice lue) ; les cases « à confirmer » n'ont pas pu l'être. Le parti retenu est celui dont la personne est membre aujourd'hui (novembre 2026), établi par une page de presse de moins de 12 mois ; Wikipédia n'est jamais une source. Les cas écartés faute de preuve hors Wikipédia gardent leur fiche complète sous « draft » pour pouvoir être restaurés.",
+  "proposals": [
+    {
+      "id": "marine-le-pen-2026-assistants-parlementaires-fn",
+      "person": "Marine Le Pen",
+      "anActorId": "PA720614",
+      "roleAtTime": "Députée européenne (2004-2017), puis présidente du Front national",
+      "category": "Probité",
+      "offence": "Détournement de fonds publics et complicité de détournement de fonds publics (assistants parlementaires européens du FN)",
+      "penalty": "3 ans de prison dont 2 avec sursis, 1 an ferme aménageable sous bracelet électronique ; 100 000 € d'amende ; 45 mois d'inéligibilité dont 30 avec sursis (15 mois ferme déjà purgés depuis le jugement de première instance)",
+      "offenceShort": "Détournement de fonds publics",
+      "penaltyShort": "3 ans dont 1 ferme, 45 mois d'inéligibilité",
+      "decidedAt": "2026-07-07",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamnée par la cour d'appel de Paris le 7 juillet 2026 ; pourvoi en cassation non établi par les sources de presse lues",
+      "sources": [
+        {
+          "url": "https://lcp.fr/actualites/marine-le-pen-condamnee-par-la-justice-mais-eligible-comment-la-cour-d-appel-de-paris-a",
+          "title": "Marine Le Pen condamnée par la justice, mais éligible: comment la cour d'appel de Paris a motivé sa décision",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-bruno-gollnisch-louis-aliot-voici-les-11-condamnations-a-l-issue-du-proces-en-appel-des-assistants-parlementaires-du-fn_8089790.html",
+          "title": "Marine Le Pen, Bruno Gollnisch, Louis Aliot… Voici les 11 condamnations à l'issue du procès en appel des assistants parlementaires du FN",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lejdd.fr/politique/louis-alliot-nicolas-bay-julien-odoul-les-peines-des-autres-prevenus-dans-laffaire-des-assistants-parlementaires-du-fn-178371",
+          "title": "Louis Aliot, Nicolas Bay, Julien Odoul… Les peines des autres prévenus dans l'affaire des assistants parlementaires du FN",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-louis-aliot-julien-odoul-on-a-liste-les-25-condamnations-a-l-issue-du-proces-des-assistants-parlementaires-du-fn_7162527.html",
+          "title": "Marine Le Pen, Louis Aliot, Julien Odoul... On a listé les 25 condamnations à l'issue du procès des assistants parlementaires du FN",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Le brief annonçait un pourvoi en cassation « selon le JDD » : la page JDD lue (7 juillet 2026) ne mentionne ni pourvoi ni cassation, pas plus que LCP et franceinfo. Seule la page Wikipédia (non citable) indique qu'elle annonce se pourvoir en cassation. Si une source de presse le confirme, passer procedure à « cassation-pending ».",
+        "Peine complète tirée de franceinfo et du JDD (7 juillet 2026) ; LCP ne cite que le volet ferme (1 an sous bracelet, 15 mois d'inéligibilité ferme).",
+        "Appartenance actuelle : « présidente du groupe RN à l'Assemblée nationale » (franceinfo, 7 juillet 2026), « cheffe des députés RN » (JDD).",
+        "Communiqué de la cour d'appel (PDF) non lu ; rôle au moment des faits : « ancienne députée européenne (2004-2017) » (franceinfo), dates de présidence du FN non données par ces sources."
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "partyId": "rassemblement-national"
+    },
+    {
+      "id": "rassemblement-national-2026-assistants-parlementaires-fn",
+      "person": "Rassemblement national",
+      "roleAtTime": "Parti politique (personne morale)",
+      "category": "Probité",
+      "offence": "[à confirmer : qualification retenue contre la personne morale non indiquée par les sources] (assistants parlementaires européens du FN)",
+      "penalty": "2 millions d'euros d'amende dont 1 million avec sursis",
+      "offenceShort": "Assistants parlementaires européens",
+      "penaltyShort": "2 M€ d'amende dont 1 M€ avec sursis",
+      "decidedAt": "2026-07-07",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamné par la cour d'appel de Paris le 7 juillet 2026 ; pourvoi éventuel non établi par les sources",
+      "stillInOffice": true,
+      "stillInOfficeNote": "Personne morale : parti toujours en activité",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-bruno-gollnisch-louis-aliot-voici-les-11-condamnations-a-l-issue-du-proces-en-appel-des-assistants-parlementaires-du-fn_8089790.html",
+          "title": "Marine Le Pen, Bruno Gollnisch, Louis Aliot… Voici les 11 condamnations à l'issue du procès en appel des assistants parlementaires du FN",
+          "kind": "press"
+        },
+        {
+          "url": "https://lcp.fr/actualites/marine-le-pen-condamnee-par-la-justice-mais-eligible-comment-la-cour-d-appel-de-paris-a",
+          "title": "Marine Le Pen condamnée par la justice, mais éligible: comment la cour d'appel de Paris a motivé sa décision",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Peine : franceinfo (7 juillet 2026) « condamné, comme en première instance, à une amende de 2 millions d'euros, dont 1 million d'euros avec sursis ». Confiscation d'1 million d'euros prononcée en première instance (franceinfo, mars 2025) : maintien en appel non indiqué.",
+        "Qualification et nom exact de la personne morale dans l'arrêt non lus (le communiqué cité par LCP parle du « Front National, devenu Rassemblement National »; LCP : « seul [le Rassemblement national] a bénéficié des détournements »).",
+        "Pourvoi éventuel du parti non établi."
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "partyId": "rassemblement-national"
+    },
+    {
+      "id": "louis-aliot-2026-assistants-parlementaires-fn",
+      "person": "Louis Aliot",
+      "roleAtTime": "Député européen",
+      "category": "Probité",
+      "offence": "Détournement de fonds publics (assistants parlementaires européens du FN)",
+      "penalty": "1 an de prison avec sursis ; 5 000 € d'amende ; 2 ans d'inéligibilité avec sursis",
+      "offenceShort": "Détournement de fonds publics",
+      "penaltyShort": "1 an avec sursis",
+      "decidedAt": "2026-07-07",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamné par la cour d'appel de Paris le 7 juillet 2026 ; pourvoi éventuel non établi par les sources",
+      "stillInOffice": true,
+      "stillInOfficeNote": "Maire de Perpignan, réélu en mars 2026 (franceinfo, 7 juillet 2026)",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-bruno-gollnisch-louis-aliot-voici-les-11-condamnations-a-l-issue-du-proces-en-appel-des-assistants-parlementaires-du-fn_8089790.html",
+          "title": "Marine Le Pen, Bruno Gollnisch, Louis Aliot… Voici les 11 condamnations à l'issue du procès en appel des assistants parlementaires du FN",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lejdd.fr/politique/louis-alliot-nicolas-bay-julien-odoul-les-peines-des-autres-prevenus-dans-laffaire-des-assistants-parlementaires-du-fn-178371",
+          "title": "Louis Aliot, Nicolas Bay, Julien Odoul… Les peines des autres prévenus dans l'affaire des assistants parlementaires du FN",
+          "kind": "press"
+        },
+        {
+          "url": "https://lcp.fr/actualites/marine-le-pen-condamnee-par-la-justice-mais-eligible-comment-la-cour-d-appel-de-paris-a",
+          "title": "Marine Le Pen condamnée par la justice, mais éligible: comment la cour d'appel de Paris a motivé sa décision",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Appartenance actuelle : « maire de Perpignan et vice-président du RN » (franceinfo, 7 juillet 2026).",
+        "Première instance (31 mars 2025, franceinfo) : 18 mois de prison dont 12 avec sursis, 8 000 € d'amende, 3 ans d'inéligibilité sans exécution provisoire.",
+        "Qualification retenue en appel non lue (arrêt et communiqué PDF non lus) ; reprise du jugement de première instance (franceinfo, mars 2025 : eurodéputés coupables de détournement, assistants de recel, trois cadres de complicité).",
+        "Aucune source de presse lue ne mentionne de pourvoi en cassation pour cette personne : vérifier avant publication.",
+        "Ancien député (PA720798) : anActorId volontairement omis pour ne pas afficher « plus en place » alors qu'il est maire.",
+        "Rôle au moment des faits : « ancien député européen » (JDD) ; période exacte non donnée."
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "partyId": "rassemblement-national"
+    },
+    {
+      "id": "julien-odoul-2026-assistants-parlementaires-fn",
+      "person": "Julien Odoul",
+      "anActorId": "PA795552",
+      "roleAtTime": "Assistant parlementaire de Marine Le Pen au Parlement européen",
+      "category": "Probité",
+      "offence": "Recel de détournement de fonds publics (assistants parlementaires européens du FN)",
+      "penalty": "8 mois de prison avec sursis ; 1 an d'inéligibilité avec sursis",
+      "offenceShort": "Recel de détournement de fonds publics",
+      "penaltyShort": "8 mois avec sursis",
+      "decidedAt": "2026-07-07",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamné par la cour d'appel de Paris le 7 juillet 2026 ; pourvoi éventuel non établi par les sources",
+      "sources": [
+        {
+          "url": "https://www.lejdd.fr/politique/louis-alliot-nicolas-bay-julien-odoul-les-peines-des-autres-prevenus-dans-laffaire-des-assistants-parlementaires-du-fn-178371",
+          "title": "Louis Aliot, Nicolas Bay, Julien Odoul… Les peines des autres prévenus dans l'affaire des assistants parlementaires du FN",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-bruno-gollnisch-louis-aliot-voici-les-11-condamnations-a-l-issue-du-proces-en-appel-des-assistants-parlementaires-du-fn_8089790.html",
+          "title": "Marine Le Pen, Bruno Gollnisch, Louis Aliot… Voici les 11 condamnations à l'issue du procès en appel des assistants parlementaires du FN",
+          "kind": "press"
+        },
+        {
+          "url": "https://lcp.fr/actualites/marine-le-pen-condamnee-par-la-justice-mais-eligible-comment-la-cour-d-appel-de-paris-a",
+          "title": "Marine Le Pen condamnée par la justice, mais éligible: comment la cour d'appel de Paris a motivé sa décision",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Appartenance actuelle : « Le député du RN, Julien Odoul » (JDD, 7 juillet 2026).",
+        "Première instance (31 mars 2025, franceinfo) : 8 mois avec sursis simple, 1 an d'inéligibilité sans exécution provisoire.",
+        "Qualification retenue en appel non lue (arrêt et communiqué PDF non lus) ; reprise du jugement de première instance (franceinfo, mars 2025 : eurodéputés coupables de détournement, assistants de recel, trois cadres de complicité).",
+        "Aucune source de presse lue ne mentionne de pourvoi en cassation pour cette personne : vérifier avant publication."
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "partyId": "rassemblement-national"
+    },
+    {
+      "id": "marie-france-lorho-2026-emploi-collaborateur-parlementaire",
+      "person": "Marie-France Lorho",
+      "anActorId": "PA721932",
+      "roleAtTime": "Députée, employeuse de Yann Bompard comme collaborateur parlementaire",
+      "category": "Probité",
+      "offence": "[à confirmer : qualification non indiquée par la source de presse] (emploi de Yann Bompard comme collaborateur parlementaire, au préjudice de l'Assemblée nationale)",
+      "penalty": "18 mois de prison avec sursis ; 10 000 € d'amende ; 5 ans d'inéligibilité avec exécution provisoire ; remboursement solidaire de près de 75 000 € à l'Assemblée nationale",
+      "offenceShort": "Emploi d'un collaborateur parlementaire",
+      "penaltyShort": "18 mois avec sursis, 5 ans d'inéligibilité",
+      "decidedAt": "2026-01-26",
+      "procedure": "first-instance",
+      "procedureNote": "Jugement du tribunal correctionnel de Marseille ; selon la source, son avocat n'avait pas encore décidé d'un éventuel appel",
+      "sources": [
+        {
+          "url": "https://www.brut.media/fr/articles/dans-le-vaucluse-une-deputee-rn-et-le-maire-dorange-condamnes-a-cinq-ans-dineligibilite",
+          "title": "Dans le Vaucluse, une députée RN et le maire d'Orange condamnés à cinq ans d'inéligibilité",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "CONFLIT DE DATE : la page Brut est datée du 14 septembre 2026 (métadonnées « Sep 14, 2026T00:00:00 », format anormal) et dit « lundi » ; Wikipédia (non citable) date le jugement du lundi 26 janvier 2026 (procès les 17-18 décembre 2025, références Le Monde et France 3 du 26 janvier 2026, inéligibilité pour les municipales 2026). decidedAt retenu = 2026-01-26 ; Brut est probablement une republication. À trancher avec une source datée.",
+        "Qualification : Brut ne la donne pas pour elle (Yann Bompard est « jugé pour avoir occupé un emploi fictif de collaborateur parlementaire »). Wikipédia indique « détournements de fonds publics et subornation de témoin » : à confirmer par une source de presse.",
+        "Appel : Brut dit que l'avocat n'avait pas encore décidé ; Wikipédia indique qu'il a fait appel. Si confirmé, passer procedure à « appeal-pending ».",
+        "Appartenance actuelle : « La députée du Rassemblement national, Marie-France Lorho » (Brut). Élue en 2017 sous l'étiquette Ligue du Sud, reconduite en 2022 et 2024 sous l'étiquette RN (Brut).",
+        "Une seule source de presse lue."
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "partyId": "rassemblement-national"
+    },
+    {
+      "id": "marine-le-pen-2023-diffamation-cimade",
+      "person": "Marine Le Pen",
+      "anActorId": "PA720614",
+      "roleAtTime": "Candidate à l'élection présidentielle de 2022, présidente du Rassemblement national",
+      "category": "Diffamation",
+      "offence": "Diffamation envers l'association la Cimade (propos tenus sur BFMTV en janvier 2022)",
+      "penalty": "500 € d'amende avec sursis ; 2 000 € de frais de justice ; 1 € de dommages et intérêts",
+      "offenceShort": "Diffamation",
+      "penaltyShort": "500 € d'amende avec sursis",
+      "decidedAt": "2023-10-13",
+      "procedure": "first-instance",
+      "procedureNote": "Jugement de première instance ; appel éventuel non établi par la source",
+      "sources": [
+        {
+          "url": "https://www.euronews.com/2023/10/13/marine-le-pen-found-guilty-of-defamation-after-accusing-french-ngo-of-smuggling-migrants-i",
+          "title": "Marine Le Pen found guilty of defamation after accusing French NGO of smuggling migrants in Mayotte",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-bruno-gollnisch-louis-aliot-voici-les-11-condamnations-a-l-issue-du-proces-en-appel-des-assistants-parlementaires-du-fn_8089790.html",
+          "title": "Marine Le Pen, Bruno Gollnisch, Louis Aliot… Voici les 11 condamnations à l'issue du procès en appel des assistants parlementaires du FN",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Source unique sur la décision : Euronews (anglais, 13 octobre 2023, « On Friday ») ; juridiction non nommée (« a French court »), qualification exacte non donnée (« defamation »).",
+        "Traductions : « suspended fine of €500 », « €2,000 in court costs », « €1 in damages ».",
+        "Présidente du RN en janvier 2022 : déduit de « stepped down as leader of the National Rally in November of that same year » (Euronews).",
+        "Appartenance actuelle : franceinfo, 7 juillet 2026 (« présidente du groupe RN à l'Assemblée nationale »).",
+        "Appel et décision définitive non recherchés."
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "partyId": "rassemblement-national"
+    },
+    {
+      "id": "rassemblement-national-2024-kits-de-campagne",
+      "person": "Rassemblement national",
+      "roleAtTime": "Parti politique (personne morale)",
+      "category": "Financement",
+      "offence": "Recel d'abus de biens sociaux (affaire des kits de campagne des législatives de 2012)",
+      "penalty": "250 000 € d'amende",
+      "offenceShort": "Recel d'abus de biens sociaux",
+      "penaltyShort": "250 000 € d'amende",
+      "decidedAt": "2024-06-19",
+      "procedure": "final",
+      "procedureNote": "Condamné en appel en mars 2023 ; pourvoi rejeté par la Cour de cassation le 19 juin 2024",
+      "stillInOffice": true,
+      "stillInOfficeNote": "Personne morale : parti toujours en activité",
+      "sources": [
+        {
+          "url": "https://www.europe1.fr/Police-Justice/la-cour-de-cassation-valide-la-condamnation-du-rn-dans-laffaire-des-kits-de-campagne-4253667",
+          "title": "La Cour de cassation valide la condamnation du RN dans l'affaire des kits de campagne",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lalibre.be/international/europe/2020/06/16/proces-du-fn-en-france-18750-euros-damende-pour-recel-dabus-de-biens-sociaux-DZ2PKM6HLBBLXBGMF4LEQE5TTI/",
+          "title": "Procès du FN en France: 18.750 euros d'amende pour \"recel d'abus de biens sociaux\"",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.europe1.fr/politique/le-fn-condamne-pour-recel-dabus-de-biens-sociaux-mais-relaxe-pour-escroquerie-3975383",
+          "title": "Le FN condamné pour \"recel d'abus de biens sociaux\" mais relaxé pour \"escroquerie\"",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Seule Europe 1 (19 juin 2024) établit le caractère définitif et la peine de 250 000 € ; La Libre (second domaine) ne couvre que la première instance (16 juin 2020 : 18 750 € d'amende, relaxe pour complicité d'escroquerie). La règle « deux médias distincts » est remplie formellement, pas sur la décision définitive elle-même : trouver une seconde source sur l'arrêt de cassation ou la décision.",
+        "Date exacte de l'arrêt d'appel (mars 2023) non donnée.",
+        "Nom de la personne morale dans les décisions non lu (ex-Front national au moment des faits)."
+      ],
+      "partyId": "rassemblement-national",
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]"
+    },
+    {
+      "id": "timothee-houssin-2026-assistants-parlementaires-fn",
+      "person": "Timothée Houssin",
+      "anActorId": "PA793632",
+      "roleAtTime": "Assistant parlementaire de Nicolas Bay au Parlement européen",
+      "category": "Probité",
+      "offence": "Recel de détournement de fonds publics (assistants parlementaires européens du FN)",
+      "penalty": "6 mois de prison avec sursis ; 1 an d'inéligibilité avec sursis",
+      "offenceShort": "Recel de détournement de fonds publics",
+      "penaltyShort": "6 mois avec sursis",
+      "decidedAt": "2026-07-07",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamné par la cour d'appel de Paris le 7 juillet 2026 ; pourvoi éventuel non établi par les sources",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-bruno-gollnisch-louis-aliot-voici-les-11-condamnations-a-l-issue-du-proces-en-appel-des-assistants-parlementaires-du-fn_8089790.html",
+          "title": "Marine Le Pen, Bruno Gollnisch, Louis Aliot… Voici les 11 condamnations à l'issue du procès en appel des assistants parlementaires du FN",
+          "kind": "press"
+        },
+        {
+          "url": "https://lcp.fr/actualites/marine-le-pen-condamnee-par-la-justice-mais-eligible-comment-la-cour-d-appel-de-paris-a",
+          "title": "Marine Le Pen condamnée par la justice, mais éligible: comment la cour d'appel de Paris a motivé sa décision",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Pages < 12 mois : « député de l'Eure » (franceinfo), « les députés Julien Odoul et Timothée Houssin » (LCP), sans parti.",
+        "Qualification retenue en appel non lue (arrêt et communiqué PDF non lus) ; reprise du jugement de première instance (franceinfo, mars 2025 : eurodéputés coupables de détournement, assistants de recel, trois cadres de complicité).",
+        "Aucune source de presse lue ne mentionne de pourvoi en cassation pour cette personne : vérifier avant publication.",
+        "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "partyId": "rassemblement-national"
+    },
+    {
+      "id": "catherine-griset-2026-assistants-parlementaires-fn",
+      "person": "Catherine Griset",
+      "roleAtTime": "Assistante parlementaire de Marine Le Pen au Parlement européen",
+      "category": "Probité",
+      "offence": "Recel de détournement de fonds publics (assistants parlementaires européens du FN)",
+      "penalty": "12 mois de prison avec sursis ; 2 ans d'inéligibilité avec sursis",
+      "offenceShort": "Recel de détournement de fonds publics",
+      "penaltyShort": "12 mois avec sursis",
+      "decidedAt": "2026-07-07",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamnée par la cour d'appel de Paris le 7 juillet 2026 ; pourvoi éventuel non établi par les sources",
+      "stillInOffice": true,
+      "stillInOfficeNote": "Députée européenne, réélue en 2024 (franceinfo, 7 juillet 2026)",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-bruno-gollnisch-louis-aliot-voici-les-11-condamnations-a-l-issue-du-proces-en-appel-des-assistants-parlementaires-du-fn_8089790.html",
+          "title": "Marine Le Pen, Bruno Gollnisch, Louis Aliot… Voici les 11 condamnations à l'issue du procès en appel des assistants parlementaires du FN",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lejdd.fr/politique/louis-alliot-nicolas-bay-julien-odoul-les-peines-des-autres-prevenus-dans-laffaire-des-assistants-parlementaires-du-fn-178371",
+          "title": "Louis Aliot, Nicolas Bay, Julien Odoul… Les peines des autres prévenus dans l'affaire des assistants parlementaires du FN",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Pages < 12 mois : « eurodéputée, proche de Marine Le Pen » (JDD), « ex-assistante personnelle de Marine Le Pen » (franceinfo), sans parti.",
+        "Qualification retenue en appel non lue (arrêt et communiqué PDF non lus) ; reprise du jugement de première instance (franceinfo, mars 2025 : eurodéputés coupables de détournement, assistants de recel, trois cadres de complicité).",
+        "Aucune source de presse lue ne mentionne de pourvoi en cassation pour cette personne : vérifier avant publication.",
+        "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "partyId": "rassemblement-national"
+    },
+    {
+      "id": "bruno-gollnisch-2026-assistants-parlementaires-fn",
+      "person": "Bruno Gollnisch",
+      "roleAtTime": "Député européen (1989-2019)",
+      "category": "Probité",
+      "offence": "Détournement de fonds publics (assistants parlementaires européens du FN)",
+      "penalty": "3 ans de prison avec sursis ; 25 000 € d'amende ; 1 an d'inéligibilité",
+      "offenceShort": "Détournement de fonds publics",
+      "penaltyShort": "3 ans avec sursis",
+      "decidedAt": "2026-07-07",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamné par la cour d'appel de Paris le 7 juillet 2026 ; pourvoi éventuel non établi par les sources",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Député européen de 1989 à 2019, aucun mandat en cours cité (franceinfo, 7 juillet 2026)",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-bruno-gollnisch-louis-aliot-voici-les-11-condamnations-a-l-issue-du-proces-en-appel-des-assistants-parlementaires-du-fn_8089790.html",
+          "title": "Marine Le Pen, Bruno Gollnisch, Louis Aliot… Voici les 11 condamnations à l'issue du procès en appel des assistants parlementaires du FN",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lejdd.fr/politique/louis-alliot-nicolas-bay-julien-odoul-les-peines-des-autres-prevenus-dans-laffaire-des-assistants-parlementaires-du-fn-178371",
+          "title": "Louis Aliot, Nicolas Bay, Julien Odoul… Les peines des autres prévenus dans l'affaire des assistants parlementaires du FN",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Qualification retenue en appel non lue (arrêt et communiqué PDF non lus) ; reprise du jugement de première instance (franceinfo, mars 2025 : eurodéputés coupables de détournement, assistants de recel, trois cadres de complicité).",
+        "Aucune source de presse lue ne mentionne de pourvoi en cassation pour cette personne : vérifier avant publication.",
+        "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "partyId": "rassemblement-national"
+    },
+    {
+      "id": "wallerand-de-saint-just-2026-assistants-parlementaires-fn",
+      "person": "Wallerand de Saint-Just",
+      "roleAtTime": "Trésorier du Front national",
+      "category": "Probité",
+      "offence": "Complicité de détournement de fonds publics (assistants parlementaires européens du FN)",
+      "penalty": "3 ans de prison avec sursis ; 50 000 € d'amende ; 1 an d'inéligibilité",
+      "offenceShort": "Complicité de détournement de fonds publics",
+      "penaltyShort": "3 ans avec sursis",
+      "decidedAt": "2026-07-07",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamné par la cour d'appel de Paris le 7 juillet 2026 ; pourvoi éventuel non établi par les sources",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Ancien trésorier du parti, aucun mandat électif cité (franceinfo, 7 juillet 2026)",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-bruno-gollnisch-louis-aliot-voici-les-11-condamnations-a-l-issue-du-proces-en-appel-des-assistants-parlementaires-du-fn_8089790.html",
+          "title": "Marine Le Pen, Bruno Gollnisch, Louis Aliot… Voici les 11 condamnations à l'issue du procès en appel des assistants parlementaires du FN",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lejdd.fr/politique/louis-alliot-nicolas-bay-julien-odoul-les-peines-des-autres-prevenus-dans-laffaire-des-assistants-parlementaires-du-fn-178371",
+          "title": "Louis Aliot, Nicolas Bay, Julien Odoul… Les peines des autres prévenus dans l'affaire des assistants parlementaires du FN",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Qualification retenue en appel non lue (arrêt et communiqué PDF non lus) ; reprise du jugement de première instance (franceinfo, mars 2025 : eurodéputés coupables de détournement, assistants de recel, trois cadres de complicité).",
+        "Aucune source de presse lue ne mentionne de pourvoi en cassation pour cette personne : vérifier avant publication.",
+        "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "partyId": "rassemblement-national"
+    },
+    {
+      "id": "wallerand-de-saint-just-2020-kits-de-campagne",
+      "person": "Wallerand de Saint-Just",
+      "roleAtTime": "Trésorier du Front national",
+      "category": "Financement",
+      "offence": "[à confirmer : qualification non indiquée par la source] (affaire des kits de campagne)",
+      "penalty": "6 mois de prison avec sursis",
+      "offenceShort": "Affaire des kits de campagne",
+      "penaltyShort": "6 mois avec sursis",
+      "decidedAt": "2020-06-16",
+      "procedure": "first-instance",
+      "procedureNote": "Jugement du tribunal correctionnel de Paris ; suites en appel et en cassation non établies pour lui",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Trésorier du parti, sans mandat électif cité",
+      "sources": [
+        {
+          "url": "https://www.lalibre.be/international/europe/2020/06/16/proces-du-fn-en-france-18750-euros-damende-pour-recel-dabus-de-biens-sociaux-DZ2PKM6HLBBLXBGMF4LEQE5TTI/",
+          "title": "Procès du FN en France: 18.750 euros d'amende pour \"recel d'abus de biens sociaux\"",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "La Libre/AFP donne la peine mais pas l'infraction retenue contre lui.",
+        "Europe 1 (2024) cite un appel en mars 2023 et des pourvois de « trois autres personnes physiques » non nommées : vérifier s'il en fait partie et la décision finale.",
+        "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+      ],
+      "partyId": "rassemblement-national",
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]"
+    },
+    {
+      "id": "marie-christine-arnautu-2025-assistants-parlementaires-fn",
+      "person": "Marie-Christine Arnautu",
+      "roleAtTime": "Députée européenne",
+      "category": "Probité",
+      "offence": "Détournement de fonds publics (assistants parlementaires européens du FN)",
+      "penalty": "18 mois de prison avec sursis ; 800 € d'amende ; 3 ans d'inéligibilité",
+      "offenceShort": "Détournement de fonds publics",
+      "penaltyShort": "18 mois avec sursis",
+      "decidedAt": "2025-03-31",
+      "procedure": "first-instance",
+      "procedureNote": "Jugement du tribunal correctionnel de Paris ; appel éventuel et son issue non établis par la source",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Présentée comme ancienne vice-présidente du parti, sans mandat en cours cité (franceinfo, mars 2025)",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-louis-aliot-julien-odoul-on-a-liste-les-25-condamnations-a-l-issue-du-proces-des-assistants-parlementaires-du-fn_7162527.html",
+          "title": "Marine Le Pen, Louis Aliot, Julien Odoul... On a listé les 25 condamnations à l'issue du procès des assistants parlementaires du FN",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Rôle au moment des faits déduit de la rubrique de franceinfo (eurodéputés / assistants parlementaires / autres membres du parti) ; période exacte à vérifier.",
+        "Rattachement au FN au moment des faits : déduit de l'article (eurodéputés FN, assistants « travaillaient en réalité pour le parti ») ; adhésion personnelle non confirmée.",
+        "11 prévenus ont été rejugés et condamnés en appel le 7 juillet 2026 (LCP) sans être tous nommés : vérifier si cette personne a fait appel, et la décision d'appel.",
+        "Qualification tirée du résumé franceinfo (eurodéputés : détournement ; assistants : recel ; trois cadres : complicité) ; jugement non lu.",
+        "stillInOffice=false signifie seulement qu'aucun mandat en cours n'est cité par la source de mars 2025 : à vérifier.",
+        "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+      ],
+      "partyId": "rassemblement-national",
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]"
+    },
+    {
+      "id": "dominique-bilde-2025-assistants-parlementaires-fn",
+      "person": "Dominique Bilde",
+      "roleAtTime": "Député européen",
+      "category": "Probité",
+      "offence": "Détournement de fonds publics (assistants parlementaires européens du FN)",
+      "penalty": "18 mois de prison avec sursis ; 3 ans d'inéligibilité avec sursis",
+      "offenceShort": "Détournement de fonds publics",
+      "penaltyShort": "18 mois avec sursis",
+      "decidedAt": "2025-03-31",
+      "procedure": "first-instance",
+      "procedureNote": "Jugement du tribunal correctionnel de Paris ; appel éventuel et son issue non établis par la source",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Présenté(e) comme ex-eurodéputé(e) (franceinfo, mars 2025)",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-louis-aliot-julien-odoul-on-a-liste-les-25-condamnations-a-l-issue-du-proces-des-assistants-parlementaires-du-fn_7162527.html",
+          "title": "Marine Le Pen, Louis Aliot, Julien Odoul... On a listé les 25 condamnations à l'issue du procès des assistants parlementaires du FN",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Rôle au moment des faits déduit de la rubrique de franceinfo (eurodéputés / assistants parlementaires / autres membres du parti) ; période exacte à vérifier.",
+        "Rattachement au FN au moment des faits : déduit de l'article (eurodéputés FN, assistants « travaillaient en réalité pour le parti ») ; adhésion personnelle non confirmée.",
+        "11 prévenus ont été rejugés et condamnés en appel le 7 juillet 2026 (LCP) sans être tous nommés : vérifier si cette personne a fait appel, et la décision d'appel.",
+        "Qualification tirée du résumé franceinfo (eurodéputés : détournement ; assistants : recel ; trois cadres : complicité) ; jugement non lu.",
+        "stillInOffice=false signifie seulement qu'aucun mandat en cours n'est cité par la source de mars 2025 : à vérifier.",
+        "Ne pas confondre avec Bruno Bilde (député, PA720822).",
+        "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+      ],
+      "partyId": "rassemblement-national",
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]"
+    },
+    {
+      "id": "mylene-troszczynski-2025-assistants-parlementaires-fn",
+      "person": "Mylène Troszczynski",
+      "roleAtTime": "Députée européenne",
+      "category": "Probité",
+      "offence": "Détournement de fonds publics (assistants parlementaires européens du FN)",
+      "penalty": "18 mois de prison avec sursis ; 800 € d'amende ; 3 ans d'inéligibilité",
+      "offenceShort": "Détournement de fonds publics",
+      "penaltyShort": "18 mois avec sursis",
+      "decidedAt": "2025-03-31",
+      "procedure": "first-instance",
+      "procedureNote": "Jugement du tribunal correctionnel de Paris ; appel éventuel et son issue non établis par la source",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Présentée comme ex-eurodéputée (franceinfo, mars 2025)",
+      "sources": [
+        {
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-louis-aliot-julien-odoul-on-a-liste-les-25-condamnations-a-l-issue-du-proces-des-assistants-parlementaires-du-fn_7162527.html",
+          "title": "Marine Le Pen, Louis Aliot, Julien Odoul... On a listé les 25 condamnations à l'issue du procès des assistants parlementaires du FN",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Rôle au moment des faits déduit de la rubrique de franceinfo (eurodéputés / assistants parlementaires / autres membres du parti) ; période exacte à vérifier.",
+        "Rattachement au FN au moment des faits : déduit de l'article (eurodéputés FN, assistants « travaillaient en réalité pour le parti ») ; adhésion personnelle non confirmée.",
+        "11 prévenus ont été rejugés et condamnés en appel le 7 juillet 2026 (LCP) sans être tous nommés : vérifier si cette personne a fait appel, et la décision d'appel.",
+        "Qualification tirée du résumé franceinfo (eurodéputés : détournement ; assistants : recel ; trois cadres : complicité) ; jugement non lu.",
+        "stillInOffice=false signifie seulement qu'aucun mandat en cours n'est cité par la source de mars 2025 : à vérifier.",
+        "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+      ],
+      "partyId": "rassemblement-national",
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]"
+    },
+    {
+      "id": "yoann-gillet-2016-injures-publiques",
+      "person": "Yoann Gillet",
+      "anActorId": "PA793832",
+      "roleAtTime": "Conseiller municipal FN d'opposition à Nîmes",
+      "category": "Diffamation",
+      "offence": "Injures publiques envers le maire de Nîmes Jean-Paul Fournier (conseil municipal du 13 décembre 2014)",
+      "penalty": "1 500 € d'amende ; 1 500 € de dommages et intérêts",
+      "offenceShort": "Injures publiques",
+      "penaltyShort": "1 500 € d'amende",
+      "decidedAt": "2016-04-29",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamnation du 20 octobre 2015 confirmée par la cour d'appel de Nîmes ; pourvoi éventuel non établi",
+      "sources": [
+        {
+          "url": "https://www.midilibre.fr/2016/04/29/nimes-la-cour-d-appel-confirme-la-condamnation-de-yoann-gillet,1324616.php",
+          "title": "Nîmes : la cour d'appel confirme la condamnation de Yoann Gillet",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Midi Libre parle de « l'élu FN de l'opposition » au conseil municipal : fonction exacte (conseiller municipal) à confirmer.",
+        "Date de première instance (20 octobre 2015) déduite de « le 20 octobre dernier » dans un article d'avril 2016.",
+        "Catégorie « Diffamation » choisie pour une injure publique (pas de catégorie dédiée) : à valider.",
+        "Pourvoi éventuel non recherché.",
+        "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+      ],
+      "partyId": "rassemblement-national",
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]"
+    },
+    {
+      "id": "steeve-briois-2019-diffamation-agent-municipal",
+      "person": "Steeve Briois",
+      "roleAtTime": "Maire d'Hénin-Beaumont",
+      "category": "Diffamation",
+      "offence": "Diffamation envers un agent municipal (propos tenus en conseil municipal en février 2017)",
+      "penalty": "1 000 € d'amende",
+      "offenceShort": "Diffamation",
+      "penaltyShort": "1 000 € d'amende",
+      "decidedAt": "2019-07-02",
+      "procedure": "appeal-pending",
+      "procedureNote": "Appel formé par son avocat (Public Sénat, 2019) ; issue non établie",
+      "stillInOffice": true,
+      "stillInOfficeNote": "Maire d'Hénin-Beaumont (Public Sénat, 2019)",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/le-maire-rn-d-henin-beaumont-condamne-pour-diffamation-envers-un-agent-municipal",
+          "title": "Le maire RN d'Hénin-Beaumont condamné pour diffamation envers un agent municipal",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Date déduite de « condamné mardi » dans un article AFP du mercredi 3 juillet 2019.",
+        "Issue de l'appel non recherchée ; mandat actuel non vérifié.",
+        "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "partyId": "rassemblement-national"
+    },
+    {
+      "id": "patricia-chagnon-2021-harcelement-moral",
+      "person": "Patricia Chagnon",
+      "roleAtTime": "Présidente de l'office de tourisme d'Abbeville (2009-2011)",
+      "category": "Autre",
+      "offence": "Harcèlement moral entraînant une dégradation des conditions de travail",
+      "penalty": "[à confirmer : peine prononcée en appel non indiquée] ; inéligibilité non retenue en appel (« elle reste éligible »)",
+      "offenceShort": "Harcèlement moral",
+      "decidedAt": "2021-01-11",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamnation du tribunal correctionnel d'Amiens (5 juillet 2018) confirmée par la cour d'appel d'Amiens ; pourvoi éventuel non établi",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Mandat actuel non établi par les sources",
+      "sources": [
+        {
+          "url": "https://www.courrier-picard.fr/id155636/article/2021-01-11/le-chef-de-file-du-rn-dans-la-somme-condamnee-pour-harcelement",
+          "title": "La chef de file du RN dans la Somme condamnée pour harcèlement",
+          "kind": "press"
+        },
+        {
+          "url": "https://france3-regions.francetvinfo.fr/hauts-de-france/somme/abbeville-patricia-chagnon-rn-condamnee-harcelement-moral-1507533.html",
+          "title": "Abbeville : Patricia Chagnon (RN) condamnée pour harcèlement moral",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Première instance (France 3, 5 juillet 2018) : 10 000 € d'amende dont 8 000 avec sursis, 2 ans d'inéligibilité.",
+        "Date de l'arrêt : « ce lundi » dans un article du lundi 11 janvier 2021.",
+        "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "partyId": "rassemblement-national"
+    },
+    {
+      "id": "laurent-jacobelli-2025-outrage-diffamation",
+      "person": "Laurent Jacobelli",
+      "anActorId": "PA794598",
+      "roleAtTime": "Député de Moselle, porte-parole du Rassemblement national",
+      "category": "Diffamation",
+      "offence": "Outrage et diffamation non publique envers le député Belkhir Belhaddad (relaxe pour injure non publique en raison de l'origine)",
+      "penalty": "300 € d'amende avec sursis",
+      "offenceShort": "Outrage et diffamation non publique",
+      "penaltyShort": "300 € d'amende avec sursis",
+      "decidedAt": "2025-09-02",
+      "procedure": "first-instance",
+      "procedureNote": "Jugement du tribunal de Thionville ; appel annoncé par la partie civile",
+      "sources": [
+        {
+          "url": "https://moselle.tv/affaire-belhaddad-jacobelli-le-depute-rn-condamne-pour-outrage-et-diffamation-non-publique/",
+          "title": "Affaire Belhaddad-Jacobelli : le député RN condamné pour outrage et diffamation non-publique",
+          "kind": "press"
+        },
+        {
+          "url": "https://france3-regions.franceinfo.fr/grand-est/moselle/metz/proces-du-depute-rn-laurent-jacobelli-500-euros-d-amende-demandes-pour-outrage-injure-a-caractere-raciste-et-diffamation-3172308.html",
+          "title": "Procès du député RN Laurent Jacobelli : 500 euros d'amende requis pour outrage, injure à caractère raciste et diffamation",
+          "kind": "press"
+        }
+      ],
+      "reviewNotes": [
+        "Dommages et intérêts (150 € selon Wikipédia) non indiqués par les pages de presse.",
+        "Appel du parquet ou du prévenu non établi.",
+        "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "partyId": "rassemblement-national"
+    }
+  ],
+  "excluded": [
+    {
+      "person": "Marie-Christine Boutonnet (assistants parlementaires FN)",
+      "reason": "deceased (2026-03-06, per Wikipedia)"
+    },
+    {
+      "person": "Nicolas Bay (assistants parlementaires FN)",
+      "reason": "left the party (JDD 2026-07-07: joined Éric Zemmour in 2022, then Marion Maréchal; Wikipedia: Identité-Libertés since 2024)"
+    },
+    {
+      "person": "Fernand Le Rachinel (assistants parlementaires FN)",
+      "reason": "left the party (Wikipedia: Parti de la France since 2008)"
+    },
+    {
+      "person": "Jean-Marie Le Pen (détail 2018, Roms 2017, Rivarol 2009, injures homosexuels 2019, other cases)",
+      "reason": "deceased (2025-01-07; JusticeInfo/AFP 2025-01-07)"
+    },
+    {
+      "person": "Guillaume L'Huillier (assistants parlementaires FN, appel 2026-07-07)",
+      "reason": "no raw page states current party membership (franceinfo/JDD 2026: « ex-directeur de cabinet de Jean-Marie Le Pen »). Appeal: 1 an avec sursis, 2 ans d'inéligibilité avec sursis."
+    },
+    {
+      "person": "Nicolas Crochet (assistants parlementaires FN, appel 2026-07-07)",
+      "reason": "no raw page states party membership (franceinfo 2026: « ancien expert-comptable », « proche de longue date de Marine Le Pen »). Appeal: 3 ans avec sursis, 70 000 € d'amende."
+    },
+    {
+      "person": "Yann Le Pen (assistants parlementaires FN, 1re instance 2025-03-31)",
+      "reason": "no raw page < 12 months states current party membership (only franceinfo March 2025); no Wikipedia page fetched"
+    },
+    {
+      "person": "Loup Viallet (assistants parlementaires FN, 1re instance 2025-03-31)",
+      "reason": "no raw page < 12 months states current party membership (only franceinfo March 2025); no Wikipedia page fetched"
+    },
+    {
+      "person": "Charles Hourcade (assistants parlementaires FN, 1re instance 2025-03-31)",
+      "reason": "no raw page < 12 months states current party membership (only franceinfo March 2025); no Wikipedia page fetched"
+    },
+    {
+      "person": "Jeanne Pavard (assistants parlementaires FN, 1re instance 2025-03-31)",
+      "reason": "no raw page < 12 months states current party membership (only franceinfo March 2025); no Wikipedia page fetched"
+    },
+    {
+      "person": "Laurent Salles (assistants parlementaires FN, 1re instance 2025-03-31)",
+      "reason": "no raw page < 12 months states current party membership (only franceinfo March 2025); no Wikipedia page fetched"
+    },
+    {
+      "person": "Charles Van Houtte (assistants parlementaires FN, 1re instance 2025-03-31)",
+      "reason": "no raw page < 12 months states current party membership (only franceinfo March 2025); no Wikipedia page fetched"
+    },
+    {
+      "person": "Bruno Gollnisch (contestation de crimes contre l'humanité, CA Lyon 2008-02-28)",
+      "reason": "conviction quashed without referral by the Cour de cassation on 2009-06-23 (Wikipedia only; no press page read on it); also current membership only in Wikipedia",
+      "draft": {
+        "id": "bruno-gollnisch-2008-contestation-crimes-contre-humanite",
+        "person": "Bruno Gollnisch",
+        "roleAtTime": "Député européen FN",
+        "category": "Autre",
+        "offence": "Contestation de crimes contre l'humanité (propos du 11 octobre 2004 à Lyon)",
+        "penalty": "3 mois de prison avec sursis ; 5 000 € d'amende ; 55 000 € de dommages et intérêts (première instance)",
+        "offenceShort": "Contestation de crimes contre l'humanité",
+        "penaltyShort": "3 mois avec sursis, 5 000 € d'amende",
+        "decidedAt": "2008-02-28",
+        "procedure": "appeal-court",
+        "procedureNote": "Jugement du TC de Lyon (18 janvier 2007) confirmé par la cour d'appel de Lyon",
+        "stillInOffice": false,
+        "stillInOfficeNote": "Aucun mandat en cours cité",
+        "sources": [
+          {
+            "url": "https://www.lyonmag.com/article/6990/bruno-gollnisch-condamne-pour-negationisme",
+            "title": "Bruno Gollnisch condamné pour négationisme",
+            "kind": "press"
+          },
+          {
+            "url": "https://www.lyonmag.com/article/660/proces-gollnisch-confirmation-de-la-peine-reclamee",
+            "title": "Procès Gollnisch : confirmation de la peine réclamée",
+            "kind": "press"
+          }
+        ],
+        "reviewNotes": [
+          "Do not restore unless the cassation outcome is checked: Wikipedia says the appeal ruling was quashed without referral (2009-06-23).",
+          "Raw file names swapped: lyonmag-gollnisch-condamne-2007.html is the 2008-02-28 appeal ruling; lyonmag-gollnisch-appel-2008.html is the 2007-12-06 appeal hearing.",
+          "Rôle « député européen » au moment des faits non indiqué par Lyonmag (« le FN », « l'élu frontiste »)."
+        ],
+        "verifiedAt": "2026-11",
+        "verifiedBy": "[à valider]",
+        "partyId": "rassemblement-national"
+      }
+    },
+    {
+      "person": "Yann Bompard (emploi de collaborateur parlementaire, TC Marseille 2026)",
+      "reason": "not a member of the party (Wikipedia: Ligue du Sud, Reconquête; Brut: maire d'Orange, no RN link)"
+    },
+    {
+      "person": "Frédéric Chatillon (kits de campagne)",
+      "reason": "not a member of the party (orchestrator instruction; sources present him as head of Riwal, close adviser of Marine Le Pen)"
+    },
+    {
+      "person": "Jean-François Jalkh / micro-parti Jeanne (kits de campagne)",
+      "reason": "current membership only in Wikipedia; final decision not established (Libération appeal 2023 page blocked). First instance 2020: 2 ans dont 6 mois ferme, 5 ans d'inéligibilité."
+    },
+    {
+      "person": "Frédéric Boccaletti (violences en réunion, 2000)",
+      "reason": "only a Wikipedia page; no court or press source readable (manifest: Libération/Checknews blocked)"
+    },
+    {
+      "person": "Claude Autant-Lara",
+      "reason": "only a Wikidata lead, no raw file; facts likely before 2002"
+    },
+    {
+      "person": "Matthieu Marchio",
+      "reason": "labour court (civil) ruling, out of criminal scope; no raw press page"
+    },
+    {
+      "person": "Jean-Marie Le Pen (diffamation 2011) ; Louis Aliot / Marine Le Pen (complicité de diffamation, Baeckeroot, 2010-2011)",
+      "reason": "no raw file (manifest: not fetched / no source found)"
+    },
+    {
+      "person": "Fabien Engelmann (Hayange)",
+      "reason": "2014 ineligibility was administrative (campaign accounts), not a criminal conviction; no raw file"
+    },
+    {
+      "person": "Micheline Bruna",
+      "reason": "current membership not established: the Wikipedia page found is about Annick Bruna (sister)",
+      "draft": {
+        "id": "micheline-bruna-2025-assistants-parlementaires-fn",
+        "person": "Micheline Bruna",
+        "roleAtTime": "Assistante parlementaire au Parlement européen",
+        "category": "Probité",
+        "offence": "Recel de détournement de fonds publics (assistants parlementaires européens du FN)",
+        "penalty": "12 mois de prison avec sursis ; 2 ans d'inéligibilité avec sursis",
+        "offenceShort": "Recel de détournement de fonds publics",
+        "penaltyShort": "12 mois avec sursis",
+        "decidedAt": "2025-03-31",
+        "procedure": "first-instance",
+        "procedureNote": "Jugement du tribunal correctionnel de Paris ; appel éventuel et son issue non établis par la source",
+        "stillInOffice": false,
+        "stillInOfficeNote": "Aucun mandat électif cité par la source (mars 2025)",
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-louis-aliot-julien-odoul-on-a-liste-les-25-condamnations-a-l-issue-du-proces-des-assistants-parlementaires-du-fn_7162527.html",
+            "title": "Marine Le Pen, Louis Aliot, Julien Odoul... On a listé les 25 condamnations à l'issue du procès des assistants parlementaires du FN",
+            "kind": "press"
+          }
+        ],
+        "reviewNotes": [
+          "Rôle au moment des faits déduit de la rubrique de franceinfo (eurodéputés / assistants parlementaires / autres membres du parti) ; période exacte à vérifier.",
+          "Rattachement au FN au moment des faits : déduit de l'article (eurodéputés FN, assistants « travaillaient en réalité pour le parti ») ; adhésion personnelle non confirmée.",
+          "11 prévenus ont été rejugés et condamnés en appel le 7 juillet 2026 (LCP) sans être tous nommés : vérifier si cette personne a fait appel, et la décision d'appel.",
+          "Qualification tirée du résumé franceinfo (eurodéputés : détournement ; assistants : recel ; trois cadres : complicité) ; jugement non lu.",
+          "stillInOffice=false signifie seulement qu'aucun mandat en cours n'est cité par la source de mars 2025 : à vérifier.",
+          "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+        ],
+        "partyId": "rassemblement-national",
+        "verifiedAt": "2026-11",
+        "verifiedBy": "[à valider]"
+      }
+    },
+    {
+      "person": "Thierry Légier",
+      "reason": "current membership not established: Wikipedia gives no current party",
+      "draft": {
+        "id": "thierry-legier-2025-assistants-parlementaires-fn",
+        "person": "Thierry Légier",
+        "roleAtTime": "Assistant parlementaire au Parlement européen",
+        "category": "Probité",
+        "offence": "Recel de détournement de fonds publics (assistants parlementaires européens du FN)",
+        "penalty": "12 mois de prison avec sursis ; 2 ans d'inéligibilité ; non-inscription de la condamnation au casier judiciaire",
+        "offenceShort": "Recel de détournement de fonds publics",
+        "penaltyShort": "12 mois avec sursis",
+        "decidedAt": "2025-03-31",
+        "procedure": "first-instance",
+        "procedureNote": "Jugement du tribunal correctionnel de Paris ; appel éventuel et son issue non établis par la source",
+        "stillInOffice": false,
+        "stillInOfficeNote": "Aucun mandat électif cité par la source (mars 2025)",
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-louis-aliot-julien-odoul-on-a-liste-les-25-condamnations-a-l-issue-du-proces-des-assistants-parlementaires-du-fn_7162527.html",
+            "title": "Marine Le Pen, Louis Aliot, Julien Odoul... On a listé les 25 condamnations à l'issue du procès des assistants parlementaires du FN",
+            "kind": "press"
+          }
+        ],
+        "reviewNotes": [
+          "Rôle au moment des faits déduit de la rubrique de franceinfo (eurodéputés / assistants parlementaires / autres membres du parti) ; période exacte à vérifier.",
+          "Rattachement au FN au moment des faits : déduit de l'article (eurodéputés FN, assistants « travaillaient en réalité pour le parti ») ; adhésion personnelle non confirmée.",
+          "11 prévenus ont été rejugés et condamnés en appel le 7 juillet 2026 (LCP) sans être tous nommés : vérifier si cette personne a fait appel, et la décision d'appel.",
+          "Qualification tirée du résumé franceinfo (eurodéputés : détournement ; assistants : recel ; trois cadres : complicité) ; jugement non lu.",
+          "stillInOffice=false signifie seulement qu'aucun mandat en cours n'est cité par la source de mars 2025 : à vérifier.",
+          "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+        ],
+        "partyId": "rassemblement-national",
+        "verifiedAt": "2026-11",
+        "verifiedBy": "[à valider]"
+      }
+    },
+    {
+      "person": "Gérald Gérin",
+      "reason": "current membership not established: Wikipedia gives no current party statement",
+      "draft": {
+        "id": "gerald-gerin-2025-assistants-parlementaires-fn",
+        "person": "Gérald Gérin",
+        "roleAtTime": "Assistant parlementaire au Parlement européen",
+        "category": "Probité",
+        "offence": "Recel de détournement de fonds publics (assistants parlementaires européens du FN)",
+        "penalty": "12 mois de prison avec sursis ; 1 an d'inéligibilité",
+        "offenceShort": "Recel de détournement de fonds publics",
+        "penaltyShort": "12 mois avec sursis",
+        "decidedAt": "2025-03-31",
+        "procedure": "first-instance",
+        "procedureNote": "Jugement du tribunal correctionnel de Paris ; appel éventuel et son issue non établis par la source",
+        "stillInOffice": false,
+        "stillInOfficeNote": "Aucun mandat électif cité par la source (mars 2025)",
+        "sources": [
+          {
+            "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-louis-aliot-julien-odoul-on-a-liste-les-25-condamnations-a-l-issue-du-proces-des-assistants-parlementaires-du-fn_7162527.html",
+            "title": "Marine Le Pen, Louis Aliot, Julien Odoul... On a listé les 25 condamnations à l'issue du procès des assistants parlementaires du FN",
+            "kind": "press"
+          }
+        ],
+        "reviewNotes": [
+          "Rôle au moment des faits déduit de la rubrique de franceinfo (eurodéputés / assistants parlementaires / autres membres du parti) ; période exacte à vérifier.",
+          "Rattachement au FN au moment des faits : déduit de l'article (eurodéputés FN, assistants « travaillaient en réalité pour le parti ») ; adhésion personnelle non confirmée.",
+          "11 prévenus ont été rejugés et condamnés en appel le 7 juillet 2026 (LCP) sans être tous nommés : vérifier si cette personne a fait appel, et la décision d'appel.",
+          "Qualification tirée du résumé franceinfo (eurodéputés : détournement ; assistants : recel ; trois cadres : complicité) ; jugement non lu.",
+          "stillInOffice=false signifie seulement qu'aucun mandat en cours n'est cité par la source de mars 2025 : à vérifier.",
+          "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+        ],
+        "partyId": "rassemblement-national",
+        "verifiedAt": "2026-11",
+        "verifiedBy": "[à valider]"
+      }
+    },
+    {
+      "person": "Julien Sanchez",
+      "reason": "fails source rule: final decision backed by a single press domain",
+      "draft": {
+        "id": "julien-sanchez-2015-provocation-haine-facebook",
+        "person": "Julien Sanchez",
+        "roleAtTime": "Conseiller régional FN du Languedoc-Roussillon, candidat aux élections législatives",
+        "category": "Autre",
+        "offence": "Provocation à la haine ou à la violence à l'égard d'un groupe de personnes à raison de leur origine ou de leur appartenance ou non-appartenance à une ethnie, nation, race ou religion déterminée (commentaires laissés sur sa page Facebook, 2011)",
+        "penalty": "Amende (4 000 € en première instance, « légèrement réduite » en appel, montant non indiqué)",
+        "offenceShort": "Provocation à la haine",
+        "penaltyShort": "Amende",
+        "decidedAt": "2015-03-17",
+        "procedure": "final",
+        "procedureNote": "TC Nîmes 28 février 2013, CA Nîmes 18 octobre 2013, pourvoi rejeté le 17 mars 2015 ; CEDH : non-violation (2 septembre 2021), renvoi en Grande Chambre",
+        "stillInOffice": true,
+        "stillInOfficeNote": "Maire de Beaucaire (Next INpact, 2022)",
+        "sources": [
+          {
+            "url": "https://www.nextinpact.com/article/49677/de-retour-a-cedh-responsabilite-penale-dun-elu-pour-commentaires-haineux-sur-facebook",
+            "title": "De retour à la CEDH, la responsabilité pénale d'un élu pour des commentaires haineux sur Facebook",
+            "kind": "press"
+          }
+        ],
+        "reviewNotes": [
+          "Fails schema as is: procedure final with a single press domain.",
+          "Montant de l'amende en appel inconnu.",
+          "Appartenance actuelle établie seulement par Wikipédia (page modifiée depuis moins de 12 mois) : à confirmer par une source de presse."
+        ],
+        "verifiedAt": "2026-11",
+        "verifiedBy": "[à valider]",
+        "partyId": "rassemblement-national"
+      }
+    }
+  ]
+}

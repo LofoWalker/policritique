@@ -1,13 +1,127 @@
 {
   "partyId": "renaissance",
   "coverage": "incomplete",
-  "coverageNote": "Recensement en cours : aucune condamnation n'est encore publiée ici. Cela ne signifie pas qu'il n'y en a pas.",
-  "updatedAt": "2026-10",
+  "coverageNote": "Recensement en cours, collecté par IA et en relecture communautaire : la liste peut être lacunaire.",
+  "updatedAt": "2026-11",
   "periodFrom": "2002",
   "counts": {
     "final": 0,
-    "nonFinal": 0,
+    "nonFinal": 3,
     "finalStillInOffice": 0
   },
-  "records": []
+  "records": [
+    {
+      "id": "bridey-2026-detournement-fonds-publics",
+      "person": "Jean-Jacques Bridey",
+      "partyId": "renaissance",
+      "roleAtTime": "Député du Val-de-Marne (PS puis LREM) et maire de Fresnes",
+      "category": "Probité",
+      "offence": "Concussion et détournement de fonds publics",
+      "penalty": "2 ans de prison avec sursis ; 75 000 € d'amende ; 5 ans d'inéligibilité avec exécution provisoire",
+      "offenceShort": "Concussion, détournement de fonds publics",
+      "penaltyShort": "2 ans avec sursis, 5 ans d'inéligibilité",
+      "decidedAt": "2026-06-04",
+      "procedure": "first-instance",
+      "procedureNote": "Jugement du tribunal judiciaire de Paris (32e chambre) ; selon Le Parisien, l'intéressé « envisage de faire appel »",
+      "anActorId": "PA672",
+      "sources": [
+        {
+          "url": "https://www.leparisien.fr/val-de-marne-94/condamne-pour-detournement-de-fonds-publics-lex-maire-de-fresnes-jean-jacques-bridey-va-perdre-son-dernier-mandat-04-06-2026-L3PUD22565AUXGQWPOHWNCFBNM.php",
+          "title": "Condamné pour détournement de fonds publics, l'ex-maire de Fresnes Jean-Jacques Bridey va perdre son dernier mandat",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.leparisien.fr/elections/municipales/municipales-2026-a-fresnes-lancien-maire-jean-jacques-bridey-fait-son-grand-retour-a-cinq-semaines-de-son-proces-27-02-2026-SU4M575D3BFGXCCRI2VRD47B3Q.php",
+          "title": "Municipales 2026 à Fresnes : l'ancien maire Jean-Jacques Bridey fait son grand retour, à cinq semaines de son procès",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Appartenance actuelle : Le Parisien du 04/06/2026 le dit « chef de file Renaissance dans le Val-de-Marne » (moins de 12 mois).",
+        "Appel : seulement « envisage de faire appel » au 04/06/2026 ; appel effectivement formé ou non à vérifier (passer en appeal-pending ou final selon le cas).",
+        "Période des faits (2013-2019) et partie « IRFM » : donnée par Benin Web TV seulement (source secondaire, non citée) ; Le Parisien en accès limité ne la précise pas.",
+        "Benin Web TV qualifie le second chef de « corruption » ; Le Parisien écrit « concussion » : retenu « concussion », à confirmer par le jugement.",
+        "roleAtTime : il était maire de Fresnes jusqu'en 2017 et député 2012-2022 ; fonction exacte pour chaque fait à confirmer."
+      ],
+      "reviewed": false,
+      "stillInOffice": false,
+      "stillInOfficeNote": "Non, mandat de député terminé en juin 2022",
+      "officeSource": "assemblee"
+    },
+    {
+      "id": "olive-2024-prise-illegale-interets",
+      "person": "Karl Olive",
+      "partyId": "renaissance",
+      "roleAtTime": "Maire de Poissy (LR)",
+      "category": "Probité",
+      "offence": "Prise illégale d'intérêts",
+      "penalty": "8 mois de prison avec sursis ; pas de peine d'inéligibilité",
+      "offenceShort": "Prise illégale d'intérêts",
+      "penaltyShort": "8 mois avec sursis",
+      "decidedAt": "2024-11-18",
+      "procedure": "first-instance",
+      "procedureNote": "Jugement du tribunal judiciaire de Versailles ; « Nous allons faire appel de la décision », a indiqué son avocat (AFP)",
+      "anActorId": "PA795722",
+      "sources": [
+        {
+          "url": "https://www.lagazettefrance.fr/article/le-depute-karl-olive-condamne-pour-prise-illegale-d-interets-a-huit-mois-de-prison-avec-sursis",
+          "title": "Le député Karl Olive condamné pour prise illégale d'intérêts à huit mois de prison avec sursis",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/Karl_Olive, modifiée le 3 novembre 2026) : infobox « RE (depuis 2022) », député en fonction. La seule page de presse (AFP, 18 novembre 2024, « député Renaissance ») a plus de 12 mois.",
+        "Appel : seulement annoncé par l'avocat le 18/11/2024 ; Wikipédia (novembre 2026) n'indique aucun arrêt d'appel. Appel formé ou non et issue à vérifier (passer en appeal-pending, appeal-court ou final selon le cas).",
+        "Faits : recrutement du fils d'un collaborateur et logement de fonction attribué au père à redevance sous-évaluée, durant son mandat de maire ; année des faits (2014) donnée seulement par la déclaration de l'intéressé.",
+        "Qualification : le titre AFP écrit « prise illégale d'intérêts », le corps « prise illégale d'intérêt » ; jugement non lu.",
+        "Wikipédia mentionne aussi une condamnation liée à un accident de la route (17 décembre 2021) : aucune page de presse ou de justice sauvegardée, non proposée."
+      ],
+      "reviewed": false,
+      "stillInOffice": true,
+      "stillInOfficeNote": "Oui, député (17e législature)",
+      "officeSource": "assemblee"
+    },
+    {
+      "id": "iacovelli-2014-escroquerie",
+      "person": "Xavier Iacovelli",
+      "partyId": "renaissance",
+      "roleAtTime": "Conseiller municipal d'opposition de Suresnes (PS)",
+      "category": "Probité",
+      "offence": "Escroquerie (relaxé du chef de faux en écriture)",
+      "penalty": "3 mois de prison avec sursis ; 1 500 € à verser à la ville de Suresnes ; amende de 3 120,46 € solidairement avec la coprévenue",
+      "offenceShort": "Escroquerie",
+      "penaltyShort": "3 mois avec sursis",
+      "decidedAt": "2014-04-10",
+      "procedure": "first-instance",
+      "procedureNote": "Jugement du tribunal de Nanterre ; aucune source de presse lue ne dit s'il y a eu appel",
+      "stillInOffice": true,
+      "stillInOfficeNote": "Sénateur selon Le Parisien du 8 janvier 2026 ; non revérifié depuis",
+      "sources": [
+        {
+          "url": "http://www.leparisien.fr/hauts-de-seine-92/suresnes-xavier-iacovelli-ps-condamne-pour-escroquerie-10-04-2014-3757881.php",
+          "title": "Suresnes : Xavier Iacovelli (PS) condamné pour escroquerie",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.leparisien.fr/elections/municipales/un-attelage-baroque-pour-les-municipales-a-suresnes-xavier-iacovelli-sallie-a-ses-ex-adversaires-lr-08-01-2026-ZRBX6YCMUVFSNG3OIJIKIBN43Q.php",
+          "title": "« Un attelage baroque » : pour les municipales à Suresnes, Xavier Iacovelli s'allie à ses ex-adversaires LR",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Appartenance actuelle : Le Parisien du 08/01/2026 écrit « le sénateur Xavier Iacovelli (Renaissance) » (moins de 12 mois).",
+        "Caractère définitif : Wikipedia parle d'un jugement définitif, non confirmé par une source de presse ou de justice ; rester en first-instance tant que ce n'est pas sourcé.",
+        "Les montants sont ceux du Parisien 2014 (encodage dégradé dans la page sauvegardée : vérifier « 1 500 € » et « 3 120,46 € »).",
+        "Mandat actuel : sénateur au 08/01/2026 ; issue des municipales de mars 2026 à Suresnes non vérifiée."
+      ],
+      "reviewed": false,
+      "officeSource": "manual"
+    }
+  ]
 }

@@ -152,6 +152,10 @@ export type Conviction = {
   /** Mois (AAAA-MM) auquel le statut a été vérifié pour la dernière fois. */
   verifiedAt: string;
   sources: ConvictionSource[];
+  /** false : collectée par IA, relecture humaine en cours. */
+  reviewed: boolean;
+  /** Points encore à vérifier, affichés pour la relecture communautaire. */
+  reviewNotes?: string[];
 };
 
 /** `incomplete` : le recensement n'est pas terminé, la liste peut être lacunaire. */

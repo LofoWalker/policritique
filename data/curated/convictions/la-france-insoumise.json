@@ -1,8 +1,8 @@
 {
   "partyId": "la-france-insoumise",
   "coverage": "incomplete",
-  "coverageNote": "Recensement en cours : la liste est incomplète et les entrées marquées « à valider » n'ont pas encore été relues. Une absence de condamnation ici ne signifie pas qu'il n'y en a pas.",
-  "updatedAt": "2026-10",
+  "coverageNote": "Recensement en cours, collecté par IA et en relecture communautaire : la liste peut être lacunaire.",
+  "updatedAt": "2026-11",
   "records": [
     {
       "id": "quatennens-2022-violences-conjugales",
@@ -162,6 +162,168 @@
       "verifiedBy": "[à valider]",
       "offenceShort": "Violences aggravées",
       "penaltyShort": "5 000 € d'amende"
+    },
+    {
+      "id": "diouara-2026-diffamation-doucoure",
+      "person": "Aly Diouara",
+      "anActorId": "PA842155",
+      "partyId": "la-france-insoumise",
+      "roleAtTime": "Député, tête de liste aux élections municipales à La Courneuve",
+      "category": "Diffamation",
+      "offence": "Diffamation publique envers un particulier (communiqué du 23 février 2026 visant un candidat concurrent aux municipales de La Courneuve)",
+      "penalty": "500 € d'amende avec sursis ; indemnisation du préjudice de la partie civile ; retrait du communiqué de ses comptes X, Instagram et Facebook",
+      "offenceShort": "Diffamation publique",
+      "penaltyShort": "500 € d'amende avec sursis",
+      "decidedAt": "2026-03-09",
+      "procedure": "appeal-pending",
+      "procedureNote": "Appel formé selon LCP (10 mars 2026) ; issue de l'appel non établie",
+      "sources": [
+        {
+          "url": "https://www.tribunal-de-paris.justice.fr/sites/default/files/2026-03/CP2026.03.09.17%C3%A8me%20chambre.pdf",
+          "title": "Tribunal judiciaire de Paris - Communiqué de presse, 17e chambre correctionnelle, jugement du 9 mars 2026",
+          "kind": "decision"
+        },
+        {
+          "url": "https://lcp.fr/actualites/municipales-a-la-courneuve-condamne-pour-diffamation-le-depute-aly-diouara-fait-appel",
+          "title": "Municipales à La Courneuve : condamné pour diffamation, le député Aly Diouara fait appel",
+          "kind": "press"
+        },
+        {
+          "url": "https://lcp.fr/actualites/municipales-annulees-par-la-justice-quelles-consequences-pour-les-deputes-maires",
+          "title": "Municipales annulées par la justice : quelles conséquences pour les « députés-maires » concernés ?",
+          "kind": "press"
+        },
+        {
+          "url": "https://datan.fr/groupes/legislature-17/lfi-nfp/membres",
+          "title": "Datan - Députés membres du groupe La France insoumise - NFP (LFI-NFP)",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Date : le communiqué du tribunal dit « jugement du 9 mars 2026 » (un lundi) ; LCP écrit « ce lundi 10 mars », erreur de LCP. Retenu : 2026-03-09.",
+        "Montant des dommages et intérêts (3 000 €) donné par LCP seulement ; le communiqué dit « indemniser […] de son préjudice » sans montant.",
+        "Relaxe pour les propos visant Stéphane Troussel (qualification juridique erronée) : non reprise dans la fiche.",
+        "Appel : annoncé et déclaré formé selon LCP ; date et issue de l'audience d'appel non trouvées.",
+        "Appartenance à LFI : LCP, 30 septembre 2026, « Aly Diouara (La France insoumise), maire de La Courneuve ». Sa liste municipale était étiquetée EXG (LCP, mars 2026)."
+      ]
+    },
+    {
+      "id": "chikirou-2026-vol-le-media",
+      "person": "Sophia Chikirou",
+      "anActorId": "PA791812",
+      "partyId": "la-france-insoumise",
+      "roleAtTime": "Ancienne présidente de la société de production Le Média, évincée en juillet 2018",
+      "category": "Autre",
+      "offence": "Vol (deux formules de chèque dans les locaux du Média, juillet 2018) ; relaxée du chef de tentative d'escroquerie",
+      "penalty": "8 000 € d'amende dont 4 000 € avec sursis",
+      "offenceShort": "Vol",
+      "penaltyShort": "8 000 € d'amende dont 4 000 € avec sursis",
+      "decidedAt": "2026-06-08",
+      "procedure": "first-instance",
+      "procedureNote": "Intention de faire appel annoncée par l'intéressée le 8 juin 2026 ; appel effectif non établi",
+      "sources": [
+        {
+          "url": "https://www.leclubdesjuristes.com/en-bref/la-deputee-sophia-chikirou-relaxee-pour-tentative-descroquerie-condamnee-pour-vol-16225/",
+          "title": "La députée Sophia Chikirou relaxée pour tentative d'escroquerie, condamnée pour vol",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lagazettefrance.fr/article/sophia-chikirou-relaxee-pour-tentative-d-escroquerie-envers-son-ex-media-condamnee-pour-vol",
+          "title": "Sophia Chikirou relaxée pour tentative d'escroquerie envers son ex-média, condamnée pour vol",
+          "kind": "press"
+        },
+        {
+          "url": "https://datan.fr/groupes/legislature-17/lfi-nfp/membres",
+          "title": "Datan - Députés membres du groupe La France insoumise - NFP (LFI-NFP)",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Tribunal correctionnel de Paris, lundi 8 juin 2026 (deux sources de presse ; pas de décision lue).",
+        "Appel : seulement annoncé dans un communiqué ; formalisation et éventuelle audience non trouvées.",
+        "Catégorie « Autre » choisie pour un vol ; à confirmer (pas « Probité », les faits ne relèvent pas d'une fonction publique selon les sources).",
+        "Fonction au moment des faits : les sources disent qu'elle venait d'être démise de la présidence de la SDPLM ; elles ne disent pas si elle avait un mandat électif en 2018.",
+        "Appartenance à LFI : Le Club des Juristes, 8 juin 2026, « députée du parti La France insoumise (LFI) »."
+      ]
+    },
+    {
+      "id": "arnault-2022-violences-reunion",
+      "person": "Raphaël Arnault",
+      "anActorId": "PA842105",
+      "partyId": "la-france-insoumise",
+      "roleAtTime": "Militant, leader lyonnais de la Jeune Garde",
+      "category": "Violences",
+      "offence": "Violences volontaires en réunion (Lyon, 24 avril 2021)",
+      "penalty": "4 mois d'emprisonnement avec sursis ; 1 600 € de dommages et intérêts",
+      "offenceShort": "Violences volontaires en réunion",
+      "penaltyShort": "4 mois avec sursis",
+      "decidedAt": "2022-02-18",
+      "procedure": "final",
+      "procedureNote": "Appel retiré ; désistement constaté par la cour d'appel de Lyon le 10 mars 2025 selon LyonMag (avril 2025 selon le JDD)",
+      "sources": [
+        {
+          "url": "https://www.lyonmag.com/article/148734/le-depute-lfi-raphael-arnault-definitivement-condamne-pour-violences-volontaires-en-reunion-a-lyon",
+          "title": "Le député LFI Raphaël Arnault définitivement condamné pour violences volontaires en réunion à Lyon",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lejdd.fr/Societe/violences-en-reunion-le-depute-lfi-raphael-arnault-definitivement-condamne-164653",
+          "title": "Violences en réunion : le député LFI Raphaël Arnault définitivement condamné",
+          "kind": "press"
+        },
+        {
+          "url": "https://datan.fr/groupes/legislature-17/lfi-nfp/membres",
+          "title": "Datan - Députés membres du groupe La France insoumise - NFP (LFI-NFP)",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Jugement du tribunal correctionnel de Lyon : 18 février 2022 selon le JDD, « février 2022 » selon LyonMag.",
+        "Date du désistement d'appel divergente : 10 mars 2025 (LyonMag) contre « avril » 2025 (JDD, 3 décembre 2025). Pas de décision lue.",
+        "Qualification : « violences volontaires en réunion » (LyonMag), « violences en réunion » (JDD). Dommages et intérêts (1 600 €) : LyonMag seulement.",
+        "Appartenance : LyonMag (5 décembre 2025) et JDD (3 décembre 2025), moins de 12 mois, disent « député LFI » / « élu député de La France insoumise » ; il vient de La Jeune Garde et aucune page ne dit explicitement qu'il est membre du parti LFI (et non seulement du groupe LFI-NFP, liste Datan 2026)."
+      ]
+    },
+    {
+      "id": "taurinya-2025-diffamation-rambaud",
+      "person": "Andrée Taurinya",
+      "anActorId": "PA794106",
+      "partyId": "la-france-insoumise",
+      "roleAtTime": "Députée",
+      "category": "Diffamation",
+      "offence": "Diffamation envers un candidat aux élections législatives (message publié sur X le 4 juillet 2024)",
+      "penalty": "2 000 € d'amende avec sursis ; un peu moins de 4 500 € au titre des intérêts civils",
+      "offenceShort": "Diffamation",
+      "penaltyShort": "2 000 € d'amende avec sursis",
+      "decidedAt": "2025-05-05",
+      "procedure": "first-instance",
+      "procedureNote": "Appel annoncé par l'intéressée ; issue non établie",
+      "sources": [
+        {
+          "url": "https://fr.timesofisrael.com/une-elue-lfi-ayant-accuse-un-candidat-dantisemitisme-condamnee-pour-diffamation/",
+          "title": "Une élue LFI, ayant accusé un candidat d'antisémitisme, condamnée pour diffamation",
+          "kind": "press"
+        },
+        {
+          "url": "https://datan.fr/groupes/legislature-17/lfi-nfp/membres",
+          "title": "Datan - Députés membres du groupe La France insoumise - NFP (LFI-NFP)",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Date déduite : article AFP du lundi 5 mai 2025 disant « condamnée lundi » par le tribunal correctionnel de Saint-Étienne.",
+        "Une seule source de presse (AFP reprise par le Times of Israël) ; qualification exacte retenue (diffamation publique envers un particulier ?) non indiquée.",
+        "Appel : annoncé ; issue non trouvée.",
+        "Appartenance : seule la liste Datan du groupe LFI-NFP (2026) la cite ; aucune page de moins de 12 mois ne dit « députée LFI » ou membre du parti (l'article de mai 2025 dit « députée LFI » mais a plus de 12 mois)."
+      ]
     }
   ]
 }

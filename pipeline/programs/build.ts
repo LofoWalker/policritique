@@ -123,7 +123,10 @@ export function buildProgram(partyId: string): void {
     edition: src.edition,
     announcedMeasures: src.announcedMeasures,
     extractedMeasures: measures.length,
-    note: `${measures.length} des ${src.announcedMeasures} mesures annoncées ont pu être lues : certaines sections ne figurent pas dans les copies archivées du site du parti.`,
+    note:
+      measures.length < src.announcedMeasures
+        ? `${measures.length} des ${src.announcedMeasures} mesures annoncées ont pu être lues : certaines sections ne figurent pas dans les copies archivées du site du parti.`
+        : `Les ${measures.length} mesures du programme ont été lues.`,
     classification: {
       method: cls.method,
       model: cls.model,

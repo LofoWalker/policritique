@@ -44,4 +44,17 @@ export const PARTY_GROUPS: Record<string, { groupId: string; note?: string }> =
     },
     "rassemblement-national": { groupId: "PO845401" }, // Rassemblement National
     "la-france-insoumise": { groupId: "PO845413" }, // LFI - Nouveau Front Populaire
+    "les-ecologistes": { groupId: "PO845439" }, // Écologiste et Social
+    "parti-socialiste": {
+      groupId: "PO845419", // Socialistes et apparentés
+      note: "Le groupe Socialistes et apparentés réunit le PS et des apparentés, dont Place publique.",
+    },
+    horizons: {
+      groupId: "PO845470", // Horizons & Indépendants
+      note: "Le groupe Horizons & Indépendants réunit aussi des députés non membres d'Horizons.",
+    },
+    "les-republicains": {
+      groupId: "PO845425", // Droite Républicaine
+      note: "Le groupe Droite Républicaine réunit les députés LR et apparentés.",
+    },
   };

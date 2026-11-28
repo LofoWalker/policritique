@@ -1,0 +1,53 @@
+{
+  "partyId": "parti-socialiste",
+  "coverage": "incomplete",
+  "coverageNote": "Recensement en cours, collecté par IA et en relecture communautaire : la liste peut être lacunaire.",
+  "updatedAt": "2026-11",
+  "periodFrom": "2002",
+  "counts": {
+    "final": 0,
+    "nonFinal": 1,
+    "finalStillInOffice": 0
+  },
+  "records": [
+    {
+      "id": "urvoas-2019-violation-secret-professionnel",
+      "person": "Jean-Jacques Urvoas",
+      "partyId": "parti-socialiste",
+      "roleAtTime": "Garde des Sceaux, ministre de la Justice",
+      "category": "Autre",
+      "offence": "Violation du secret professionnel",
+      "penalty": "1 mois de prison avec sursis et 5 000 € d'amende",
+      "offenceShort": "Violation du secret professionnel",
+      "penaltyShort": "1 mois avec sursis, 5 000 € d'amende",
+      "decidedAt": "2019-09-30",
+      "procedure": "first-instance",
+      "procedureNote": "Décision de la Cour de justice de la République, non susceptible d'appel ; pourvoi en cassation possible dans les cinq jours (Public Sénat, 30/09/2019). Absence de pourvoi non confirmée par une source.",
+      "stillInOffice": false,
+      "stillInOfficeNote": "« L'ancien garde des Sceaux » (Public Sénat, 2019) ; aucun mandat actuel établi par les fichiers bruts.",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/violation-du-secret-l-ex-garde-des-sceaux-urvoas-condamne-a-un-mois-de-prison-avec",
+          "title": "« Violation du secret » : l'ex-garde des Sceaux Urvoas condamné à un mois de prison avec sursis",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.leclubdesjuristes.com/archives-cdj/condamnation-de-lancien-garde-des-sceaux-jean-jacques-urvoas-la-cour-de-justice-de-la-republique-choisit-une-peine-symbolique-2556/",
+          "title": "Condamnation de l'ancien garde des Sceaux, Jean-Jacques Urvoas : la Cour de justice de la République choisit une peine symbolique",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/Jean-Jacques_Urvoas, modifiée le 2026-11-12) : « Membre du Parti socialiste (PS) », infobox « Parti politique : PS ». Aucune page de presse de moins de 12 mois.",
+        "Caractère définitif non établi : Public Sénat indique un délai de cinq jours pour un pourvoi en cassation ; aucune page lue sur un pourvoi ou son issue. Passer en « final » seulement sur source.",
+        "« procedure » = first-instance faute de valeur dédiée : la CJR juge en premier et dernier ressort (pas d'appel).",
+        "Catégorie « Autre » choisie car la violation du secret professionnel n'est pas une atteinte à la probité au sens du Code pénal : à confirmer.",
+        "« roleAtTime » : les faits (transmission à Thierry Solère d'éléments d'une enquête, 2017) ont été commis comme garde des Sceaux selon Public Sénat et le Club des juristes."
+      ],
+      "reviewed": false,
+      "officeSource": "manual"
+    }
+  ]
+}

@@ -28,6 +28,8 @@ export type PublishedRecord = Omit<
 > & {
   stillInOffice: boolean;
   stillInOfficeNote: string;
+  /** false : entrée collectée par IA, pas encore relue par un humain (verifiedBy « [à valider] »). */
+  reviewed: boolean;
   /** assemblee : calculé d'après les mandats de l'Assemblée nationale ; manual : saisi et vérifié à la main. */
   officeSource: "assemblee" | "manual";
 };
@@ -73,16 +75,8 @@ export function buildConvictions(
     const actors = new Map(
       (actorIds.length ? loadActors(actorIds) : []).map((a) => [a.id, a]),
     );
-    if (process.env.CI) {
-      for (const r of data.records) {
-        if (r.verifiedBy.startsWith("[")) {
-          errors.push(
-            `${partyId}.json › ${r.id} : verifiedBy « ${r.verifiedBy} » : entrée non relue, refusée en CI`,
-          );
-        }
-      }
-    }
     const records: PublishedRecord[] = data.records
+      .map((r) => ({ ...r, reviewed: !r.verifiedBy.startsWith("[") }))
       .map((r) => {
         if (!r.anActorId) {
           return {

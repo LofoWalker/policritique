@@ -1,0 +1,90 @@
+{
+  "partyId": "les-ecologistes",
+  "coverage": "incomplete",
+  "coverageNote": "Recensement en cours, collecté par IA et en relecture communautaire : la liste peut être lacunaire.",
+  "updatedAt": "2026-11",
+  "records": [
+    {
+      "id": "piolle-2023-favoritisme",
+      "person": "Éric Piolle",
+      "wikidataId": "Q16007948",
+      "partyId": "les-ecologistes",
+      "roleAtTime": "Maire de Grenoble",
+      "category": "Probité",
+      "offence": "Favoritisme",
+      "penalty": "8 000 € d'amende avec sursis",
+      "offenceShort": "Favoritisme",
+      "penaltyShort": "8 000 € d'amende avec sursis",
+      "decidedAt": "2023-09-06",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamné par la chambre correctionnelle de la cour d'appel de Grenoble après une relaxe en première instance (tribunal correctionnel de Valence, 2022) ; absence de pourvoi en cassation non établie par une source enregistrée",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Ne s'est pas représenté aux municipales de 2026 (Public Sénat, 23/02/2026) ; présenté comme « ex-maire écologiste de Grenoble » (LCP, 29/07/2026)",
+      "sources": [
+        {
+          "url": "https://www.lyoncapitale.fr/regions/aura/isere/affaire-de-la-fete-des-thuiles-le-maire-de-grenoble-condamne-a-8-000-euros-d-amende",
+          "title": "Affaire de la fête des Thuiles : le maire de Grenoble condamné à 8 000 euros d'amende",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.lyonmag.com/article/132692/eric-piolle-condamne-la-droite-reclame-sa-demission",
+          "title": "Eric Piolle condamné : la droite réclame sa démission",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/municipales-2026-a-grenoble-une-gauche-desunie-pour-garder-la-mairie",
+          "title": "Municipales 2026 : à Grenoble, une gauche désunie pour garder la mairie",
+          "kind": "press"
+        },
+        {
+          "url": "https://lcp.fr/actualites/barbara-butch-l-ex-maire-ecologiste-de-grenoble-demande-a-jean-luc-melenchon-de-prendre",
+          "title": "Barbara Butch : l'ex-maire écologiste de Grenoble demande à Jean-Luc Mélenchon de prendre...",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/%C3%89ric_Piolle, modifiée le 29 octobre 2026) : infobox « Parti politique EELV/LE », catégorie « Maire membre des Écologistes ». Aucune page de presse de moins de 12 mois n'énonce son appartenance ; suspendu puis retiré du poste de porte-parole des Écologistes (Place Gre'net, 18/09/2026), sans mention de sortie du parti.",
+        "Caractère définitif non établi : Wikipédia écrit « L'édile ne se pourvoit pas en cassation » (réf. Le Dauphiné, non enregistré) ; le communiqué de la ville cité en recherche renvoie une 404. Passer en « final » seulement avec une source lue.",
+        "Qualification exacte retenue par la cour non lue (la presse écrit « pour favoritisme ») : vérifier l'intitulé du délit (atteinte à la liberté d'accès et à l'égalité des candidats dans les marchés publics).",
+        "Titre de la source LCP reconstitué à partir de l'URL et du manifeste : relire le titre exact.",
+        "Wikidata Q16007948 relevé sur la page Wikipédia (piste)."
+      ]
+    },
+    {
+      "id": "onesta-2006-destruction-mais-ogm",
+      "person": "Gérard Onesta",
+      "wikidataId": "Q1351147",
+      "partyId": "les-ecologistes",
+      "roleAtTime": "Député européen",
+      "category": "Autre",
+      "offence": "Participation à la destruction d'un champ de maïs génétiquement modifié",
+      "penalty": "3 mois de prison avec sursis et 100 000 € d'amende",
+      "offenceShort": "Destruction d'un champ de maïs OGM",
+      "penaltyShort": "3 mois avec sursis, 100 000 € d'amende",
+      "decidedAt": "2006-11",
+      "procedure": "cassation-pending",
+      "procedureNote": "Condamné par la chambre des appels correctionnels de Toulouse ; affaire « devant la Cour de cassation » au 15/11/2006 (Acteurs Publics), issue du pourvoi non trouvée",
+      "stillInOffice": false,
+      "stillInOfficeNote": "Mandat de député européen terminé en 2009 selon Wikipédia (piste, non source)",
+      "sources": [
+        {
+          "url": "https://acteurspublics.fr/articles/immunite-le-parlement-soutient-gerard-onesta/",
+          "title": "Immunité : le Parlement soutient Gérard ONESTA",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/G%C3%A9rard_Onesta, modifiée le 31 mars 2026) : « membre d'Europe Écologie Les Verts (EELV) », infobox « EELV (depuis 2010) », catégorie « Personnalité des Écologistes ». Aucune page de presse de moins de 12 mois.",
+        "decidedAt = mois de l'article (15/11/2006) : la date de l'arrêt de Toulouse n'est pas donnée par la source ; à corriger.",
+        "Qualification exacte non lue : la source décrit les faits (« avoir participé à la destruction d'un champ de maïs génétiquement modifié »), pas l'intitulé du délit retenu.",
+        "Issue du pourvoi en cassation (décision attendue « début 2007 ») non trouvée : statut à mettre à jour.",
+        "Une seule source de presse ; rôle « Député européen » déduit du soutien du Parlement européen décrit par l'article et de Wikipédia (député européen 1999-2009).",
+        "Wikidata Q1351147 relevé sur la page Wikipédia (piste)."
+      ]
+    }
+  ]
+}

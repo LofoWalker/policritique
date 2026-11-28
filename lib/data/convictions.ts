@@ -23,16 +23,6 @@ export function readConvictions(partyId: string): GeneratedConvictions {
   const data = JSON.parse(
     fs.readFileSync(file, "utf8"),
   ) as GeneratedConvictions;
-  // Garde-fou : un site de production ne publie jamais une entrée dont verifiedBy est un
-  // marqueur « [à valider] ». En développement, elles s'affichent pour pouvoir être relues.
-  if (process.env.NODE_ENV === "production") {
-    const unreviewed = data.records.filter((r) => r.verifiedBy.startsWith("["));
-    if (unreviewed.length > 0) {
-      throw new Error(
-        `Condamnations non relues dans ${partyId}.json (${unreviewed.map((r) => r.id).join(", ")}) : remplacer verifiedBy avant tout build de production.`,
-      );
-    }
-  }
   cache.set(partyId, { mtimeMs, data });
   return data;
 }

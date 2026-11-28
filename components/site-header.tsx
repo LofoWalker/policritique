@@ -6,9 +6,14 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-4 px-6 py-4">
         <Link
           href="/"
-          className="font-display text-[22px] font-bold !text-ink no-underline"
+          className="flex flex-col no-underline"
         >
-          [Nom du site]
+          <span className="font-display text-[22px] font-bold leading-tight !text-ink">
+            Policritique
+          </span>
+          <span className="text-[13px] text-muted">
+            Les faits, votre esprit critique.
+          </span>
         </Link>
         <nav className="flex flex-wrap items-center gap-6 text-[15px] font-medium">
           <Link href="/" className="!text-ink no-underline">

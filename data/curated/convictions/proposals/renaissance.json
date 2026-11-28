@@ -1,0 +1,146 @@
+{
+  "_readme": "PROPOSITIONS À RELIRE. Ce dossier n'est PAS lu par le build : rien ici n'est publié. Pour publier une entrée : vérifier chaque information dans les sources, remplacer verifiedBy par votre nom, corriger si besoin, puis la copier dans data/curated/convictions/renaissance.json. Règle d'appartenance : partyId = parti de la personne AUJOURD'HUI (Renaissance), quel que soit son parti au moment des faits. À défaut de page de presse de moins de 12 mois, une page Wikipédia FR modifiée depuis moins de 12 mois est acceptée pour l'appartenance actuelle : elle n'est jamais citée en source et fait l'objet d'une note de relecture. Les sources ci-dessous sont celles qui ont servi à la recherche ; les cases « à confirmer » n'ont pas pu l'être.",
+  "proposals": [
+    {
+      "id": "bridey-2026-detournement-fonds-publics",
+      "person": "Jean-Jacques Bridey",
+      "anActorId": "PA672",
+      "partyId": "renaissance",
+      "roleAtTime": "Député du Val-de-Marne (PS puis LREM) et maire de Fresnes",
+      "category": "Probité",
+      "offence": "Concussion et détournement de fonds publics",
+      "penalty": "2 ans de prison avec sursis ; 75 000 € d'amende ; 5 ans d'inéligibilité avec exécution provisoire",
+      "offenceShort": "Concussion, détournement de fonds publics",
+      "penaltyShort": "2 ans avec sursis, 5 ans d'inéligibilité",
+      "decidedAt": "2026-06-04",
+      "procedure": "first-instance",
+      "procedureNote": "Jugement du tribunal judiciaire de Paris (32e chambre) ; selon Le Parisien, l'intéressé « envisage de faire appel »",
+      "sources": [
+        {
+          "url": "https://www.leparisien.fr/val-de-marne-94/condamne-pour-detournement-de-fonds-publics-lex-maire-de-fresnes-jean-jacques-bridey-va-perdre-son-dernier-mandat-04-06-2026-L3PUD22565AUXGQWPOHWNCFBNM.php",
+          "title": "Condamné pour détournement de fonds publics, l'ex-maire de Fresnes Jean-Jacques Bridey va perdre son dernier mandat",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.leparisien.fr/elections/municipales/municipales-2026-a-fresnes-lancien-maire-jean-jacques-bridey-fait-son-grand-retour-a-cinq-semaines-de-son-proces-27-02-2026-SU4M575D3BFGXCCRI2VRD47B3Q.php",
+          "title": "Municipales 2026 à Fresnes : l'ancien maire Jean-Jacques Bridey fait son grand retour, à cinq semaines de son procès",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Appartenance actuelle : Le Parisien du 04/06/2026 le dit « chef de file Renaissance dans le Val-de-Marne » (moins de 12 mois).",
+        "Appel : seulement « envisage de faire appel » au 04/06/2026 ; appel effectivement formé ou non à vérifier (passer en appeal-pending ou final selon le cas).",
+        "Période des faits (2013-2019) et partie « IRFM » : donnée par Benin Web TV seulement (source secondaire, non citée) ; Le Parisien en accès limité ne la précise pas.",
+        "Benin Web TV qualifie le second chef de « corruption » ; Le Parisien écrit « concussion » : retenu « concussion », à confirmer par le jugement.",
+        "roleAtTime : il était maire de Fresnes jusqu'en 2017 et député 2012-2022 ; fonction exacte pour chaque fait à confirmer."
+      ]
+    },
+    {
+      "id": "iacovelli-2014-escroquerie",
+      "person": "Xavier Iacovelli",
+      "partyId": "renaissance",
+      "roleAtTime": "Conseiller municipal d'opposition de Suresnes (PS)",
+      "category": "Probité",
+      "offence": "Escroquerie (relaxé du chef de faux en écriture)",
+      "penalty": "3 mois de prison avec sursis ; 1 500 € à verser à la ville de Suresnes ; amende de 3 120,46 € solidairement avec la coprévenue",
+      "offenceShort": "Escroquerie",
+      "penaltyShort": "3 mois avec sursis",
+      "decidedAt": "2014-04-10",
+      "procedure": "first-instance",
+      "procedureNote": "Jugement du tribunal de Nanterre ; aucune source de presse lue ne dit s'il y a eu appel",
+      "stillInOffice": true,
+      "stillInOfficeNote": "Sénateur selon Le Parisien du 8 janvier 2026 ; non revérifié depuis",
+      "sources": [
+        {
+          "url": "http://www.leparisien.fr/hauts-de-seine-92/suresnes-xavier-iacovelli-ps-condamne-pour-escroquerie-10-04-2014-3757881.php",
+          "title": "Suresnes : Xavier Iacovelli (PS) condamné pour escroquerie",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.leparisien.fr/elections/municipales/un-attelage-baroque-pour-les-municipales-a-suresnes-xavier-iacovelli-sallie-a-ses-ex-adversaires-lr-08-01-2026-ZRBX6YCMUVFSNG3OIJIKIBN43Q.php",
+          "title": "« Un attelage baroque » : pour les municipales à Suresnes, Xavier Iacovelli s'allie à ses ex-adversaires LR",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Appartenance actuelle : Le Parisien du 08/01/2026 écrit « le sénateur Xavier Iacovelli (Renaissance) » (moins de 12 mois).",
+        "Caractère définitif : Wikipedia parle d'un jugement définitif, non confirmé par une source de presse ou de justice ; rester en first-instance tant que ce n'est pas sourcé.",
+        "Les montants sont ceux du Parisien 2014 (encodage dégradé dans la page sauvegardée : vérifier « 1 500 € » et « 3 120,46 € »).",
+        "Mandat actuel : sénateur au 08/01/2026 ; issue des municipales de mars 2026 à Suresnes non vérifiée."
+      ]
+    },
+    {
+      "id": "olive-2024-prise-illegale-interets",
+      "person": "Karl Olive",
+      "anActorId": "PA795722",
+      "partyId": "renaissance",
+      "roleAtTime": "Maire de Poissy (LR)",
+      "category": "Probité",
+      "offence": "Prise illégale d'intérêts",
+      "penalty": "8 mois de prison avec sursis ; pas de peine d'inéligibilité",
+      "offenceShort": "Prise illégale d'intérêts",
+      "penaltyShort": "8 mois avec sursis",
+      "decidedAt": "2024-11-18",
+      "procedure": "first-instance",
+      "procedureNote": "Jugement du tribunal judiciaire de Versailles ; « Nous allons faire appel de la décision », a indiqué son avocat (AFP)",
+      "sources": [
+        {
+          "url": "https://www.lagazettefrance.fr/article/le-depute-karl-olive-condamne-pour-prise-illegale-d-interets-a-huit-mois-de-prison-avec-sursis",
+          "title": "Le député Karl Olive condamné pour prise illégale d'intérêts à huit mois de prison avec sursis",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-11",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Appartenance actuelle établie seulement par Wikipédia (https://fr.wikipedia.org/wiki/Karl_Olive, modifiée le 3 novembre 2026) : infobox « RE (depuis 2022) », député en fonction. La seule page de presse (AFP, 18 novembre 2024, « député Renaissance ») a plus de 12 mois.",
+        "Appel : seulement annoncé par l'avocat le 18/11/2024 ; Wikipédia (novembre 2026) n'indique aucun arrêt d'appel. Appel formé ou non et issue à vérifier (passer en appeal-pending, appeal-court ou final selon le cas).",
+        "Faits : recrutement du fils d'un collaborateur et logement de fonction attribué au père à redevance sous-évaluée, durant son mandat de maire ; année des faits (2014) donnée seulement par la déclaration de l'intéressé.",
+        "Qualification : le titre AFP écrit « prise illégale d'intérêts », le corps « prise illégale d'intérêt » ; jugement non lu.",
+        "Wikipédia mentionne aussi une condamnation liée à un accident de la route (17 décembre 2021) : aucune page de presse ou de justice sauvegardée, non proposée."
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "person": "Olivier Dussopt",
+      "reason": "Conviction annulled, retrial pending : la condamnation pour favoritisme de la cour d'appel de Paris (7 février 2025) a été annulée par la Cour de cassation, qui renvoie l'affaire (L'Informé, 16 juin 2026)."
+    },
+    {
+      "person": "Laetitia Avia",
+      "reason": "Current membership not established : les pages de presse lues (franceinfo 2023, Brut 17 novembre 2025, plus de 12 mois) la disent « ex-députée LREM », redevenue avocate. Wikipédia (https://fr.wikipedia.org/wiki/Laetitia_Avia, modifiée le 13 juillet 2026) indique seulement « LREM/RE » sans date dans l'infobox et un poste de porte-parole « en fonction depuis le 4 janvier 2018 » marqué [réf. nécessaire] : pas d'appartenance actuelle écrite. Peine confirmée en appel en juillet 2025 (6 mois avec sursis, 2 ans d'inéligibilité, harcèlement moral)."
+    },
+    {
+      "person": "Mustapha Laabid",
+      "reason": "Current membership not established : seule source de presse de 2019 (Public Sénat, « député LREM »). Wikipédia (https://fr.wikipedia.org/wiki/Mustapha_Laabid, modifiée le 12 novembre 2026) indique « PS puis LREM », simple apparenté au groupe LREM en 2021 puis démission du mandat en 2021 : pas d'appartenance actuelle à Renaissance écrite. Condamné en première instance en 2019 pour abus de confiance ; selon Wikipédia, condamné en appel le 4 novembre 2020 et pourvoi rejeté le 16 juin 2021 (non confirmé par une page sauvegardée)."
+    },
+    {
+      "person": "Stéphane Trompille",
+      "reason": "Décision des prud'hommes (2020) : pas une condamnation pénale, hors périmètre."
+    },
+    {
+      "person": "Aurélien Taché",
+      "reason": "Left the party (LFI depuis 2024 selon Wikipedia)."
+    },
+    {
+      "person": "Sandrine Josso",
+      "reason": "Left the party (MoDem depuis 2021 selon Wikipedia)."
+    },
+    {
+      "person": "M'jid El Guerrab",
+      "reason": "Left the party (quitté LREM en 2018 selon Wikipedia)."
+    },
+    {
+      "person": "Pierre Cabaré",
+      "reason": "Left the party (EC depuis 2020 selon Wikipedia)."
+    },
+    {
+      "person": "Jérôme Peyrat",
+      "reason": "Amende pour violences (2020) signalée en recherche : aucune page sauvegardée, parti actuel inconnu."
+    }
+  ]
+}
