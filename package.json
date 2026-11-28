@@ -6,12 +6,21 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "pipeline": "tsx pipeline/run.ts",
+    "convictions": "tsx pipeline/convictions/build.ts",
+    "convictions:candidates": "tsx pipeline/convictions/candidates.ts",
+    "convictions:lookup": "tsx pipeline/convictions/lookup.ts",
+    "programs:lfi": "tsx pipeline/programs/lfi.ts",
+    "programs:build": "tsx pipeline/programs/build.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "0.133.0",
+    "fflate": "0.8.3",
     "next": "16.4.0",
     "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "react-dom": "19.3.0",
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "^4",
@@ -21,6 +30,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.0",
     "tailwindcss": "^4",
+    "tsx": "4.23.15",
     "typescript": "^5"
   }
 }

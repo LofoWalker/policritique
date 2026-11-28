@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# pipeline : données brutes et intermédiaires (volumineuses, reconstructibles)
+/pipeline/raw/
+/pipeline/work/

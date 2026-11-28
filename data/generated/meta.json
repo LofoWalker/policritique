@@ -1,0 +1,104 @@
+{
+  "generatedAt": "2026-10-19T15:21:29.696Z",
+  "dataHash": "00e24ffad631702a52793dc5ec6881afc7dee50e23686c6f8fe26a0a35afac87",
+  "legislature": 17,
+  "period": {
+    "from": "2024-10-08",
+    "to": "2026-10-16"
+  },
+  "scrutinsInStore": 8877,
+  "groups": [
+    {
+      "id": "PO845425",
+      "name": "Droite Républicaine",
+      "abbreviation": "DR",
+      "color": "#8CB0DC"
+    },
+    {
+      "id": "PO845439",
+      "name": "Écologiste et Social",
+      "abbreviation": "EcoS",
+      "color": "#77AA79"
+    },
+    {
+      "id": "PO845407",
+      "name": "Ensemble pour la République",
+      "abbreviation": "EPR",
+      "color": "#7B4591"
+    },
+    {
+      "id": "PO845514",
+      "name": "Gauche Démocrate et Républicaine",
+      "abbreviation": "GDR",
+      "color": "#830E21"
+    },
+    {
+      "id": "PO845470",
+      "name": "Horizons & Indépendants",
+      "abbreviation": "HOR",
+      "color": "#B5E2F9"
+    },
+    {
+      "id": "PO845413",
+      "name": "La France insoumise - Nouveau Front Populaire",
+      "abbreviation": "LFI-NFP",
+      "color": "#C00D0D"
+    },
+    {
+      "id": "PO845454",
+      "name": "Les Démocrates",
+      "abbreviation": "Dem",
+      "color": "#F07E26"
+    },
+    {
+      "id": "PO845485",
+      "name": "Libertés, Indépendants, Outre-mer et Territoires",
+      "abbreviation": "LIOT",
+      "color": "#FFD96F"
+    },
+    {
+      "id": "PO840056",
+      "name": "Non inscrit",
+      "abbreviation": "NI",
+      "color": "#8D949A"
+    },
+    {
+      "id": "PO845401",
+      "name": "Rassemblement National",
+      "abbreviation": "RN",
+      "color": "#313567"
+    },
+    {
+      "id": "PO845419",
+      "name": "Socialistes et apparentés",
+      "abbreviation": "SOC",
+      "color": "#F5B4CE"
+    },
+    {
+      "id": "PO872880",
+      "name": "Union des droites pour la République",
+      "abbreviation": "UDR",
+      "color": "#3367A7"
+    }
+  ],
+  "sources": {
+    "scrutins": {
+      "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
+      "sha256": "62e53a4cb1000987a4778a031b88a0738db83c30888b84da7ef40182e23a0d16",
+      "retrievedAt": "2026-10-19T13:01:00.444Z",
+      "lastModified": "Mon, 19 Oct 2026 04:25:16 GMT"
+    },
+    "organes": {
+      "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_actifs_mandats_actifs_organes/AMO10_deputes_actifs_mandats_actifs_organes.json.zip",
+      "sha256": "092e008b6e33996e87acea33253b9d2f48d2aaebc672b46c1d3b4092d3a7b9c2",
+      "retrievedAt": "2026-10-19T08:55:18.195Z",
+      "lastModified": "Mon, 19 Oct 2026 01:50:39 GMT"
+    },
+    "acteurs": {
+      "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip",
+      "sha256": "e4395e25cbf2964c266a197259b7e33cd3558c6d62c7e1cae14223174a5be1b5",
+      "retrievedAt": "2026-10-19T13:00:04.182Z",
+      "lastModified": "Mon, 19 Oct 2026 00:34:35 GMT"
+    }
+  }
+}

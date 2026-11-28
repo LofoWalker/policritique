@@ -1,0 +1,196 @@
+{
+  "_readme": "PROPOSITIONS À RELIRE. Ce dossier n'est PAS lu par le build : rien ici n'est publié. Pour publier une entrée : vérifier chaque information dans les sources, remplacer verifiedBy par votre nom, corriger si besoin, puis la copier dans data/curated/convictions/la-france-insoumise.json. Les sources ci-dessous sont celles qui ont servi à la recherche ; les cases « à confirmer » n'ont pas pu l'être.",
+  "proposals": [
+    {
+      "id": "quatennens-2022-violences-conjugales",
+      "person": "Adrien Quatennens",
+      "anActorId": "PA720422",
+      "partyId": "la-france-insoumise",
+      "roleAtTime": "Député",
+      "category": "Violences",
+      "offence": "Violences conjugales sans incapacité de travail (octobre-décembre 2021) et messages malveillants répétés (août-septembre 2022)",
+      "penalty": "4 mois de prison avec sursis ; 2 000 € de dommages et intérêts",
+      "decidedAt": "2022-12-13",
+      "procedure": "first-instance",
+      "procedureNote": "Plaider-coupable homologué par le tribunal de Lille ; absence de recours non confirmée par une source",
+      "sources": [
+        {
+          "url": "https://www.macommune.info/le-depute-adrien-quatennens-condamne-a-4-mois-de-prison-avec-sursis",
+          "title": "Le député Adrien Quatennens condamné à 4 mois de prison avec sursis",
+          "kind": "press"
+        },
+        {
+          "url": "https://www.europe1.fr/politique/violences-conjugales-adrien-quatennens-regrette-davoir-un-jour-leve-la-main-et-certains-mots-de-sa-defense-4229366",
+          "title": "Violences conjugales : Adrien Quatennens regrette d'avoir un jour levé la main",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-10",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Pages non lues directement (résumés de recherche) : relire les deux articles.",
+        "Vérifier l'absence d'appel (une homologation reste contestable dix jours) pour pouvoir passer en « final »."
+      ],
+      "offenceShort": "Violences conjugales",
+      "penaltyShort": "4 mois avec sursis"
+    },
+    {
+      "id": "melenchon-2019-rebellion-perquisition",
+      "person": "Jean-Luc Mélenchon",
+      "anActorId": "PA2150",
+      "partyId": "la-france-insoumise",
+      "roleAtTime": "Député et chef de La France insoumise",
+      "category": "Autre",
+      "offence": "Rébellion et provocation lors de la perquisition du siège de LFI (16 octobre 2018)",
+      "penalty": "3 mois de prison avec sursis ; 8 000 € d'amende",
+      "decidedAt": "2019-12-09",
+      "procedure": "first-instance",
+      "procedureNote": "Aucune information sur un appel dans les sources consultées",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/perquisition-a-lfi-jean-luc-melenchon-condamne-a-trois-mois-de-prison-avec-sursis",
+          "title": "Perquisition à LFI : Jean-Luc Mélenchon condamné à trois mois de prison avec sursis",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-10",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Article lu (Public Sénat) : date déduite de la publication du 09/12/2019.",
+        "Chercher si un appel a été formé (par lui ou par le parquet) ; une recherche web mentionne qu'il aurait annoncé ne pas faire appel, non retrouvé dans l'article lu."
+      ],
+      "offenceShort": "Rébellion, provocation",
+      "penaltyShort": "3 mois avec sursis, 8 000 € d'amende"
+    },
+    {
+      "id": "lachaud-2019-perquisition",
+      "person": "Bastien Lachaud",
+      "anActorId": "PA720846",
+      "partyId": "la-france-insoumise",
+      "roleAtTime": "Député",
+      "category": "Autre",
+      "offence": "Infractions liées à la perquisition du siège de LFI du 16 octobre 2018 (qualification précise non indiquée par la source)",
+      "penalty": "Amende (entre 2 000 et 7 000 € selon la source ; montant individuel non indiqué)",
+      "decidedAt": "2019-12-09",
+      "procedure": "first-instance",
+      "procedureNote": "Aucune information sur un appel dans les sources consultées",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/perquisition-a-lfi-jean-luc-melenchon-condamne-a-trois-mois-de-prison-avec-sursis",
+          "title": "Perquisition à LFI : Jean-Luc Mélenchon condamné à trois mois de prison avec sursis",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-10",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Montant exact et qualification retenue pour lui : à chercher (jugement de Bobigny, autre article).",
+        "Appel éventuel : à chercher."
+      ],
+      "offenceShort": "Perquisition LFI de 2018",
+      "penaltyShort": "Amende"
+    },
+    {
+      "id": "bompard-2019-perquisition",
+      "person": "Manuel Bompard",
+      "anActorId": "PA793444",
+      "partyId": "la-france-insoumise",
+      "roleAtTime": "[à confirmer : fonction en octobre 2018]",
+      "category": "Autre",
+      "offence": "Infractions liées à la perquisition du siège de LFI du 16 octobre 2018 (qualification précise non indiquée par la source)",
+      "penalty": "Amende (entre 2 000 et 7 000 € selon la source ; montant individuel non indiqué)",
+      "decidedAt": "2019-12-09",
+      "procedure": "first-instance",
+      "procedureNote": "Aucune information sur un appel dans les sources consultées",
+      "sources": [
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/perquisition-a-lfi-jean-luc-melenchon-condamne-a-trois-mois-de-prison-avec-sursis",
+          "title": "Perquisition à LFI : Jean-Luc Mélenchon condamné à trois mois de prison avec sursis",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-10",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "La source le présente comme eurodéputé, titre porté en 2019 ; sa fonction en octobre 2018 est à établir (le champ doit donner la fonction AU MOMENT DES FAITS).",
+        "Montant et appel : à chercher."
+      ],
+      "offenceShort": "Perquisition LFI de 2018",
+      "penaltyShort": "Amende"
+    },
+    {
+      "id": "melenchon-2022-diffamation-paranagua",
+      "person": "Jean-Luc Mélenchon",
+      "anActorId": "PA2150",
+      "partyId": "la-france-insoumise",
+      "roleAtTime": "Député et chef de La France insoumise",
+      "category": "Diffamation",
+      "offence": "Diffamation envers un ancien journaliste du Monde (publication sur Facebook, février 2018)",
+      "penalty": "1 € de dommages et intérêts ; 2 000 € de frais de justice",
+      "decidedAt": "2022-06-29",
+      "procedure": "appeal-court",
+      "procedureNote": "Condamné en appel ; un pourvoi en cassation n'a pas été recherché",
+      "sources": [
+        {
+          "url": "https://www.lemonde.fr/societe/article/2022/06/29/jean-luc-melenchon-condamne-en-appel-pour-diffamation-envers-un-ancien-journaliste-du-monde_6132610_3224.html",
+          "title": "Jean-Luc Mélenchon condamné en appel pour diffamation envers un ancien journaliste du « Monde »",
+          "kind": "press"
+        },
+        {
+          "url": "https://h24info.ma/?p=594744",
+          "title": "France : Mélenchon condamné en appel pour diffamation envers un ex-journaliste",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-10",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Article du Monde non lu (accès bloqué) : relire. La date du 29/06/2022 vient de l'adresse de l'article et d'une mention « mercredi » (29/06/2022 était un mercredi).",
+        "Ne pas confondre avec une autre procédure (2016, « assassin repenti »), amende de 500 € avec sursis, première instance en 2021.",
+        "Chercher un éventuel pourvoi en cassation."
+      ],
+      "offenceShort": "Diffamation",
+      "penaltyShort": "1 € de dommages et intérêts"
+    },
+    {
+      "id": "delogu-2025-violences-lycee",
+      "person": "Sébastien Delogu",
+      "anActorId": "PA793464",
+      "partyId": "la-france-insoumise",
+      "roleAtTime": "Député",
+      "category": "Violences",
+      "offence": "Violences aggravées sur deux personnels de l'Éducation nationale et refus de prélèvement d'empreintes (blocus du lycée Saint-Exupéry, Marseille, mars 2023)",
+      "penalty": "5 000 € d'amende",
+      "decidedAt": "2025-02-14",
+      "procedure": "first-instance",
+      "procedureNote": "Appel annoncé par l'intéressé ; issue non établie",
+      "sources": [
+        {
+          "url": "https://www.lemonde.fr/politique/article/2025/02/14/sebastien-delogu-depute-lfi-condamne-a-5-000-euros-d-amende-pour-des-violences-lors-du-blocus-d-un-lycee-a-marseille_6546299_823448.html",
+          "title": "Sébastien Delogu, député LFI, condamné à 5 000 euros d'amende pour des violences lors du blocus d'un lycée à Marseille",
+          "kind": "press"
+        },
+        {
+          "url": "https://lanouvelletribune.info/2025/02/france-un-elu-condamne-a-une-amende-pour-violence/",
+          "title": "France : un élu condamné à une amende pour violence",
+          "kind": "press"
+        }
+      ],
+      "verifiedAt": "2026-10",
+      "verifiedBy": "[à valider]",
+      "reviewNotes": [
+        "Article du Monde non lu (accès bloqué) : relire.",
+        "Chercher la décision d'appel (cour d'appel d'Aix-en-Provence) : elle peut avoir eu lieu depuis.",
+        "Procédures distinctes en cours ou récentes (gardes à vue, jugement pour divulgation d'informations personnelles) : à ne pas confondre, aucune n'est une condamnation établie ici."
+      ],
+      "offenceShort": "Violences aggravées",
+      "penaltyShort": "5 000 € d'amende"
+    }
+  ],
+  "excluded": [
+    {
+      "person": "Jean-Hugues Ratenon",
+      "reason": "Wikidata mentionne une condamnation pour conduite en état d'ivresse (2025) : aucune source de presse ou de justice retrouvée. Non saisie tant qu'elle n'est pas confirmée."
+    }
+  ]
+}
