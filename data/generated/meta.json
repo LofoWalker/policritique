@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T15:39:06.439Z",
-  "dataHash": "260c7f375cb47537a710ee13ada24d91505cbf4346391b405a132eba7f6c7a27",
+  "generatedAt": "2026-12-05T04:22:37.573Z",
+  "dataHash": "f27345a06cbb9a5923fe037c85f77a511a79dd89e8d593107baf32d018c3ff99",
   "legislature": 17,
   "period": {
     "from": "2024-10-08",
-    "to": "2026-10-16"
+    "to": "2026-12-04"
   },
-  "scrutinsInStore": 8877,
+  "scrutinsInStore": 10362,
   "groups": [
     {
       "id": "PO845425",
@@ -84,21 +84,21 @@
   "sources": {
     "scrutins": {
       "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
-      "sha256": "62e53a4cb1000987a4778a031b88a0738db83c30888b84da7ef40182e23a0d16",
-      "retrievedAt": "2026-10-19T13:01:00.444Z",
-      "lastModified": "Mon, 19 Oct 2026 04:25:16 GMT"
+      "sha256": "d224cb21ad725bfa930553b002d598110afe6c972e2a282f349baf7590dce6fb",
+      "retrievedAt": "2026-12-05T04:22:31.018Z",
+      "lastModified": "Fri, 04 Dec 2026 23:26:17 GMT"
     },
     "organes": {
       "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_actifs_mandats_actifs_organes/AMO10_deputes_actifs_mandats_actifs_organes.json.zip",
-      "sha256": "092e008b6e33996e87acea33253b9d2f48d2aaebc672b46c1d3b4092d3a7b9c2",
-      "retrievedAt": "2026-10-19T08:55:18.195Z",
-      "lastModified": "Mon, 19 Oct 2026 01:50:39 GMT"
+      "sha256": "f720d63e98dd01c00fc3adf52fbf3d4ae0aa85348f87bbd9f4bad5ee447f5312",
+      "retrievedAt": "2026-12-05T04:22:31.961Z",
+      "lastModified": "Sat, 05 Dec 2026 02:50:39 GMT"
     },
     "acteurs": {
       "url": "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip",
-      "sha256": "e4395e25cbf2964c266a197259b7e33cd3558c6d62c7e1cae14223174a5be1b5",
-      "retrievedAt": "2026-10-19T13:00:04.182Z",
-      "lastModified": "Mon, 19 Oct 2026 00:34:35 GMT"
+      "sha256": "9fed73b0ac8dda7f8fe701a2959b6f5a3508a3eabfbfb7e857b795f02374e6c5",
+      "retrievedAt": "2026-12-05T04:22:34.173Z",
+      "lastModified": "Sat, 05 Dec 2026 01:34:10 GMT"
     }
   }
 }
