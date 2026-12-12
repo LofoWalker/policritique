@@ -5,36 +5,36 @@
   "note": "Le groupe Droite Républicaine réunit les députés LR et apparentés.",
   "period": {
     "from": "2024-10-08",
-    "to": "2026-10-16"
+    "to": "2026-12-11"
   },
   "scopes": {
     "laws": {
       "totals": {
-        "scrutins": 203,
-        "classified": 203,
-        "unclassified": 0
+        "scrutins": 232,
+        "classified": 227,
+        "unclassified": 5
       },
       "themes": [
         {
           "themeId": "economy",
-          "scrutins": 35,
-          "pour": 30,
+          "scrutins": 41,
+          "pour": 35,
           "contre": 3,
-          "abstention": 2
+          "abstention": 3
         },
         {
           "themeId": "social",
-          "scrutins": 49,
-          "pour": 43,
-          "contre": 5,
-          "abstention": 1
+          "scrutins": 59,
+          "pour": 49,
+          "contre": 8,
+          "abstention": 2
         },
         {
           "themeId": "ecology",
-          "scrutins": 10,
-          "pour": 8,
+          "scrutins": 13,
+          "pour": 9,
           "contre": 0,
-          "abstention": 2
+          "abstention": 4
         },
         {
           "themeId": "agriculture",
@@ -45,8 +45,8 @@
         },
         {
           "themeId": "security",
-          "scrutins": 30,
-          "pour": 29,
+          "scrutins": 32,
+          "pour": 31,
           "contre": 0,
           "abstention": 1
         },
@@ -59,22 +59,22 @@
         },
         {
           "themeId": "education",
-          "scrutins": 21,
-          "pour": 17,
+          "scrutins": 22,
+          "pour": 18,
           "contre": 1,
           "abstention": 3
         },
         {
           "themeId": "international",
-          "scrutins": 3,
+          "scrutins": 4,
           "pour": 3,
           "contre": 0,
-          "abstention": 0
+          "abstention": 1
         },
         {
           "themeId": "institutions",
-          "scrutins": 35,
-          "pour": 29,
+          "scrutins": 36,
+          "pour": 30,
           "contre": 4,
           "abstention": 2
         }
@@ -82,31 +82,31 @@
     },
     "all": {
       "totals": {
-        "scrutins": 8550,
-        "classified": 8550,
-        "unclassified": 0
+        "scrutins": 10052,
+        "classified": 9985,
+        "unclassified": 67
       },
       "themes": [
         {
           "themeId": "economy",
-          "scrutins": 2696,
-          "pour": 914,
-          "contre": 1635,
-          "abstention": 147
+          "scrutins": 3384,
+          "pour": 1021,
+          "contre": 2146,
+          "abstention": 217
         },
         {
           "themeId": "social",
-          "scrutins": 2468,
-          "pour": 1405,
-          "contre": 925,
-          "abstention": 138
+          "scrutins": 2988,
+          "pour": 1536,
+          "contre": 1249,
+          "abstention": 203
         },
         {
           "themeId": "ecology",
-          "scrutins": 325,
-          "pour": 126,
-          "contre": 190,
-          "abstention": 9
+          "scrutins": 376,
+          "pour": 151,
+          "contre": 195,
+          "abstention": 30
         },
         {
           "themeId": "agriculture",
@@ -117,44 +117,179 @@
         },
         {
           "themeId": "security",
-          "scrutins": 882,
-          "pour": 302,
-          "contre": 563,
-          "abstention": 17
+          "scrutins": 930,
+          "pour": 319,
+          "contre": 593,
+          "abstention": 18
         },
         {
           "themeId": "immigration",
-          "scrutins": 66,
-          "pour": 9,
+          "scrutins": 67,
+          "pour": 10,
           "contre": 51,
           "abstention": 6
         },
         {
           "themeId": "education",
-          "scrutins": 474,
-          "pour": 205,
-          "contre": 249,
-          "abstention": 20
+          "scrutins": 569,
+          "pour": 208,
+          "contre": 254,
+          "abstention": 107
         },
         {
           "themeId": "international",
-          "scrutins": 415,
-          "pour": 139,
-          "contre": 267,
-          "abstention": 9
+          "scrutins": 426,
+          "pour": 141,
+          "contre": 268,
+          "abstention": 17
         },
         {
           "themeId": "institutions",
-          "scrutins": 692,
-          "pour": 355,
-          "contre": 275,
-          "abstention": 62
+          "scrutins": 713,
+          "pour": 371,
+          "contre": 279,
+          "abstention": 63
         }
       ]
     }
   },
   "notable": {
     "economy": [
+      {
+        "number": "10417",
+        "headline": "Proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-12-10",
+        "title": "l'ensemble de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture).",
+        "textName": "proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10417"
+      },
+      {
+        "number": "10106",
+        "headline": "Projet de loi de finances de fin de gestion pour 2026",
+        "tags": [
+          "Vote final sur le texte",
+          "Projet de loi",
+          "Version commune Assemblée–Sénat"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-11-24",
+        "title": "l'ensemble du projet de loi de finances de fin de gestion pour 2026 (texte de la commission mixte paritaire).",
+        "textName": "projet de loi de finances de fin de gestion pour 2026 (texte de la commission mixte paritaire)",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10106"
+      },
+      {
+        "number": "10103",
+        "headline": "Motion de rejet préalable — Projet de loi de finances de fin de gestion pour 2026",
+        "tags": [
+          "Motion"
+        ],
+        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
+        "summaryMethod": "fixed",
+        "date": "2026-11-24",
+        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, du projet de loi de finances de fin de gestion pour 2026 (texte de la commission mixte paritaire).",
+        "textName": "projet de loi de finances de fin de gestion pour 2026 (texte de la commission mixte paritaire)",
+        "kind": "motion",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10103"
+      },
+      {
+        "number": "10080",
+        "headline": "Proposition de loi visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-11-19",
+        "title": "l'ensemble de la proposition de loi visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer (première lecture).",
+        "textName": "proposition de loi visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer",
+        "kind": "ensemble",
+        "position": "abstention",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10080"
+      },
+      {
+        "number": "10033",
+        "headline": "Proposition de loi visant à exercer l'accès à l'emploi, à pérenniser et à étendre progressivement l'expérimentation « territoires zéro chômeur de longue durée » comme solution de retour à l'emploi pour les personnes privées durablement d'emploi",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Veut rendre durable et étendre peu à peu l'expérimentation « territoires zéro chômeur de longue durée », qui aide à retrouver un emploi les personnes qui en sont privées depuis longtemps.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-11-19",
+        "title": "l'ensemble de la proposition de loi visant à exercer l'accès à l'emploi, à pérenniser et à étendre progressivement l'expérimentation « territoires zéro chômeur de longue durée » comme solution de retour à l'emploi pour les personnes privées durablement d'emploi (deuxième lecture).",
+        "textName": "proposition de loi visant à exercer l'accès à l'emploi, à pérenniser et à étendre progressivement l'expérimentation « territoires zéro chômeur de longue durée » comme solution de retour à l'emploi pour les personnes privées durablement d'emploi",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10033"
+      },
+      {
+        "number": "9905",
+        "headline": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-11-16",
+        "title": "l'ensemble de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle (première lecture).",
+        "textName": "proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9905"
+      },
+      {
+        "number": "9896",
+        "headline": "Motion de rejet préalable — Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+        "tags": [
+          "Motion"
+        ],
+        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
+        "summaryMethod": "fixed",
+        "date": "2026-11-16",
+        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle (première lecture).",
+        "textName": "proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+        "kind": "motion",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9896"
+      },
+      {
+        "number": "9895",
+        "headline": "Projet de loi de finances de fin de gestion pour 2026",
+        "tags": [
+          "Vote final sur le texte",
+          "Projet de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-11-12",
+        "title": "l'ensemble du projet de loi de finances de fin de gestion pour 2026 (première lecture).",
+        "textName": "projet de loi de finances de fin de gestion pour 2026",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9895"
+      },
       {
         "number": "8707",
         "headline": "Motion de rejet préalable — Projet de loi de finances pour 2027",
@@ -1033,6 +1168,193 @@
       }
     ],
     "social": [
+      {
+        "number": "10382",
+        "headline": "Projet de loi relatif à la protection des enfants",
+        "tags": [
+          "Vote final sur le texte",
+          "Projet de loi",
+          "Version commune Assemblée–Sénat"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-12-09",
+        "title": "l'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire).",
+        "textName": "projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire)",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10382"
+      },
+      {
+        "number": "10315",
+        "headline": "Proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-12-03",
+        "title": "l'ensemble de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture).",
+        "textName": "proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
+        "kind": "ensemble",
+        "position": "contre",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10315"
+      },
+      {
+        "number": "10288",
+        "headline": "Proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-12-03",
+        "title": "l'ensemble de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile (deuxième lecture).",
+        "textName": "proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10288"
+      },
+      {
+        "number": "10285",
+        "headline": "Proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-12-02",
+        "title": "l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+        "textName": "proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation",
+        "kind": "ensemble",
+        "position": "contre",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10285"
+      },
+      {
+        "number": "10181",
+        "headline": "Proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-11-30",
+        "title": "l'ensemble de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+        "textName": "proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10181"
+      },
+      {
+        "number": "10168",
+        "headline": "Proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-11-26",
+        "title": "l'ensemble de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+        "textName": "proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10168"
+      },
+      {
+        "number": "10102",
+        "headline": "Projet de loi visant la relance et la décentralisation du logement",
+        "tags": [
+          "Vote final sur le texte",
+          "Projet de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-11-24",
+        "title": "l'ensemble du projet de loi visant la relance et la décentralisation du logement (première lecture).",
+        "textName": "projet de loi visant la relance et la décentralisation du logement",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10102"
+      },
+      {
+        "number": "10062",
+        "headline": "Proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Veut rétablir la confiance et l'équilibre dans les relations entre propriétaires et locataires.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-11-19",
+        "title": "l'ensemble de la proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs (deuxième lecture).",
+        "textName": "proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs",
+        "kind": "ensemble",
+        "position": "contre",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10062"
+      },
+      {
+        "number": "9241",
+        "headline": "Proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-10-29",
+        "title": "l'ensemble de la proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles (première lecture).",
+        "textName": "proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles",
+        "kind": "ensemble",
+        "position": "abstention",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9241"
+      },
+      {
+        "number": "9203",
+        "headline": "Proposition de loi créant un corps de fonctionnaires de catégorie B pour les accompagnants d’élèves en situation de handicap",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-10-29",
+        "title": "l'ensemble de la proposition de loi créant un corps de fonctionnaires de catégorie B pour les accompagnants d’élèves en situation de handicap (première lecture).",
+        "textName": "proposition de loi créant un corps de fonctionnaires de catégorie B pour les accompagnants d’élèves en situation de handicap",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9203"
+      },
+      {
+        "number": "8895",
+        "headline": "Motion de rejet préalable — Projet de loi de financement de la sécurité sociale pour 2027",
+        "tags": [
+          "Motion"
+        ],
+        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
+        "summaryMethod": "fixed",
+        "date": "2026-10-20",
+        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, du projet de loi de financement de la sécurité sociale pour 2027 (première lecture).",
+        "textName": "projet de loi de financement de la sécurité sociale pour 2027",
+        "kind": "motion",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8895"
+      },
       {
         "number": "8694",
         "headline": "Proposition de loi visant à assouplir la procédure d'autorisation des établissements et services sociaux et médico-sociaux à caractère expérimental",
@@ -2019,6 +2341,57 @@
     ],
     "ecology": [
       {
+        "number": "10400",
+        "headline": "Proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-12-10",
+        "title": "l'ensemble de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture).",
+        "textName": "proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie",
+        "kind": "ensemble",
+        "position": "abstention",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10400"
+      },
+      {
+        "number": "10385",
+        "headline": "Proposition de loi relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l'Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d'administration de l'ONF",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-12-10",
+        "title": "l'ensemble de la proposition de loi relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l'Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d'administration de l'ONF (première lecture).",
+        "textName": "proposition de loi relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l'Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d'administration de l'ONF",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10385"
+      },
+      {
+        "number": "10227",
+        "headline": "Proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Veut reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-12-01",
+        "title": "l'ensemble de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture).",
+        "textName": "proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
+        "kind": "ensemble",
+        "position": "abstention",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10227"
+      },
+      {
         "number": "7409",
         "headline": "Proposition de loi visant à relancer les investissements dans le secteur de l'hydroélectricité pour contribuer à la transition énergétique",
         "tags": [
@@ -2568,18 +2941,53 @@
     ],
     "security": [
       {
+        "number": "10363",
+        "headline": "Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi",
+          "Version commune Assemblée–Sénat"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-12-07",
+        "title": "l'ensemble de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (texte de la commission mixte paritaire).",
+        "textName": "proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (texte de la commission mixte paritaire)",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10363"
+      },
+      {
+        "number": "9916",
+        "headline": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+        "tags": [
+          "Vote final sur le texte",
+          "Projet de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-11-17",
+        "title": "l'ensemble du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (première lecture).",
+        "textName": "projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9916"
+      },
+      {
         "number": "8433",
-        "headline": "Projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquilité de nos concitoyens",
+        "headline": "Projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens",
         "tags": [
           "Vote final sur le texte",
           "Projet de loi",
           "Version commune Assemblée–Sénat"
         ],
-        "summary": "Vise à apporter des réponses rapides aux phénomènes qui troublent l'ordre public, la sécurité et la tranquillité des habitants.",
-        "summaryMethod": "llm-assisted",
+        "summary": null,
+        "summaryMethod": null,
         "date": "2026-07-21",
-        "title": "l'ensemble du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquilité de nos concitoyens (texte de la commission mixte paritaire).",
-        "textName": "projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquilité de nos concitoyens (texte de la commission mixte paritaire)",
+        "title": "l'ensemble du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (texte de la commission mixte paritaire).",
+        "textName": "projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (texte de la commission mixte paritaire)",
         "kind": "ensemble",
         "position": "pour",
         "result": "adopted",
@@ -2587,15 +2995,15 @@
       },
       {
         "number": "8432",
-        "headline": "Motion de rejet préalable — Projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquilité de nos concitoyens",
+        "headline": "Motion de rejet préalable — Projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens",
         "tags": [
           "Motion"
         ],
         "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
         "summaryMethod": "fixed",
         "date": "2026-07-21",
-        "title": "la motion de rejet préalable, déposée par Mme Cyrielle Chatelain, du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquilité de nos concitoyens (texte de la commission mixte paritaire).",
-        "textName": "projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquilité de nos concitoyens (texte de la commission mixte paritaire)",
+        "title": "la motion de rejet préalable, déposée par Mme Cyrielle Chatelain, du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (texte de la commission mixte paritaire).",
+        "textName": "projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (texte de la commission mixte paritaire)",
         "kind": "motion",
         "position": "contre",
         "result": "rejected",
@@ -3334,6 +3742,24 @@
     ],
     "education": [
       {
+        "number": "9807",
+        "headline": "Proposition de loi visant à renforcer l'effectivité des droits voisins des éditeurs et des agences de presse",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi",
+          "Version commune Assemblée–Sénat"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-11-12",
+        "title": "l'ensemble de la proposition de loi visant à renforcer l'effectivité des droits voisins des éditeurs et des agences de presse (texte de la commission mixte paritaire).",
+        "textName": "proposition de loi visant à renforcer l'effectivité des droits voisins des éditeurs et des agences de presse (texte de la commission mixte paritaire)",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/9807"
+      },
+      {
         "number": "8695",
         "headline": "Proposition de loi relative à l'expérimentation d'une gouvernance territoriale unifiée pour le centre de ressources, d'expertise et de performance sportive (CREPS) de Vichy",
         "tags": [
@@ -3762,6 +4188,23 @@
     ],
     "international": [
       {
+        "number": "10287",
+        "headline": "Proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-12-03",
+        "title": "l'ensemble de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage (première lecture).",
+        "textName": "proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage",
+        "kind": "ensemble",
+        "position": "abstention",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10287"
+      },
+      {
         "number": "7987",
         "headline": "Proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions",
         "tags": [
@@ -3831,6 +4274,40 @@
       }
     ],
     "institutions": [
+      {
+        "number": "10381",
+        "headline": "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-12-07",
+        "title": "l'ensemble de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture).",
+        "textName": "proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10381"
+      },
+      {
+        "number": "10117",
+        "headline": "Proposition de résolution visant à faire de l’égalité entre les territoires une priorité de l’ensemble des politiques publiques (article 34-1 de la Constitution)",
+        "tags": [
+          "Vote final sur le texte",
+          "Résolution"
+        ],
+        "summary": null,
+        "summaryMethod": null,
+        "date": "2026-11-26",
+        "title": "l'ensemble de la proposition de résolution visant à faire de l’égalité entre les territoires une priorité de l’ensemble des politiques publiques (article 34-1 de la Constitution).",
+        "textName": "proposition de résolution visant à faire de l’égalité entre les territoires une priorité de l’ensemble des politiques publiques (article 34-1 de la Constitution)",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10117"
+      },
       {
         "number": "8421",
         "headline": "Proposition de loi pour une montagne vivante et souveraine",
