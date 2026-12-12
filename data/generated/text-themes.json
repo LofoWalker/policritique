@@ -29,6 +29,12 @@
     "method": "keywords",
     "scrutins": 1
   },
+  "projet de loi autorisant la ratification de l accord de passation conjointe de marche en vue de l acquisition d une plateforme centrale commune pour le mecanisme d ajustement carbone aux frontieres": {
+    "name": "projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanisme d’ajustement carbone aux frontières",
+    "themeId": "immigration",
+    "method": "keywords",
+    "scrutins": 1
+  },
   "projet de loi autorisant la ratification de la convention n 155 sur la securite et la sante des travailleurs 1981": {
     "name": "projet de loi autorisant la ratification de la convention n° 155 sur la sécurité et la santé des travailleurs, 1981",
     "themeId": "social",
@@ -137,6 +143,12 @@
     "method": "keywords",
     "scrutins": 4
   },
+  "projet de loi de financement de la securite sociale pour 2027": {
+    "name": "projet de loi de financement de la sécurité sociale pour 2027",
+    "themeId": "social",
+    "method": "keywords",
+    "scrutins": 203
+  },
   "projet de loi de finances de fin de gestion pour 2024 texte de la commission mixte paritaire": {
     "name": "projet de loi de finances de fin de gestion pour 2024 (texte de la commission mixte paritaire)",
     "themeId": "economy",
@@ -154,6 +166,24 @@
     "themeId": "economy",
     "method": "keywords",
     "scrutins": 1
+  },
+  "projet de loi de finances de fin de gestion pour 2026": {
+    "name": "projet de loi de finances de fin de gestion pour 2026",
+    "themeId": "economy",
+    "method": "keywords",
+    "scrutins": 87
+  },
+  "projet de loi de finances de fin de gestion pour 2026 seconde deliberation": {
+    "name": "projet de loi de finances de fin de gestion pour 2026 (seconde délibération)",
+    "themeId": "economy",
+    "method": "keywords",
+    "scrutins": 1
+  },
+  "projet de loi de finances de fin de gestion pour 2026 texte de la commission mixte paritaire": {
+    "name": "projet de loi de finances de fin de gestion pour 2026 (texte de la commission mixte paritaire)",
+    "themeId": "economy",
+    "method": "keywords",
+    "scrutins": 4
   },
   "projet de loi de finances de fin des gestion pour 2024": {
     "name": "projet de loi de finances de fin des gestion pour 2024",
@@ -183,7 +213,13 @@
     "name": "projet de loi de finances pour 2027",
     "themeId": "economy",
     "method": "keywords",
-    "scrutins": 171
+    "scrutins": 714
+  },
+  "projet de loi de finances pour 2027 seconde deliberation": {
+    "name": "projet de loi de finances pour 2027 (seconde délibération)",
+    "themeId": "economy",
+    "method": "keywords",
+    "scrutins": 1
   },
   "projet de loi de programmation pour la refondation de mayotte": {
     "name": "projet de loi de programmation pour la refondation de Mayotte",
@@ -335,6 +371,18 @@
     "method": "keywords",
     "scrutins": 2
   },
+  "projet de loi relatif a la protection des enfants texte de la commission mixte paritaire": {
+    "name": "projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire)",
+    "themeId": "social",
+    "method": "keywords",
+    "scrutins": 1
+  },
+  "projet de loi relatif a la resilience des infrastructures critiques et au renforcement de la cybersecurite": {
+    "name": "projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+    "themeId": "security",
+    "method": "keywords",
+    "scrutins": 48
+  },
   "projet de loi relatif a la restitution de biens culturels ayant fait l objet d une appropriation illicite texte de la commission mixte paritaire": {
     "name": "projet de loi relatif à la restitution de biens culturels ayant fait l'objet d'une appropriation illicite (texte de la commission mixte paritaire)",
     "themeId": "education",
@@ -401,12 +449,6 @@
     "method": "keywords",
     "scrutins": 2
   },
-  "projet de loi visant a offrir des reponses immediates aux phenomenes troublant l ordre public la securite et la tranquilite de nos concitoyens texte de la commission mixte paritaire": {
-    "name": "projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquilité de nos concitoyens (texte de la commission mixte paritaire)",
-    "themeId": "security",
-    "method": "keywords",
-    "scrutins": 2
-  },
   "projet de loi visant a offrir des reponses immediates aux phenomenes troublant l ordre public la securite et la tranquillite de nos concitoyens": {
     "name": "projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens",
     "themeId": "security",
@@ -418,6 +460,18 @@
     "themeId": "security",
     "method": "keywords",
     "scrutins": 1
+  },
+  "projet de loi visant a offrir des reponses immediates aux phenomenes troublant l ordre public la securite et la tranquillite de nos concitoyens texte de la commission mixte paritaire": {
+    "name": "projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens (texte de la commission mixte paritaire)",
+    "themeId": "security",
+    "method": "keywords",
+    "scrutins": 2
+  },
+  "projet de loi visant la relance et la decentralisation du logement": {
+    "name": "projet de loi visant la relance et la décentralisation du logement",
+    "themeId": "social",
+    "method": "keywords",
+    "scrutins": 137
   },
   "proposition de loi adoptee par le senat pour ameliorer la prise en charge de la sclerose laterale amyotrophique et d autres maladies evolutives graves": {
     "name": "proposition de loi, adoptée par le Sénat, pour améliorer la prise en charge de la sclérose latérale amyotrophique et d'autres maladies évolutives graves",
@@ -461,6 +515,12 @@
     "method": "keywords",
     "scrutins": 1
   },
+  "proposition de loi autorisant le diagnostic preimplantatoire des aneuploidies au benefice des couples et des femmes non mariees engagees dans une demarche d assistance medicale a la procreation": {
+    "name": "proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation",
+    "themeId": "social",
+    "method": "keywords",
+    "scrutins": 14
+  },
   "proposition de loi contre les fraudes aux moyens de paiement scripturaux": {
     "name": "proposition de loi contre les fraudes aux moyens de paiement scripturaux",
     "themeId": "economy",
@@ -476,6 +536,12 @@
   "proposition de loi creant l homicide routier et visant a lutter contre la violence routiere": {
     "name": "proposition de loi créant l'homicide routier et visant à lutter contre la violence routière",
     "themeId": "security",
+    "method": "keywords",
+    "scrutins": 2
+  },
+  "proposition de loi creant un corps de fonctionnaires de categorie b pour les accompagnants d eleves en situation de handicap": {
+    "name": "proposition de loi créant un corps de fonctionnaires de catégorie B pour les accompagnants d’élèves en situation de handicap",
+    "themeId": "social",
     "method": "keywords",
     "scrutins": 2
   },
@@ -550,6 +616,12 @@
     "themeId": "education",
     "method": "keywords",
     "scrutins": 29
+  },
+  "proposition de loi interdisant la cession d animaux de compagnie dans les foires salons et autres manifestations": {
+    "name": "proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations",
+    "themeId": null,
+    "method": "keywords",
+    "scrutins": 31
   },
   "proposition de loi modifiant la definition penale du viol et des agressions sexuelles texte de la commission mixte paritaire": {
     "name": "proposition de loi modifiant la définition pénale du viol et des agressions sexuelles (texte de la commission mixte paritaire)",
@@ -641,6 +713,12 @@
     "method": "keywords",
     "scrutins": 10
   },
+  "proposition de loi portant creation d un ordre national des audioprothesistes": {
+    "name": "proposition de loi portant création d'un ordre national des audioprothésistes",
+    "themeId": null,
+    "method": "keywords",
+    "scrutins": 13
+  },
   "proposition de loi portant creation d un statut de l elu local": {
     "name": "proposition de loi portant création d'un statut de l'élu local",
     "themeId": "institutions",
@@ -683,6 +761,12 @@
     "method": "keywords",
     "scrutins": 3
   },
+  "proposition de loi portant reforme de la loi du 9 fevrier 1895 sur les fraudes en matiere artistique": {
+    "name": "proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
+    "themeId": "economy",
+    "method": "keywords",
+    "scrutins": 1
+  },
   "proposition de loi portant reparation des personnes condamnees pour homosexualite entre 1945 et 1982": {
     "name": "proposition de loi portant réparation des personnes condamnées pour homosexualité entre 1945 et 1982",
     "themeId": "social",
@@ -695,6 +779,12 @@
     "method": "keywords",
     "scrutins": 23
   },
+  "proposition de loi pour proteger durablement les jeunes majeurs de l aide sociale a l enfance et de la protection judiciaire de la jeunesse": {
+    "name": "proposition de loi pour protéger durablement les jeunes majeurs de l'aide sociale à l'enfance et de la protection judiciaire de la jeunesse",
+    "themeId": "education",
+    "method": "keywords",
+    "scrutins": 94
+  },
   "proposition de loi pour proteger l eau potable": {
     "name": "proposition de loi pour protéger l'eau potable",
     "themeId": "ecology",
@@ -705,7 +795,7 @@
     "name": "proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs",
     "themeId": "social",
     "method": "keywords",
-    "scrutins": 22
+    "scrutins": 62
   },
   "proposition de loi pour un demarchage telephonique consenti et une protection renforcee des consommateurs contre les abus": {
     "name": "proposition de loi pour un démarchage téléphonique consenti et une protection renforcée des consommateurs contre les abus",
@@ -881,6 +971,18 @@
     "method": "keywords",
     "scrutins": 1
   },
+  "proposition de loi relative aux modalites de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versees a l office national des forets onf par les collectivites territoriales et personnes morales proprietaires de bois et forets relevant du regime forestier et a la composition du conseil d administration de l onf": {
+    "name": "proposition de loi relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l'Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d'administration de l'ONF",
+    "themeId": "ecology",
+    "method": "keywords",
+    "scrutins": 1
+  },
+  "proposition de loi retablissant le droit commun de la prescription acquisitive dans les collectivites regies par l article 73 de la constitution ainsi qu a saint martin et saint barthelemy": {
+    "name": "proposition de loi rétablissant le droit commun de la prescription acquisitive dans les Collectivités régies par l’article 73 de la Constitution ainsi qu’à Saint-Martin et Saint-Barthélemy",
+    "themeId": "institutions",
+    "method": "keywords",
+    "scrutins": 1
+  },
   "proposition de loi simplifiant l ouverture des debits de boissons en zone rurale": {
     "name": "proposition de loi simplifiant l'ouverture des débits de boissons en zone rurale",
     "themeId": "economy",
@@ -947,6 +1049,12 @@
     "method": "keywords",
     "scrutins": 1
   },
+  "proposition de loi visant a ameliorer l efficacite de l etat au niveau local": {
+    "name": "proposition de loi visant à améliorer l'efficacité de l'État au niveau local",
+    "themeId": null,
+    "method": "keywords",
+    "scrutins": 1
+  },
   "proposition de loi visant a ameliorer la prise en charge des soins et dispositifs specifiques au traitement du cancer du sein par l assurance maladie": {
     "name": "proposition de loi visant à améliorer la prise en charge des soins et dispositifs spécifiques au traitement du cancer du sein par l'assurance maladie",
     "themeId": "social",
@@ -977,6 +1085,12 @@
     "method": "keywords",
     "scrutins": 24
   },
+  "proposition de loi visant a ameliorer les moyens d action de l agence de gestion et de recouvrement des avoirs saisis et confisques et a faciliter l exercice des missions d expert judiciaire texte de la commission mixte paritaire": {
+    "name": "proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (texte de la commission mixte paritaire)",
+    "themeId": "security",
+    "method": "keywords",
+    "scrutins": 1
+  },
   "proposition de loi visant a assouplir la gestion des competences eau et assainissement": {
     "name": "proposition de loi visant à assouplir la gestion des compétences \"eau\" et \"assainissement\"",
     "themeId": "ecology",
@@ -1001,11 +1115,29 @@
     "method": "keywords",
     "scrutins": 8
   },
+  "proposition de loi visant a assurer une meilleure equite en matiere de pension alimentaire pour les familles monoparentales en cas de non respect du droit de visite et d hebergement": {
+    "name": "proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement",
+    "themeId": "social",
+    "method": "keywords",
+    "scrutins": 6
+  },
+  "proposition de loi visant a conforter la filiere cinematographique en france": {
+    "name": "proposition de loi visant à conforter la filière cinématographique en France",
+    "themeId": null,
+    "method": "keywords",
+    "scrutins": 10
+  },
   "proposition de loi visant a convertir des centrales a charbon vers des combustibles moins emetteurs en dioxyde de carbone pour permettre une transition ecologique plus juste socialement": {
     "name": "proposition de loi visant à convertir des centrales à charbon vers des combustibles moins émetteurs en dioxyde de carbone pour permettre une transition écologique plus juste socialement",
     "themeId": "ecology",
     "method": "keywords",
     "scrutins": 2
+  },
+  "proposition de loi visant a creer un parcours de soins integralement pris en charge par la securite sociale pour toutes les victimes de violences sexuelles": {
+    "name": "proposition de loi visant à créer un parcours de soins intégralement pris en charge par la sécurité sociale pour toutes les victimes de violences sexuelles",
+    "themeId": "social",
+    "method": "keywords",
+    "scrutins": 38
   },
   "proposition de loi visant a creer une croix de la valeur des sapeurs pompiers volontaires et professionnels": {
     "name": "proposition de loi visant à créer une croix de la valeur des sapeurs-pompiers volontaires et professionnels",
@@ -1059,13 +1191,25 @@
     "name": "proposition de loi visant à exercer l’accès à l’emploi, à pérenniser et à étendre progressivement l’expérimentation « territoires zéro chômeur de longue durée » comme solution de retour à l’emploi pour les personnes privées durablement d’emploi",
     "themeId": "economy",
     "method": "keywords",
-    "scrutins": 28
+    "scrutins": 29
+  },
+  "proposition de loi visant a faciliter la creation et le fonctionnement des communes nouvelles": {
+    "name": "proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles",
+    "themeId": "institutions",
+    "method": "keywords",
+    "scrutins": 18
   },
   "proposition de loi visant a faciliter la transformation des bureaux et autres batiments en logements texte de la commission mixte paritaire": {
     "name": "proposition de loi visant à faciliter la transformation des bureaux et autres bâtiments en logements (texte de la commission mixte paritaire)",
     "themeId": "social",
     "method": "keywords",
     "scrutins": 1
+  },
+  "proposition de loi visant a faciliter le financement de la renovation energetique par les economies d energie": {
+    "name": "proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie",
+    "themeId": "ecology",
+    "method": "keywords",
+    "scrutins": 5
   },
   "proposition de loi visant a faciliter le maintien en retention des personnes condamnees pour des faits d une particuliere gravite et presentant de forts risques de recidive": {
     "name": "proposition de loi visant à faciliter le maintien en rétention des personnes condamnées pour des faits d’une particulière gravité et présentant de forts risques de récidive",
@@ -1078,6 +1222,18 @@
     "themeId": "security",
     "method": "keywords",
     "scrutins": 28
+  },
+  "proposition de loi visant a favoriser le travail en continu et en journee via la commande publique afin d ameliorer les conditions relatives au domaine social et a l emploi": {
+    "name": "proposition de loi visant à favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi",
+    "themeId": "economy",
+    "method": "keywords",
+    "scrutins": 10
+  },
+  "proposition de loi visant a garantir l acces a un panier diversifie de denrees alimentaires favorables a la sante et vendues a prix coutant": {
+    "name": "proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
+    "themeId": "social",
+    "method": "keywords",
+    "scrutins": 27
   },
   "proposition de loi visant a garantir l egal acces de tous a l accompagnement et aux soins palliatifs": {
     "name": "proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs",
@@ -1151,6 +1307,12 @@
     "method": "manual",
     "scrutins": 3
   },
+  "proposition de loi visant a instaurer une negociation obligatoire sur la situation des parents isoles": {
+    "name": "proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés",
+    "themeId": null,
+    "method": "keywords",
+    "scrutins": 1
+  },
   "proposition de loi visant a instaurer une procedure simplifiee de recouvrement des creances commerciales incontestees": {
     "name": "proposition de loi visant à instaurer une procédure simplifiée de recouvrement des créances commerciales incontestées",
     "themeId": "security",
@@ -1187,6 +1349,12 @@
     "method": "keywords",
     "scrutins": 177
   },
+  "proposition de loi visant a la reparation des prejudices resultant de la traite et de l esclavage": {
+    "name": "proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage",
+    "themeId": "international",
+    "method": "keywords",
+    "scrutins": 1
+  },
   "proposition de loi visant a lever dans les territoires d outre mer l interdiction de recherche d exploration et d exploitation des hydrocarbures": {
     "name": "proposition de loi visant à lever dans les territoires d'outre-mer l'interdiction de recherche, d'exploration et d'exploitation des hydrocarbures",
     "themeId": "education",
@@ -1204,6 +1372,12 @@
     "themeId": "agriculture",
     "method": "keywords",
     "scrutins": 2
+  },
+  "proposition de loi visant a limiter a deux ans le versement du rsa pour les personnes aptes a travailler": {
+    "name": "proposition de loi visant à limiter à deux ans le versement du RSA pour les personnes aptes à travailler)",
+    "themeId": "economy",
+    "method": "keywords",
+    "scrutins": 3
   },
   "proposition de loi visant a lutter contre la disparition des terres agricoles et renforcer la regulation des prix du foncier agricole": {
     "name": "proposition de loi visant à lutter contre la disparition des terres agricoles et renforcer la régulation des prix du foncier agricole",
@@ -1223,6 +1397,12 @@
     "method": "keywords",
     "scrutins": 1
   },
+  "proposition de loi visant a lutter contre la vie chere en renforcant le droit de la concurrence et de la regulation economique outre mer": {
+    "name": "proposition de loi visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer",
+    "themeId": "economy",
+    "method": "keywords",
+    "scrutins": 18
+  },
   "proposition de loi visant a lutter contre les deserts medicaux d initiative transpartisane": {
     "name": "proposition de loi visant à lutter contre les déserts médicaux, d'initiative transpartisane",
     "themeId": "social",
@@ -1241,6 +1421,12 @@
     "method": "manual",
     "scrutins": 5
   },
+  "proposition de loi visant a maintenir les pharmacies existantes dans les communes rurales": {
+    "name": "proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales",
+    "themeId": "social",
+    "method": "keywords",
+    "scrutins": 51
+  },
   "proposition de loi visant a mettre en place un programme de soutien a l innovation therapeutique contre les cancers les maladies rares et les maladies orphelines de l enfant": {
     "name": "proposition de loi visant à mettre en place un programme de soutien à l'innovation thérapeutique contre les cancers, les maladies rares et les maladies orphelines de l'enfant",
     "themeId": "social",
@@ -1258,6 +1444,18 @@
     "themeId": "social",
     "method": "manual",
     "scrutins": 3
+  },
+  "proposition de loi visant a mettre fin au devoir conjugal texte de la commission mixte paritaire": {
+    "name": "proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire)",
+    "themeId": null,
+    "method": "keywords",
+    "scrutins": 1
+  },
+  "proposition de loi visant a mieux indemniser les degats sur les biens immobiliers causes par le retrait gonflement de l argile": {
+    "name": "proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile",
+    "themeId": "social",
+    "method": "keywords",
+    "scrutins": 1
   },
   "proposition de loi visant a moderniser et reequilibrer le fonctionnement du titre restaurant": {
     "name": "proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
@@ -1403,6 +1601,12 @@
     "method": "keywords",
     "scrutins": 3
   },
+  "proposition de loi visant a proteger nos forets en encadrant les coupes rases": {
+    "name": "proposition de loi visant à protéger nos forêts en encadrant les coupes rases",
+    "themeId": "ecology",
+    "method": "keywords",
+    "scrutins": 33
+  },
   "proposition de loi visant a reconnaitre la responsabilite de l etat et a indemniser les victimes du chlordecone": {
     "name": "proposition de loi visant à reconnaître la responsabilité de l'État et à indemniser les victimes du chlordécone",
     "themeId": "security",
@@ -1416,16 +1620,16 @@
     "scrutins": 3
   },
   "proposition de loi visant a reconnaitre les victimes de l exposition aux essais nucleaires francais et a ameliorer leur indemnisation": {
-    "name": "proposition de loi visant à reconnaître les victimes de l'exposition aux essais nucléaires français et à améliorer leur indemnisation",
+    "name": "proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
     "themeId": "ecology",
     "method": "keywords",
-    "scrutins": 12
+    "scrutins": 24
   },
   "proposition de loi visant a reconnaitre une politique nationale d adaptation au changement climatique et a adapter les mecanismes d assurance": {
     "name": "proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance",
     "themeId": "ecology",
     "method": "keywords",
-    "scrutins": 8
+    "scrutins": 21
   },
   "proposition de loi visant a reconnaitre une presomption de legitime defense pour les forces de l ordre dans l exercice de leurs fonctions": {
     "name": "proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions",
@@ -1511,6 +1715,12 @@
     "method": "keywords",
     "scrutins": 2
   },
+  "proposition de loi visant a renforcer l effectivite des droits voisins des editeurs et des agences de presse texte de la commission mixte paritaire": {
+    "name": "proposition de loi visant à renforcer l'effectivité des droits voisins des éditeurs et des agences de presse (texte de la commission mixte paritaire)",
+    "themeId": "education",
+    "method": "keywords",
+    "scrutins": 1
+  },
   "proposition de loi visant a renforcer l enseignement de la defense nationale dans le cadre du parcours de citoyennete": {
     "name": "proposition de loi visant à renforcer l'enseignement de la défense nationale dans le cadre du parcours de citoyenneté",
     "themeId": "international",
@@ -1540,6 +1750,12 @@
     "themeId": "agriculture",
     "method": "keywords",
     "scrutins": 7
+  },
+  "proposition de loi visant a renforcer la protection et l accompagnement des dirigeants d entreprise confrontes a la maladie": {
+    "name": "proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie",
+    "themeId": "economy",
+    "method": "keywords",
+    "scrutins": 16
   },
   "proposition de loi visant a renforcer la securite des professionnels de sante texte de la commission mixte paritaire": {
     "name": "proposition de loi visant à renforcer la sécurité des professionnels de santé (texte de la commission mixte paritaire)",
@@ -1612,6 +1828,18 @@
     "themeId": "immigration",
     "method": "keywords",
     "scrutins": 2
+  },
+  "proposition de loi visant a renforcer les interdictions de detenir un animal et a garantir leur controle": {
+    "name": "proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle",
+    "themeId": null,
+    "method": "keywords",
+    "scrutins": 23
+  },
+  "proposition de loi visant a renforcer les interdictions de detenir un animal et a garantir leur controle national": {
+    "name": "proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle national",
+    "themeId": null,
+    "method": "keywords",
+    "scrutins": 1
   },
   "proposition de loi visant a renforcer les outils de regulation des meubles de tourisme a l echelle locale texte de la commission mixte paritaire": {
     "name": "proposition de loi visant à renforcer les outils de régulation des meublés de tourisme à l'échelle locale (texte de la commission mixte paritaire)",
@@ -1709,11 +1937,23 @@
     "method": "keywords",
     "scrutins": 5
   },
+  "proposition de loi visant a suspendre les prestations sociales pour les fraudeurs multirecidivistes": {
+    "name": "proposition de loi visant à suspendre les prestations sociales pour les fraudeurs multirécidivistes",
+    "themeId": "economy",
+    "method": "keywords",
+    "scrutins": 4
+  },
   "proposition de loi visant a valoriser la reserve communale de securite civile": {
     "name": "proposition de loi visant à valoriser la réserve communale de sécurité civile",
     "themeId": "security",
     "method": "keywords",
     "scrutins": 20
+  },
+  "proposition de loi visant au renforcement de l attractivite de l epargne salariale et a la mise en uvre d une procedure de deblocage exceptionnelle": {
+    "name": "proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+    "themeId": "economy",
+    "method": "keywords",
+    "scrutins": 10
   },
   "proposition de loi visant au retablissement du delit de sejour irregulier": {
     "name": "proposition de loi visant au rétablissement du délit de séjour irrégulier",
@@ -1751,6 +1991,12 @@
     "method": "keywords",
     "scrutins": 28
   },
+  "proposition de resolution europeenne en faveur d un traite juridiquement contraignant prevoyant des interdictions et des reglementations concernant les systemes d armes letales autonomes et de l elaboration d une position commune europeenne sur ce sujet": {
+    "name": "proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
+    "themeId": "international",
+    "method": "keywords",
+    "scrutins": 7
+  },
   "proposition de resolution europeenne relative a l adoption et a la mise en uvre d exigences a l importation pour le respect de normes de production equivalentes aux normes de production essentielles en matiere de sante d environnement de biodiversite et de bien etre animal applicables dans l union europeenne": {
     "name": "proposition de résolution européenne relative à l’adoption et à la mise en œuvre d’exigences à l’importation pour le respect de normes de production équivalentes aux normes de production essentielles, en matière de santé, d’environnement, de biodiversité et de bien-être animal applicables dans l’Union européenne",
     "themeId": "ecology",
@@ -1762,6 +2008,12 @@
     "themeId": "social",
     "method": "keywords",
     "scrutins": 2
+  },
+  "proposition de resolution europeenne relative a la revision de la directive services de medias audiovisuels et a la defense de l exception culturelle europeenne": {
+    "name": "proposition de résolution européenne relative à la révision de la directive « Services de médias audiovisuels » et à la défense de l'exception culturelle européenne",
+    "themeId": "international",
+    "method": "keywords",
+    "scrutins": 1
   },
   "proposition de resolution europeenne visant a condamner la derive illiberale et autoritaire du gouvernement georgien et a reaffirmer notre soutien au destin europeen de la georgie": {
     "name": "proposition de résolution européenne visant à condamner la dérive illibérale et autoritaire du gouvernement géorgien et à réaffirmer notre soutien au destin européen de la Géorgie",
@@ -1792,6 +2044,12 @@
     "themeId": "economy",
     "method": "keywords",
     "scrutins": 6
+  },
+  "proposition de resolution europeenne visant a reviser la definition de l uvre europeenne": {
+    "name": "proposition de résolution européenne visant à réviser la définition de l'œuvre européenne",
+    "themeId": "international",
+    "method": "keywords",
+    "scrutins": 2
   },
   "proposition de resolution europeenne visant a sauvegarder et renforcer le financement en faveur de la lutte contre le virus de l immunodeficience humaine": {
     "name": "proposition de résolution européenne visant à sauvegarder et renforcer le financement en faveur de la lutte contre le virus de l'immunodéficience humaine",
@@ -1897,6 +2155,18 @@
   },
   "proposition de resolution visant a evaluer precisement le cout reel et societal de l insecurite routiere et son impact sur les finances publiques article 34 1 de la constitution": {
     "name": "proposition de résolution visant à évaluer précisément le coût réel et sociétal de l’insécurité routière et son impact sur les finances publiques (article 34-1 de la Constitution)",
+    "themeId": "institutions",
+    "method": "keywords",
+    "scrutins": 1
+  },
+  "proposition de resolution visant a faire de l egalite entre les territoires une priorite de l ensemble des politiques publiques article 34 1 de la constitution": {
+    "name": "proposition de résolution visant à faire de l’égalité entre les territoires une priorité de l’ensemble des politiques publiques (article 34-1 de la Constitution)",
+    "themeId": "institutions",
+    "method": "keywords",
+    "scrutins": 1
+  },
+  "proposition de resolution visant a faire reconnaitre l origine professionnelle du cancer du sein article 34 1 de la constitution": {
+    "name": "proposition de résolution visant à faire reconnaître l'origine professionnelle du cancer du sein (article 34-1 de la Constitution)",
     "themeId": "institutions",
     "method": "keywords",
     "scrutins": 1
