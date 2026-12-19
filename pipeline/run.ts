@@ -1,7 +1,10 @@
+import path from "node:path";
 import { buildVotes } from "./build";
+import { PATHS } from "./config";
 import { buildConvictions } from "./convictions/build";
 import { classifyTexts } from "./classify";
 import { fetchSources } from "./fetch";
+import { readJson } from "./lib/io";
 import { normalizeScrutins } from "./normalize";
 import { writeReport } from "./report";
 import { summarizeNewTexts } from "./summarize";
@@ -17,6 +20,10 @@ import { summarizeNewTexts } from "./summarize";
  */
 async function main() {
   const args = new Set(process.argv.slice(2));
+  const published = readJson<{ scrutinsInStore?: number }>(
+    path.join(PATHS.generated, "meta.json"),
+    {},
+  ).scrutinsInStore;
   if (!args.has("--offline")) await fetchSources(args.has("--force"));
   const normalized = normalizeScrutins();
   const classified = classifyTexts();
@@ -25,7 +32,7 @@ async function main() {
   buildConvictions();
 
   writeReport({
-    scrutinsAdded: normalized.added,
+    scrutinsAdded: normalized.total - (published ?? 0),
     scrutinsTotal: normalized.total,
     textsClassified: classified.created,
     textsWithoutTheme: classified.unclassified,
