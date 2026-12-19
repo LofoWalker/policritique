@@ -26,13 +26,13 @@ jobs:
       - run: npm run lint
       - run: npm run build
 
-      - name: Upload to OVH hosting over FTPS
+      - name: Upload to OVH hosting over FTP
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.OVH_FTP_SERVER }}
           username: ${{ secrets.OVH_FTP_USERNAME }}
           password: ${{ secrets.OVH_FTP_PASSWORD }}
-          protocol: ftps
+          protocol: ftp
           local-dir: ./out/
           server-dir: ./www/
