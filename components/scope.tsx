@@ -87,9 +87,3 @@ export function ScopeToggle({ totals }: { totals: ScopeTotals }) {
     </div>
   );
 }
-
-/** Valeur (ex. part d'un thème) qui suit la vue choisie. */
-export function ScopedValue({ values }: { values: Record<VoteScope, string> }) {
-  const scope = useScope();
-  return <>{values[scope]}</>;
-}

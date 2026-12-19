@@ -117,16 +117,3 @@ export const PROCEDURE_HELP: Record<ConvictionProcedure, string> = {
   "cassation-pending":
     "Un pourvoi en cassation a été formé et n'est pas encore jugé.",
 };
-
-export function signedPoints(n: number): string {
-  if (n > 0) return `+${n} pts`;
-  if (n < 0) return `−${Math.abs(n)} pts`;
-  return "0 pt";
-}
-
-/** Libellé du décalage ; « équilibré » sous 2 points d'écart. */
-export function gapWord(programShare: number, voteShare: number): string {
-  const gap = voteShare - programShare;
-  if (Math.abs(gap) <= 2) return "Équilibré";
-  return gap > 0 ? "Plus voté que promis" : "Moins voté que promis";
-}
