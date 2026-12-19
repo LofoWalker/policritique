@@ -1,9 +1,24 @@
 import type {
   ConvictionCategory,
   ConvictionProcedure,
+  Party,
   PropositionStatus,
   VotePosition,
 } from "@/lib/types";
+
+export const formatNumber = (n: number) => n.toLocaleString("fr-FR");
+
+/** En dessous, une part en % repose sur trop peu de votes pour être lue seule. */
+export const LOW_SAMPLE = 10;
+
+export const ROLE_LABEL: Record<Party["role"], string> = {
+  majority: "Majorité en place",
+  opposition: "Opposition",
+};
+
+export const CANDIDATE_PLACEHOLDER = "Candidat non déclaré";
+
+export const REPO_URL = "https://github.com/LofoWalker/policritique";
 
 export const STATUS_LABEL: Record<PropositionStatus, string> = {
   "voted-for": "Voté pour",
@@ -44,6 +59,16 @@ export const POSITION_STYLE: Record<
   abstention: { bg: "#EEF0F4", fg: "#3A4357", border: "dashed" },
   split: { bg: "#EEE9FA", fg: "#3F2A7A", border: "dashed" },
 };
+
+export const badgeStyle = (style: {
+  bg: string;
+  fg: string;
+  border: "solid" | "dashed";
+}) => ({
+  background: style.bg,
+  color: style.fg,
+  border: `1px ${style.border} ${style.fg}`,
+});
 
 /** Teinte très claire d'une couleur de thème, pour les fonds. */
 export function tint(color: string, percent = 12): string {

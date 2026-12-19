@@ -8,7 +8,7 @@ export function SiteHeader() {
           href="/"
           className="flex flex-col no-underline"
         >
-          <span className="font-display text-[22px] font-bold leading-tight !text-ink">
+          <span className="font-display text-2xl font-medium leading-tight !text-ink">
             Policritique
           </span>
           <span className="text-[13px] text-muted">
@@ -25,7 +25,7 @@ export function SiteHeader() {
           <Link href="/sources" className="!text-ink no-underline">
             Sources
           </Link>
-          <span className="rounded-full bg-accent-soft px-3 py-1.5 text-[13px] font-semibold text-accent-ink">
+          <span className="rounded-full bg-accent-soft px-3 py-1.5 text-[13px] font-medium text-accent-ink">
             Présidentielle 2027
           </span>
         </nav>

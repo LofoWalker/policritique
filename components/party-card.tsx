@@ -3,6 +3,7 @@ import type { Party } from "@/lib/types";
 import { PartyLogo } from "@/components/party-logo";
 import { CountUp } from "@/components/count-up";
 import { programAnalysis } from "@/lib/program";
+import { CANDIDATE_PLACEHOLDER, ROLE_LABEL } from "@/lib/labels";
 
 export function PartyCard({ party }: { party: Party }) {
   const analysis = programAnalysis(party.program);
@@ -15,41 +16,39 @@ export function PartyCard({ party }: { party: Party }) {
     // Le conteneur est une grille et la carte une sous-grille de 5 lignes
     // (en-tête, candidat, statut, chiffres, bouton) : les lignes ont la même
     // hauteur d'une carte à l'autre, quelle que soit la longueur des textes.
-    <div className="row-span-5 grid grid-rows-subgrid rounded-2xl border border-line bg-surface p-7">
+    <div className="row-span-5 grid grid-rows-subgrid gap-y-5 rounded-2xl border border-line bg-surface p-7">
       <div className="flex items-center gap-3.5">
         <PartyLogo party={party} width={96} height={56} />
         <div>
-          <div className="font-display text-[22px] font-bold leading-tight">
+          <div className="font-display text-2xl font-medium leading-tight">
             {party.name}
           </div>
-          <div className="text-sm text-muted">
-            {party.role === "majority" ? "Majorité en place" : "Opposition"}
-          </div>
+          <div className="text-sm text-muted">{ROLE_LABEL[party.role]}</div>
         </div>
       </div>
 
       <div className="flex flex-col gap-1.5 text-[15px]">
         <div className="text-muted">Candidat pour 2027</div>
-        <div className="font-semibold">
-          {party.candidate ?? "[Candidat déclaré ou « aucun à ce jour »]"}
+        <div className="font-medium">
+          {party.candidate ?? CANDIDATE_PLACEHOLDER}
         </div>
       </div>
 
       {analysis === "available" ? (
-        <div className="rounded-[10px] bg-[#E3F3EF] px-3.5 py-2.5 text-sm font-semibold text-[#0B4F44]">
+        <div className="rounded-[10px] bg-[#E3F3EF] px-3.5 py-2.5 text-sm font-medium text-[#0B4F44]">
           Programme publié
         </div>
       ) : analysis === "pending" ? (
-        <div className="rounded-[10px] bg-[#E8EEFC] px-3.5 py-2.5 text-sm font-semibold text-[#16379A]">
+        <div className="rounded-[10px] bg-[#E8EEFC] px-3.5 py-2.5 text-sm font-medium text-[#16379A]">
           Programme publié · analyse à venir
         </div>
       ) : (
-        <div className="rounded-[10px] border border-dashed border-[#C98A1B] bg-[#FDF1DC] px-3.5 py-2.5 text-sm font-semibold text-[#6B4100]">
+        <div className="rounded-[10px] border border-dashed border-[#C98A1B] bg-[#FDF1DC] px-3.5 py-2.5 text-sm font-medium text-[#6B4100]">
           Programme non publié à ce jour
         </div>
       )}
 
-      <div className="flex flex-col gap-3 border-t border-line pt-[18px]">
+      <div className="flex flex-col gap-3 border-t border-line pt-5">
         <Stat value={party.lawVoteCount} label="votes sur des lois analysés" />
         {recorded ? (
           <>
@@ -73,7 +72,7 @@ export function PartyCard({ party }: { party: Party }) {
 
       <Link
         href={`/political-party/${party.id}`}
-        className="flex min-h-[46px] items-center justify-center rounded-[10px] bg-ink text-[15px] font-semibold !text-white no-underline"
+        className="flex min-h-11 items-center justify-center rounded-[10px] bg-ink text-[15px] font-medium !text-white no-underline"
       >
         Voir la fiche
       </Link>
@@ -85,7 +84,7 @@ export function PartyCard({ party }: { party: Party }) {
 function Stat({ value, label }: { value: number | null; label: string }) {
   return (
     <div className="flex items-center gap-4">
-      <div className="w-[76px] shrink-0 font-display text-[36px] font-bold leading-none">
+      <div className="w-[76px] shrink-0 font-display text-[36px] font-medium leading-none">
         {value === null ? "—" : <CountUp value={value} />}
       </div>
       <div className="text-[15px] leading-snug text-muted">{label}</div>

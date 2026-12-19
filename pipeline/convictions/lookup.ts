@@ -1,3 +1,4 @@
+import { fold as norm } from "../lib/scrutin-text";
 import { loadActors } from "./office";
 
 /**
@@ -12,12 +13,6 @@ if (!query) {
   console.error('Usage : npm run convictions:lookup -- "Nom"');
   process.exit(1);
 }
-
-const norm = (s: string) =>
-  s
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/\p{Diacritic}/gu, "");
 
 const matches = loadActors().filter((a) =>
   norm(a.fullName).includes(norm(query)),

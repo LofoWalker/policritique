@@ -1,24 +1,23 @@
 import type { ThemeShare, VoteScope } from "@/lib/types";
 import type { ProgramAnalysis } from "@/lib/program";
+import { formatNumber } from "@/lib/labels";
 
 function maxBy<T>(items: T[], score: (item: T) => number): T {
   return items.reduce((a, b) => (score(b) > score(a) ? b : a));
 }
 
-const fmt = (n: number) => n.toLocaleString("fr-FR");
-
 /** Sous-titre indiquant sur quels votes portent les chiffres. */
 export function scopeLabel(scope: VoteScope, total: number): string {
   return scope === "laws"
-    ? `${fmt(total)} votes sur des lois`
-    : `${fmt(total)} scrutins, amendements compris`;
+    ? `${formatNumber(total)} votes sur des lois`
+    : `${formatNumber(total)} scrutins, amendements compris`;
 }
 
 export function compareBrief(
   shares: ThemeShare[],
   scope: VoteScope,
   total: number,
-  analysis: ProgramAnalysis = "available",
+  analysis: ProgramAnalysis,
 ): [string, string] {
   const published = analysis === "available";
   const topVotes = maxBy(shares, (s) => s.voteShare);

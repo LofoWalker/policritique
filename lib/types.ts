@@ -1,3 +1,6 @@
+import type { CATEGORIES } from "@/pipeline/convictions/schema";
+import type { PublishedRecord } from "@/pipeline/convictions/build";
+
 export type Theme = {
   id: string;
   name: string;
@@ -38,14 +41,10 @@ export type Party = {
   convictionsCoverage: ConvictionsCoverage;
 };
 
-/** Nombre de propositions du programme d'un parti pour un thème. */
-export type ThemeCount = {
-  themeId: string;
-  propositions: number;
-};
-
 /** `laws` : votes sur l'ensemble d'une loi. `all` : tous les scrutins, amendements compris. */
 export type VoteScope = "laws" | "all";
+
+export type ScopeTotals = Record<VoteScope, number>;
 
 export type ThemeShare = {
   theme: Theme;
@@ -70,8 +69,6 @@ export type VotePosition = "for" | "against" | "abstention" | "split";
 
 export type LinkedVote = {
   scrutinNumber: string;
-  /** « Motion » pour une motion ; absent pour un vote sur un texte de loi. */
-  kindLabel?: string;
   /** Titre lisible, sans mentions de procédure. */
   headline?: string;
   tags?: string[];
@@ -100,7 +97,8 @@ export type Proposition = {
     chapter: number;
     section: number;
     sectionTitle: string;
-    sectionIntro: string;
+    /** Clé de l'introduction de la section dans les introductions fournies avec la liste. */
+    sectionKey: string;
   };
   /** Mesure phare du programme. */
   isKey?: boolean;
@@ -109,54 +107,16 @@ export type Proposition = {
   linkedVotes: LinkedVote[];
 };
 
-export type ConvictionCategory =
-  | "Probité"
-  | "Financement"
-  | "Fraude fiscale"
-  | "Violences"
-  | "Diffamation"
-  | "Autre";
+export type ConvictionCategory = (typeof CATEGORIES)[number];
 
-export type ConvictionSource = {
-  url: string;
-  title: string;
-  kind: "decision" | "press";
-};
+export type Conviction = Omit<
+  PublishedRecord,
+  "partyId" | "wikidataId" | "anActorId" | "verifiedBy"
+>;
 
-export type ConvictionProcedure =
-  | "final"
-  | "first-instance"
-  | "appeal-court"
-  | "appeal-pending"
-  | "cassation-pending";
+export type ConvictionSource = Conviction["sources"][number];
 
-export type Conviction = {
-  id: string;
-  person: string;
-  roleAtTime: string;
-  category: ConvictionCategory;
-  /** Qualification exacte retenue par la juridiction. */
-  offence: string;
-  penalty: string;
-  offenceShort?: string;
-  penaltyShort?: string;
-  /** Mois ou jour de la décision, déjà mis en forme (ex. « mars 2019 »). */
-  decidedAt: string;
-  /** « final » = définitive. Seules ces condamnations sont comptées. */
-  procedure: ConvictionProcedure;
-  procedureNote?: string;
-  stillInOffice: boolean;
-  stillInOfficeNote: string;
-  /** assemblee : calculé d'après les mandats de l'Assemblée ; manual : saisi à la main. */
-  officeSource: "assemblee" | "manual";
-  /** Mois (AAAA-MM) auquel le statut a été vérifié pour la dernière fois. */
-  verifiedAt: string;
-  sources: ConvictionSource[];
-  /** false : collectée par IA, relecture humaine en cours. */
-  reviewed: boolean;
-  /** Points encore à vérifier, affichés pour la relecture communautaire. */
-  reviewNotes?: string[];
-};
+export type ConvictionProcedure = Conviction["procedure"];
 
 /** `incomplete` : le recensement n'est pas terminé, la liste peut être lacunaire. */
 export type ConvictionsCoverage = "incomplete" | "complete";

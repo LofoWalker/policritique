@@ -198,7 +198,7 @@ function writeSheet(candidates: Candidate[]): void {
     "puis saisir le cas dans `data/curated/convictions/<parti>.json`.",
     "",
   ];
-  for (const [partyId] of Object.entries(SITE_PARTIES)) {
+  for (const partyId of Object.keys(SITE_PARTIES)) {
     const list = candidates.filter((c) => c.siteParties.includes(partyId));
     lines.push(`## ${partyId} (${list.length})`, "");
     for (const c of list) {

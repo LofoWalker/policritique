@@ -4,12 +4,12 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { scopeQuery, useScope } from "@/components/scope";
 
-const TABS = [
-  { segment: "program-vs-votes", label: "Programme vs votes" },
+const TABS: { segment: string; label: string; scoped?: true }[] = [
+  { segment: "program-vs-votes", label: "Programme vs votes", scoped: true },
   { segment: "convictions", label: "Condamnations" },
-  { segment: "votes", label: "Votes" },
+  { segment: "votes", label: "Votes", scoped: true },
   { segment: "program", label: "Programme" },
-] as const;
+];
 
 export function TabNav({
   partyId,
@@ -33,13 +33,9 @@ export function TabNav({
         return (
           <Link
             key={tab.segment}
-            href={
-              tab.segment === "program-vs-votes" || tab.segment === "votes"
-                ? `${href}${query}`
-                : href
-            }
+            href={tab.scoped ? `${href}${query}` : href}
             aria-current={active ? "page" : undefined}
-            className={`flex min-h-12 items-center rounded-xl border px-[22px] text-base font-semibold no-underline ${
+            className={`flex min-h-12 items-center rounded-xl border px-5 text-base font-medium no-underline ${
               active
                 ? "border-ink bg-ink !text-white"
                 : "border-[#B5BCC9] bg-surface !text-ink"

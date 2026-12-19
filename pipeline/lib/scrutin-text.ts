@@ -37,12 +37,15 @@ export function textNameOf(title: string): string | null {
     .trim();
 }
 
-/** Clé de regroupement stable : minuscules, sans accents ni ponctuation. */
-export function textKey(name: string): string {
-  return name
+export const fold = (s: string) =>
+  s
     .toLowerCase()
     .normalize("NFD")
-    .replace(/\p{Diacritic}/gu, "")
+    .replace(/\p{Diacritic}/gu, "");
+
+/** Clé de regroupement stable : minuscules, sans accents ni ponctuation. */
+export function textKey(name: string): string {
+  return fold(name)
     .replace(/[’']/g, " ")
     .replace(/[^a-z0-9 ]+/g, " ")
     .replace(/\s+/g, " ")

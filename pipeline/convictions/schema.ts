@@ -29,14 +29,14 @@ const isoDate = z
   .string()
   .regex(/^\d{4}-\d{2}(-\d{2})?$/, "date au format AAAA-MM ou AAAA-MM-JJ");
 
-export const SourceSchema = z.object({
+const SourceSchema = z.object({
   url: z.url(),
   title: z.string().min(3),
   /** decision : décision de justice ou communiqué officiel d'une juridiction ; press : presse de référence. */
   kind: z.enum(["decision", "press"]),
 });
 
-export const ConvictionRecordSchema = z
+const ConvictionRecordSchema = z
   .object({
     id: z.string().regex(/^[a-z0-9-]+$/),
     person: z.string().min(3),

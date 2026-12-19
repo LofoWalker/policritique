@@ -1,4 +1,4 @@
-import type { Party, ThemeCount } from "@/lib/types";
+import type { Party } from "@/lib/types";
 
 /** Un parti sans les chiffres issus des pipelines (votes, condamnations). */
 export type PartyBase = Omit<
@@ -104,39 +104,3 @@ export const PARTIES: PartyBase[] = [
     program: { status: "unpublished", lastCheckedAt: "novembre 2026" },
   },
 ];
-
-/** Nombre de propositions du programme par parti et par thème (FICTIF). */
-export const THEME_COUNTS: Record<string, ThemeCount[]> = {
-  renaissance: [
-    { themeId: "economy", propositions: 50 },
-    { themeId: "social", propositions: 53 },
-    { themeId: "ecology", propositions: 34 },
-    { themeId: "agriculture", propositions: 9 },
-    { themeId: "security", propositions: 29 },
-    { themeId: "immigration", propositions: 14 },
-    { themeId: "education", propositions: 24 },
-    { themeId: "international", propositions: 17 },
-    { themeId: "institutions", propositions: 12 },
-  ],
-  "rassemblement-national": [
-    { themeId: "economy", propositions: 34 },
-    { themeId: "social", propositions: 34 },
-    { themeId: "ecology", propositions: 8 },
-    { themeId: "agriculture", propositions: 7 },
-    { themeId: "security", propositions: 36 },
-    { themeId: "immigration", propositions: 32 },
-    { themeId: "education", propositions: 16 },
-    { themeId: "international", propositions: 12 },
-    { themeId: "institutions", propositions: 14 },
-  ],
-  "la-france-insoumise": [
-    { themeId: "economy", propositions: 0 },
-    { themeId: "social", propositions: 0 },
-    { themeId: "ecology", propositions: 0 },
-    { themeId: "security", propositions: 0 },
-    { themeId: "immigration", propositions: 0 },
-    { themeId: "education", propositions: 0 },
-    { themeId: "international", propositions: 0 },
-    { themeId: "institutions", propositions: 0 },
-  ],
-};

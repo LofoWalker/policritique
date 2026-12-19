@@ -2,6 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { strFromU8, unzipSync } from "fflate";
 import { PATHS, SOURCES } from "../config";
+import { toArray } from "../lib/io";
+import { fold } from "../lib/scrutin-text";
 
 /**
  * « Toujours en place ? » calculé à partir des mandats de l'Assemblée nationale
@@ -9,13 +11,13 @@ import { PATHS, SOURCES } from "../config";
  * saisis à la main (aucune source ouverte équivalente branchée).
  */
 
-export type DeputyMandate = {
+type DeputyMandate = {
   legislature: number;
   start: string;
   end: string | null;
 };
 
-export type Actor = {
+type Actor = {
   id: string;
   fullName: string;
   birthDate: string | null;
@@ -40,10 +42,8 @@ type RawMandate = {
 
 const str = (v: unknown): string | null =>
   typeof v === "string" && v ? v : null;
-const toArray = <T>(v: T | T[] | undefined): T[] =>
-  v == null ? [] : Array.isArray(v) ? v : [v];
 
-export function parseActor(id: string, raw: Raw): Actor | null {
+function parseActor(id: string, raw: Raw): Actor | null {
   const a = raw.acteur;
   if (!a) return null;
   const ident = a.etatCivil?.ident ?? {};
@@ -84,22 +84,12 @@ export function loadActors(ids?: string[]): Actor[] {
     .filter((a): a is Actor => a !== null);
 }
 
-const MONTHS = [
-  "janvier",
-  "février",
-  "mars",
-  "avril",
-  "mai",
-  "juin",
-  "juillet",
-  "août",
-  "septembre",
-  "octobre",
-  "novembre",
-  "décembre",
-];
 const fmtMonth = (iso: string) =>
-  `${MONTHS[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}`;
+  new Date(iso).toLocaleDateString("fr-FR", {
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
 
 /** Statut de député d'une personne à une date donnée (AAAA-MM-JJ). */
 export function deputyStatus(
@@ -128,10 +118,7 @@ export function deputyStatus(
 /** Comparaison de noms insensible aux accents, à la casse et à l'ordre des mots. */
 export function sameName(a: string, b: string): boolean {
   const norm = (s: string) =>
-    s
-      .toLowerCase()
-      .normalize("NFD")
-      .replace(/\p{Diacritic}/gu, "")
+    fold(s)
       .replace(/[^a-z ]+/g, " ")
       .split(/\s+/)
       .filter(Boolean)

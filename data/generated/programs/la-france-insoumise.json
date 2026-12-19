@@ -6,20 +6,24 @@
   "note": "745 des 831 mesures annoncées ont pu être lues : certaines sections ne figurent pas dans les copies archivées du site du parti.",
   "classification": {
     "method": "llm-assisted",
-    "model": "claude-sonnet-5-5",
-    "classifiedAt": "2026-10",
+    "model": "claude-opus-5-5",
+    "classifiedAt": "2026-11",
     "reviewed": false
   },
   "counts": {
-    "economy": 152,
-    "social": 137,
-    "ecology": 151,
-    "agriculture": 22,
+    "economy": 138,
+    "social": 60,
+    "health": 57,
+    "housing": 18,
+    "ecology": 131,
+    "transport": 19,
+    "agriculture": 27,
     "security": 40,
     "immigration": 12,
-    "education": 105,
-    "international": 79,
-    "institutions": 47,
+    "education": 102,
+    "digital": 22,
+    "international": 77,
+    "institutions": 42,
     "other": 0
   },
   "measures": [
@@ -157,7 +161,7 @@
     },
     {
       "id": "lfi-c1-s6-05",
-      "theme": "education",
+      "theme": "digital",
       "chapter": 1,
       "section": 6,
       "sectionTitle": "La Révolution citoyenne dans les médias",
@@ -509,7 +513,7 @@
     },
     {
       "id": "lfi-c4-s1-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 4,
       "section": 1,
       "sectionTitle": "Une nouvelle étape des libertés et de l’émancipation individuelle",
@@ -531,7 +535,7 @@
     },
     {
       "id": "lfi-c4-s1-04",
-      "theme": "social",
+      "theme": "health",
       "chapter": 4,
       "section": 1,
       "sectionTitle": "Une nouvelle étape des libertés et de l’émancipation individuelle",
@@ -564,7 +568,7 @@
     },
     {
       "id": "lfi-c4-s1-07",
-      "theme": "social",
+      "theme": "health",
       "chapter": 4,
       "section": 1,
       "sectionTitle": "Une nouvelle étape des libertés et de l’émancipation individuelle",
@@ -1323,7 +1327,7 @@
     },
     {
       "id": "lfi-c5-s6-08",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 5,
       "section": 6,
       "sectionTitle": "Refonder l’enseignement supérieur",
@@ -1345,7 +1349,7 @@
     },
     {
       "id": "lfi-c5-s6-10",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 6,
       "sectionTitle": "Refonder l’enseignement supérieur",
@@ -1818,7 +1822,7 @@
     },
     {
       "id": "lfi-c6-s5-14",
-      "theme": "social",
+      "theme": "economy",
       "chapter": 6,
       "section": 5,
       "sectionTitle": "Faire la révolution fiscale",
@@ -2005,7 +2009,7 @@
     },
     {
       "id": "lfi-c7-s2-03",
-      "theme": "economy",
+      "theme": "transport",
       "chapter": 7,
       "section": 2,
       "sectionTitle": "En finir avec l’abandon des Outre-mer",
@@ -2016,7 +2020,7 @@
     },
     {
       "id": "lfi-c7-s2-04",
-      "theme": "social",
+      "theme": "health",
       "chapter": 7,
       "section": 2,
       "sectionTitle": "En finir avec l’abandon des Outre-mer",
@@ -2137,7 +2141,7 @@
     },
     {
       "id": "lfi-c7-s4-02",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 4,
       "sectionTitle": "Éradiquer la pauvreté",
@@ -2236,7 +2240,7 @@
     },
     {
       "id": "lfi-c7-s5-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 5,
       "sectionTitle": "Garantir le droit au logement",
@@ -2247,7 +2251,7 @@
     },
     {
       "id": "lfi-c7-s5-02",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 5,
       "sectionTitle": "Garantir le droit au logement",
@@ -2258,7 +2262,7 @@
     },
     {
       "id": "lfi-c7-s5-03",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 5,
       "sectionTitle": "Garantir le droit au logement",
@@ -2269,7 +2273,7 @@
     },
     {
       "id": "lfi-c7-s5-04",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 5,
       "sectionTitle": "Garantir le droit au logement",
@@ -2280,7 +2284,7 @@
     },
     {
       "id": "lfi-c7-s5-05",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 5,
       "sectionTitle": "Garantir le droit au logement",
@@ -2291,7 +2295,7 @@
     },
     {
       "id": "lfi-c7-s5-06",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 5,
       "sectionTitle": "Garantir le droit au logement",
@@ -2302,7 +2306,7 @@
     },
     {
       "id": "lfi-c7-s5-07",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 5,
       "sectionTitle": "Garantir le droit au logement",
@@ -2313,7 +2317,7 @@
     },
     {
       "id": "lfi-c7-s5-08",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 5,
       "sectionTitle": "Garantir le droit au logement",
@@ -2324,7 +2328,7 @@
     },
     {
       "id": "lfi-c7-s5-09",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 5,
       "sectionTitle": "Garantir le droit au logement",
@@ -2335,7 +2339,7 @@
     },
     {
       "id": "lfi-c7-s5-10",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 5,
       "sectionTitle": "Garantir le droit au logement",
@@ -2346,7 +2350,7 @@
     },
     {
       "id": "lfi-c7-s5-11",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 5,
       "sectionTitle": "Garantir le droit au logement",
@@ -2357,7 +2361,7 @@
     },
     {
       "id": "lfi-c7-s5-12",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 5,
       "sectionTitle": "Garantir le droit au logement",
@@ -2368,7 +2372,7 @@
     },
     {
       "id": "lfi-c7-s5-13",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 5,
       "sectionTitle": "Garantir le droit au logement",
@@ -2379,7 +2383,7 @@
     },
     {
       "id": "lfi-c7-s5-14",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 7,
       "section": 5,
       "sectionTitle": "Garantir le droit au logement",
@@ -2599,7 +2603,7 @@
     },
     {
       "id": "lfi-c7-s9-11",
-      "theme": "social",
+      "theme": "health",
       "chapter": 7,
       "section": 9,
       "sectionTitle": "Protéger les enfants",
@@ -2852,7 +2856,7 @@
     },
     {
       "id": "lfi-c8-s5-03",
-      "theme": "social",
+      "theme": "health",
       "chapter": 8,
       "section": 5,
       "sectionTitle": "Rétablir une assurance-chômage protectrice",
@@ -3017,7 +3021,7 @@
     },
     {
       "id": "lfi-c8-s7-05",
-      "theme": "social",
+      "theme": "health",
       "chapter": 8,
       "section": 7,
       "sectionTitle": "En finir avec la souffrance au travail",
@@ -3226,7 +3230,7 @@
     },
     {
       "id": "lfi-c9-s1-05",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 9,
       "section": 1,
       "sectionTitle": "Créer un état d’urgence sociale",
@@ -3435,7 +3439,7 @@
     },
     {
       "id": "lfi-c9-s3-04",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 9,
       "section": 3,
       "sectionTitle": "Lancer des grands chantiers écologiques, créateurs d’emplois",
@@ -3600,7 +3604,7 @@
     },
     {
       "id": "lfi-c10-s1-10",
-      "theme": "social",
+      "theme": "health",
       "chapter": 10,
       "section": 1,
       "sectionTitle": "Réaliser l’égalité entre les femmes et les hommes",
@@ -3622,7 +3626,7 @@
     },
     {
       "id": "lfi-c10-s1-12",
-      "theme": "social",
+      "theme": "health",
       "chapter": 10,
       "section": 1,
       "sectionTitle": "Réaliser l’égalité entre les femmes et les hommes",
@@ -3633,7 +3637,7 @@
     },
     {
       "id": "lfi-c10-s1-13",
-      "theme": "social",
+      "theme": "health",
       "chapter": 10,
       "section": 1,
       "sectionTitle": "Réaliser l’égalité entre les femmes et les hommes",
@@ -3655,7 +3659,7 @@
     },
     {
       "id": "lfi-c10-s1-15",
-      "theme": "social",
+      "theme": "health",
       "chapter": 10,
       "section": 1,
       "sectionTitle": "Réaliser l’égalité entre les femmes et les hommes",
@@ -3688,7 +3692,7 @@
     },
     {
       "id": "lfi-c10-s2-03",
-      "theme": "social",
+      "theme": "digital",
       "chapter": 10,
       "section": 2,
       "sectionTitle": "Une République universaliste contre le racisme et les discriminations",
@@ -3941,7 +3945,7 @@
     },
     {
       "id": "lfi-c10-s5-02",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 10,
       "section": 5,
       "sectionTitle": "Lever les obstacles à l’autonomie des personnes en situation de handicap",
@@ -3996,7 +4000,7 @@
     },
     {
       "id": "lfi-c10-s5-07",
-      "theme": "social",
+      "theme": "health",
       "chapter": 10,
       "section": 5,
       "sectionTitle": "Lever les obstacles à l’autonomie des personnes en situation de handicap",
@@ -4238,7 +4242,7 @@
     },
     {
       "id": "lfi-c11-s2-06",
-      "theme": "social",
+      "theme": "health",
       "chapter": 11,
       "section": 2,
       "sectionTitle": "Le sport et les corps libérés de l’argent",
@@ -4469,7 +4473,7 @@
     },
     {
       "id": "lfi-c12-s1-11",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 12,
       "section": 1,
       "sectionTitle": "La bifurcation écologique pour une société de l’harmonie",
@@ -4744,7 +4748,7 @@
     },
     {
       "id": "lfi-c13-s2-01",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Développer les transports publics écologiques, repenser la mobilité individuelle",
@@ -4755,7 +4759,7 @@
     },
     {
       "id": "lfi-c13-s2-02",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Développer les transports publics écologiques, repenser la mobilité individuelle",
@@ -4766,7 +4770,7 @@
     },
     {
       "id": "lfi-c13-s2-03",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Développer les transports publics écologiques, repenser la mobilité individuelle",
@@ -4777,7 +4781,7 @@
     },
     {
       "id": "lfi-c13-s2-04",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Développer les transports publics écologiques, repenser la mobilité individuelle",
@@ -4788,7 +4792,7 @@
     },
     {
       "id": "lfi-c13-s2-05",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Développer les transports publics écologiques, repenser la mobilité individuelle",
@@ -4799,7 +4803,7 @@
     },
     {
       "id": "lfi-c13-s2-06",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Développer les transports publics écologiques, repenser la mobilité individuelle",
@@ -4810,7 +4814,7 @@
     },
     {
       "id": "lfi-c13-s2-07",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Développer les transports publics écologiques, repenser la mobilité individuelle",
@@ -4821,7 +4825,7 @@
     },
     {
       "id": "lfi-c13-s2-08",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Développer les transports publics écologiques, repenser la mobilité individuelle",
@@ -4832,7 +4836,7 @@
     },
     {
       "id": "lfi-c13-s2-09",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Développer les transports publics écologiques, repenser la mobilité individuelle",
@@ -4843,7 +4847,7 @@
     },
     {
       "id": "lfi-c13-s2-10",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Développer les transports publics écologiques, repenser la mobilité individuelle",
@@ -4854,7 +4858,7 @@
     },
     {
       "id": "lfi-c13-s2-11",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Développer les transports publics écologiques, repenser la mobilité individuelle",
@@ -4865,7 +4869,7 @@
     },
     {
       "id": "lfi-c13-s2-12",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Développer les transports publics écologiques, repenser la mobilité individuelle",
@@ -4876,7 +4880,7 @@
     },
     {
       "id": "lfi-c13-s2-13",
-      "theme": "economy",
+      "theme": "transport",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Développer les transports publics écologiques, repenser la mobilité individuelle",
@@ -4887,7 +4891,7 @@
     },
     {
       "id": "lfi-c13-s2-14",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Développer les transports publics écologiques, repenser la mobilité individuelle",
@@ -5547,7 +5551,7 @@
     },
     {
       "id": "lfi-c14-s2-15",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 14,
       "section": 2,
       "sectionTitle": "L’eau, enjeu central pour l’Humanité",
@@ -5877,7 +5881,7 @@
     },
     {
       "id": "lfi-c14-s5-01",
-      "theme": "ecology",
+      "theme": "agriculture",
       "chapter": 14,
       "section": 5,
       "sectionTitle": "Rompre avec la maltraitance animale",
@@ -5888,7 +5892,7 @@
     },
     {
       "id": "lfi-c14-s5-02",
-      "theme": "ecology",
+      "theme": "agriculture",
       "chapter": 14,
       "section": 5,
       "sectionTitle": "Rompre avec la maltraitance animale",
@@ -5899,7 +5903,7 @@
     },
     {
       "id": "lfi-c14-s5-03",
-      "theme": "ecology",
+      "theme": "agriculture",
       "chapter": 14,
       "section": 5,
       "sectionTitle": "Rompre avec la maltraitance animale",
@@ -5921,7 +5925,7 @@
     },
     {
       "id": "lfi-c14-s5-05",
-      "theme": "ecology",
+      "theme": "agriculture",
       "chapter": 14,
       "section": 5,
       "sectionTitle": "Rompre avec la maltraitance animale",
@@ -6009,7 +6013,7 @@
     },
     {
       "id": "lfi-c15-s1-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "S’organiser pour faire face aux pandémies",
@@ -6031,7 +6035,7 @@
     },
     {
       "id": "lfi-c15-s1-03",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "S’organiser pour faire face aux pandémies",
@@ -6042,7 +6046,7 @@
     },
     {
       "id": "lfi-c15-s1-04",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "S’organiser pour faire face aux pandémies",
@@ -6053,7 +6057,7 @@
     },
     {
       "id": "lfi-c15-s1-05",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "S’organiser pour faire face aux pandémies",
@@ -6064,7 +6068,7 @@
     },
     {
       "id": "lfi-c15-s1-06",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "S’organiser pour faire face aux pandémies",
@@ -6075,7 +6079,7 @@
     },
     {
       "id": "lfi-c15-s1-07",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "S’organiser pour faire face aux pandémies",
@@ -6086,7 +6090,7 @@
     },
     {
       "id": "lfi-c15-s1-08",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "S’organiser pour faire face aux pandémies",
@@ -6097,7 +6101,7 @@
     },
     {
       "id": "lfi-c15-s1-09",
-      "theme": "economy",
+      "theme": "health",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "S’organiser pour faire face aux pandémies",
@@ -6108,7 +6112,7 @@
     },
     {
       "id": "lfi-c15-s1-10",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "S’organiser pour faire face aux pandémies",
@@ -6119,7 +6123,7 @@
     },
     {
       "id": "lfi-c15-s1-11",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "S’organiser pour faire face aux pandémies",
@@ -6130,7 +6134,7 @@
     },
     {
       "id": "lfi-c15-s1-12",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "S’organiser pour faire face aux pandémies",
@@ -6141,7 +6145,7 @@
     },
     {
       "id": "lfi-c15-s1-13",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "S’organiser pour faire face aux pandémies",
@@ -6152,7 +6156,7 @@
     },
     {
       "id": "lfi-c15-s2-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6163,7 +6167,7 @@
     },
     {
       "id": "lfi-c15-s2-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6174,7 +6178,7 @@
     },
     {
       "id": "lfi-c15-s2-03",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6185,7 +6189,7 @@
     },
     {
       "id": "lfi-c15-s2-04",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6196,7 +6200,7 @@
     },
     {
       "id": "lfi-c15-s2-05",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6207,7 +6211,7 @@
     },
     {
       "id": "lfi-c15-s2-06",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6218,7 +6222,7 @@
     },
     {
       "id": "lfi-c15-s2-07",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6229,7 +6233,7 @@
     },
     {
       "id": "lfi-c15-s2-08",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6240,7 +6244,7 @@
     },
     {
       "id": "lfi-c15-s2-09",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6251,7 +6255,7 @@
     },
     {
       "id": "lfi-c15-s2-10",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6262,7 +6266,7 @@
     },
     {
       "id": "lfi-c15-s2-11",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6273,7 +6277,7 @@
     },
     {
       "id": "lfi-c15-s2-12",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6284,7 +6288,7 @@
     },
     {
       "id": "lfi-c15-s2-13",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6295,7 +6299,7 @@
     },
     {
       "id": "lfi-c15-s2-14",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6306,7 +6310,7 @@
     },
     {
       "id": "lfi-c15-s2-15",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6317,7 +6321,7 @@
     },
     {
       "id": "lfi-c15-s2-16",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6328,7 +6332,7 @@
     },
     {
       "id": "lfi-c15-s2-17",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6339,7 +6343,7 @@
     },
     {
       "id": "lfi-c15-s2-18",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6350,7 +6354,7 @@
     },
     {
       "id": "lfi-c15-s2-19",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6361,7 +6365,7 @@
     },
     {
       "id": "lfi-c15-s2-20",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6372,7 +6376,7 @@
     },
     {
       "id": "lfi-c15-s2-21",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6383,7 +6387,7 @@
     },
     {
       "id": "lfi-c15-s2-22",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 2,
       "sectionTitle": "Faire passer la santé d’abord et reconstruire les établissements de santé publics, notamment les hôpitaux",
@@ -6394,7 +6398,7 @@
     },
     {
       "id": "lfi-c15-s3-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 3,
       "sectionTitle": "Addictions et drogues : il faut changer de stratégie",
@@ -6405,7 +6409,7 @@
     },
     {
       "id": "lfi-c15-s3-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 3,
       "sectionTitle": "Addictions et drogues : il faut changer de stratégie",
@@ -6416,7 +6420,7 @@
     },
     {
       "id": "lfi-c15-s3-03",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 3,
       "sectionTitle": "Addictions et drogues : il faut changer de stratégie",
@@ -6449,7 +6453,7 @@
     },
     {
       "id": "lfi-c15-s3-06",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 3,
       "sectionTitle": "Addictions et drogues : il faut changer de stratégie",
@@ -6482,7 +6486,7 @@
     },
     {
       "id": "lfi-c15-s4-03",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 4,
       "sectionTitle": "En finir avec la malbouffe",
@@ -6493,7 +6497,7 @@
     },
     {
       "id": "lfi-c15-s4-04",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 4,
       "sectionTitle": "En finir avec la malbouffe",
@@ -6504,7 +6508,7 @@
     },
     {
       "id": "lfi-c15-s4-05",
-      "theme": "social",
+      "theme": "health",
       "chapter": 15,
       "section": 4,
       "sectionTitle": "En finir avec la malbouffe",
@@ -6537,7 +6541,7 @@
     },
     {
       "id": "lfi-c15-s4-08",
-      "theme": "social",
+      "theme": "agriculture",
       "chapter": 15,
       "section": 4,
       "sectionTitle": "En finir avec la malbouffe",
@@ -6988,7 +6992,7 @@
     },
     {
       "id": "lfi-c16-s6-04",
-      "theme": "social",
+      "theme": "health",
       "chapter": 16,
       "section": 6,
       "sectionTitle": "Étendre les protections du droit international aux biens communs planétaires",
@@ -7197,7 +7201,7 @@
     },
     {
       "id": "lfi-c16-s7-13",
-      "theme": "social",
+      "theme": "health",
       "chapter": 16,
       "section": 7,
       "sectionTitle": "Pour une politique migratoire humaniste et réaliste",
@@ -7846,7 +7850,7 @@
     },
     {
       "id": "lfi-c18-s2-05",
-      "theme": "economy",
+      "theme": "transport",
       "chapter": 18,
       "section": 2,
       "sectionTitle": "Être à la hauteur de la responsabilité maritime française",
@@ -7956,7 +7960,7 @@
     },
     {
       "id": "lfi-c18-s3-09",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 18,
       "section": 3,
       "sectionTitle": "Relancer la découverte de l’espace",
@@ -7967,7 +7971,7 @@
     },
     {
       "id": "lfi-c18-s4-01",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 18,
       "section": 4,
       "sectionTitle": "Affirmer le caractère d’intérêt général de la révolution numérique",
@@ -7978,7 +7982,7 @@
     },
     {
       "id": "lfi-c18-s4-02",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 18,
       "section": 4,
       "sectionTitle": "Affirmer le caractère d’intérêt général de la révolution numérique",
@@ -7989,7 +7993,7 @@
     },
     {
       "id": "lfi-c18-s4-03",
-      "theme": "institutions",
+      "theme": "digital",
       "chapter": 18,
       "section": 4,
       "sectionTitle": "Affirmer le caractère d’intérêt général de la révolution numérique",
@@ -8000,7 +8004,7 @@
     },
     {
       "id": "lfi-c18-s4-04",
-      "theme": "institutions",
+      "theme": "digital",
       "chapter": 18,
       "section": 4,
       "sectionTitle": "Affirmer le caractère d’intérêt général de la révolution numérique",
@@ -8011,7 +8015,7 @@
     },
     {
       "id": "lfi-c18-s4-05",
-      "theme": "institutions",
+      "theme": "digital",
       "chapter": 18,
       "section": 4,
       "sectionTitle": "Affirmer le caractère d’intérêt général de la révolution numérique",
@@ -8022,7 +8026,7 @@
     },
     {
       "id": "lfi-c18-s4-06",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 18,
       "section": 4,
       "sectionTitle": "Affirmer le caractère d’intérêt général de la révolution numérique",
@@ -8033,7 +8037,7 @@
     },
     {
       "id": "lfi-c18-s5-01",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 18,
       "section": 5,
       "sectionTitle": "Garantir la souveraineté numérique de la France",
@@ -8044,7 +8048,7 @@
     },
     {
       "id": "lfi-c18-s5-02",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 18,
       "section": 5,
       "sectionTitle": "Garantir la souveraineté numérique de la France",
@@ -8055,7 +8059,7 @@
     },
     {
       "id": "lfi-c18-s5-03",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 18,
       "section": 5,
       "sectionTitle": "Garantir la souveraineté numérique de la France",
@@ -8066,7 +8070,7 @@
     },
     {
       "id": "lfi-c18-s5-04",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 18,
       "section": 5,
       "sectionTitle": "Garantir la souveraineté numérique de la France",
@@ -8077,7 +8081,7 @@
     },
     {
       "id": "lfi-c18-s5-05",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 18,
       "section": 5,
       "sectionTitle": "Garantir la souveraineté numérique de la France",
@@ -8088,7 +8092,7 @@
     },
     {
       "id": "lfi-c18-s5-06",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 18,
       "section": 5,
       "sectionTitle": "Garantir la souveraineté numérique de la France",
@@ -8099,7 +8103,7 @@
     },
     {
       "id": "lfi-c18-s5-07",
-      "theme": "institutions",
+      "theme": "digital",
       "chapter": 18,
       "section": 5,
       "sectionTitle": "Garantir la souveraineté numérique de la France",
@@ -8110,7 +8114,7 @@
     },
     {
       "id": "lfi-c18-s5-08",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 18,
       "section": 5,
       "sectionTitle": "Garantir la souveraineté numérique de la France",
@@ -8121,7 +8125,7 @@
     },
     {
       "id": "lfi-c18-s5-09",
-      "theme": "international",
+      "theme": "digital",
       "chapter": 18,
       "section": 5,
       "sectionTitle": "Garantir la souveraineté numérique de la France",
@@ -8132,7 +8136,7 @@
     },
     {
       "id": "lfi-c18-s5-10",
-      "theme": "international",
+      "theme": "digital",
       "chapter": 18,
       "section": 5,
       "sectionTitle": "Garantir la souveraineté numérique de la France",
@@ -8143,7 +8147,7 @@
     },
     {
       "id": "lfi-c18-s5-11",
-      "theme": "education",
+      "theme": "digital",
       "chapter": 18,
       "section": 5,
       "sectionTitle": "Garantir la souveraineté numérique de la France",
@@ -8165,7 +8169,7 @@
     },
     {
       "id": "lfi-c18-s5-13",
-      "theme": "education",
+      "theme": "digital",
       "chapter": 18,
       "section": 5,
       "sectionTitle": "Garantir la souveraineté numérique de la France",
@@ -8176,7 +8180,7 @@
     },
     {
       "id": "lfi-c18-s5-14",
-      "theme": "institutions",
+      "theme": "digital",
       "chapter": 18,
       "section": 5,
       "sectionTitle": "Garantir la souveraineté numérique de la France",

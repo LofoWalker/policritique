@@ -3,10 +3,9 @@
 import Link from "next/link";
 import { useState } from "react";
 import type { ThemeShare, VoteScope } from "@/lib/types";
-import { Donut } from "@/components/donut";
+import { LOW_SAMPLE } from "@/lib/labels";
+import { Donut, themeSlices } from "@/components/donut";
 import { scopeQuery } from "@/components/scope";
-
-const LOW_SAMPLE = 10;
 
 /** Camembert + liste des thèmes pour un seul jeu de données (programme ou votes). */
 export function SingleExplorer({
@@ -32,11 +31,7 @@ export function SingleExplorer({
   return (
     <div className="flex flex-wrap items-center gap-8">
       <Donut
-        slices={shares.map((s) => ({
-          id: s.theme.id,
-          color: s.theme.color,
-          value: share(s),
-        }))}
+        slices={themeSlices(shares, share)}
         label={
           kind === "program"
             ? "Répartition thématique du programme"
@@ -55,6 +50,8 @@ export function SingleExplorer({
             href={`/political-party/${partyId}/program-vs-votes/${s.theme.id}${query}`}
             onMouseEnter={() => setActiveId(s.theme.id)}
             onMouseLeave={() => setActiveId(null)}
+            onFocus={() => setActiveId(s.theme.id)}
+            onBlur={() => setActiveId(null)}
             className={`flex min-h-11 items-center gap-3 border-b border-line-soft px-3 py-2.5 !text-ink no-underline ${
               activeId === s.theme.id ? "bg-accent-soft" : ""
             }`}
@@ -70,7 +67,7 @@ export function SingleExplorer({
               {count(s)} {unit}
               {kind === "votes" && count(s) < LOW_SAMPLE ? " · peu" : ""}
             </span>
-            <span className="w-11 text-right font-semibold tabular-nums">
+            <span className="w-11 text-right font-medium tabular-nums">
               {share(s)} %
             </span>
           </Link>

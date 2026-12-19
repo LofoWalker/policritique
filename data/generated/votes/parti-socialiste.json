@@ -17,17 +17,31 @@
       "themes": [
         {
           "themeId": "economy",
-          "scrutins": 37,
-          "pour": 20,
-          "contre": 9,
-          "abstention": 8
+          "scrutins": 30,
+          "pour": 18,
+          "contre": 5,
+          "abstention": 7
         },
         {
           "themeId": "social",
-          "scrutins": 50,
-          "pour": 44,
+          "scrutins": 19,
+          "pour": 17,
           "contre": 1,
-          "abstention": 5
+          "abstention": 1
+        },
+        {
+          "themeId": "health",
+          "scrutins": 25,
+          "pour": 22,
+          "contre": 0,
+          "abstention": 3
+        },
+        {
+          "themeId": "housing",
+          "scrutins": 10,
+          "pour": 7,
+          "contre": 1,
+          "abstention": 2
         },
         {
           "themeId": "ecology",
@@ -37,18 +51,25 @@
           "abstention": 0
         },
         {
+          "themeId": "transport",
+          "scrutins": 1,
+          "pour": 1,
+          "contre": 0,
+          "abstention": 0
+        },
+        {
           "themeId": "agriculture",
-          "scrutins": 16,
+          "scrutins": 17,
           "pour": 11,
-          "contre": 4,
+          "contre": 5,
           "abstention": 1
         },
         {
           "themeId": "security",
           "scrutins": 31,
-          "pour": 18,
-          "contre": 12,
-          "abstention": 1
+          "pour": 17,
+          "contre": 14,
+          "abstention": 0
         },
         {
           "themeId": "immigration",
@@ -59,10 +80,17 @@
         },
         {
           "themeId": "education",
-          "scrutins": 21,
+          "scrutins": 20,
           "pour": 20,
-          "contre": 1,
+          "contre": 0,
           "abstention": 0
+        },
+        {
+          "themeId": "digital",
+          "scrutins": 3,
+          "pour": 1,
+          "contre": 1,
+          "abstention": 1
         },
         {
           "themeId": "international",
@@ -73,8 +101,8 @@
         },
         {
           "themeId": "institutions",
-          "scrutins": 37,
-          "pour": 27,
+          "scrutins": 36,
+          "pour": 26,
           "contre": 6,
           "abstention": 4
         }
@@ -89,38 +117,59 @@
       "themes": [
         {
           "themeId": "economy",
-          "scrutins": 2751,
-          "pour": 1395,
-          "contre": 1090,
-          "abstention": 266
+          "scrutins": 2680,
+          "pour": 1370,
+          "contre": 1057,
+          "abstention": 253
         },
         {
           "themeId": "social",
-          "scrutins": 2508,
-          "pour": 985,
-          "contre": 1392,
-          "abstention": 131
+          "scrutins": 1147,
+          "pour": 637,
+          "contre": 418,
+          "abstention": 92
+        },
+        {
+          "themeId": "health",
+          "scrutins": 1245,
+          "pour": 304,
+          "contre": 909,
+          "abstention": 32
+        },
+        {
+          "themeId": "housing",
+          "scrutins": 133,
+          "pour": 47,
+          "contre": 71,
+          "abstention": 15
         },
         {
           "themeId": "ecology",
-          "scrutins": 368,
-          "pour": 176,
-          "contre": 164,
-          "abstention": 28
+          "scrutins": 327,
+          "pour": 150,
+          "contre": 151,
+          "abstention": 26
+        },
+        {
+          "themeId": "transport",
+          "scrutins": 27,
+          "pour": 17,
+          "contre": 6,
+          "abstention": 4
         },
         {
           "themeId": "agriculture",
-          "scrutins": 537,
-          "pour": 214,
-          "contre": 256,
+          "scrutins": 543,
+          "pour": 217,
+          "contre": 259,
           "abstention": 67
         },
         {
           "themeId": "security",
-          "scrutins": 893,
-          "pour": 554,
-          "contre": 290,
-          "abstention": 49
+          "scrutins": 902,
+          "pour": 551,
+          "contre": 307,
+          "abstention": 44
         },
         {
           "themeId": "immigration",
@@ -131,10 +180,17 @@
         },
         {
           "themeId": "education",
-          "scrutins": 477,
-          "pour": 257,
-          "contre": 157,
+          "scrutins": 471,
+          "pour": 254,
+          "contre": 154,
           "abstention": 63
+        },
+        {
+          "themeId": "digital",
+          "scrutins": 65,
+          "pour": 35,
+          "contre": 22,
+          "abstention": 8
         },
         {
           "themeId": "international",
@@ -145,9 +201,9 @@
         },
         {
           "themeId": "institutions",
-          "scrutins": 777,
-          "pour": 372,
-          "contre": 364,
+          "scrutins": 771,
+          "pour": 371,
+          "contre": 359,
           "abstention": 41
         }
       ]
@@ -187,24 +243,6 @@
         "position": "pour",
         "result": "adopted",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8693"
-      },
-      {
-        "number": "7408",
-        "headline": "Proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi",
-          "Version commune Assemblée–Sénat"
-        ],
-        "summary": "Vise à faciliter l'accès au logement pour les personnes qui travaillent dans les services publics.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-06-17",
-        "title": "l'ensemble de la proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics (texte de la commission mixte paritaire).",
-        "textName": "proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics (texte de la commission mixte paritaire)",
-        "kind": "ensemble",
-        "position": "contre",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7408"
       },
       {
         "number": "7380",
@@ -272,23 +310,6 @@
         "position": "abstention",
         "result": "adopted",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7039"
-      },
-      {
-        "number": "6541",
-        "headline": "Proposition de loi visant à accélérer le développement du transport maritime à propulsion vélique",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Vise à accélérer le développement du transport maritime à la voile.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-05-12",
-        "title": "l'ensemble de la proposition de loi visant à accélérer le développement du transport maritime à propulsion vélique (première lecture).",
-        "textName": "proposition de loi visant à accélérer le développement du transport maritime à propulsion vélique",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6541"
       },
       {
         "number": "6319",
@@ -443,39 +464,6 @@
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5432"
       },
       {
-        "number": "5427",
-        "headline": "Proposition de loi visant à améliorer la protection des commerçants grâce à l'usage d'outils numériques",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Vise à mieux protéger les commerçants grâce à des outils numériques.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-02-16",
-        "title": "l'ensemble de la proposition de loi visant à améliorer la protection des commerçants grâce à l'usage d'outils numériques (première lecture).",
-        "textName": "proposition de loi visant à améliorer la protection des commerçants grâce à l'usage d'outils numériques",
-        "kind": "ensemble",
-        "position": "contre",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5427"
-      },
-      {
-        "number": "5286",
-        "headline": "Motion de rejet préalable — Proposition de loi visant à améliorer la protection des commerçants grâce à l'usage d'outils numériques",
-        "tags": [
-          "Motion"
-        ],
-        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
-        "summaryMethod": "fixed",
-        "date": "2026-02-02",
-        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi visant à améliorer la protection des commerçants grâce à l'usage d'outils numériques (première lecture).",
-        "textName": "proposition de loi visant à améliorer la protection des commerçants grâce à l'usage d'outils numériques",
-        "kind": "motion",
-        "position": "pour",
-        "result": "rejected",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5286"
-      },
-      {
         "number": "5222",
         "headline": "Proposition de loi visant à exercer l’accès à l’emploi, à pérenniser et à étendre progressivement l’expérimentation « territoires zéro chômeur de longue durée » comme solution de retour à l’emploi pour les personnes privées durablement d’emploi",
         "tags": [
@@ -491,23 +479,6 @@
         "position": "pour",
         "result": "adopted",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5222"
-      },
-      {
-        "number": "4962",
-        "headline": "Proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Vise à faciliter l'accès au logement pour les personnes qui travaillent dans les services publics.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-01-12",
-        "title": "l'ensemble de la proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics (première lecture).",
-        "textName": "proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics",
-        "kind": "ensemble",
-        "position": "abstention",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4962"
       },
       {
         "number": "4442",
@@ -729,22 +700,6 @@
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2214"
       },
       {
-        "number": "2208",
-        "headline": "Motion de rejet préalable — Proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse",
-        "tags": [
-          "Motion"
-        ],
-        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
-        "summaryMethod": "fixed",
-        "date": "2025-06-02",
-        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (première lecture).",
-        "textName": "proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse",
-        "kind": "motion",
-        "position": "abstention",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2208"
-      },
-      {
         "number": "1553",
         "headline": "Proposition de loi visant à protéger les personnes engagées dans un projet parental des discriminations au travail",
         "tags": [
@@ -796,40 +751,6 @@
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1203"
       },
       {
-        "number": "1041",
-        "headline": "Proposition de loi relative au renforcement de la sûreté dans les transports",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi",
-          "Version commune Assemblée–Sénat"
-        ],
-        "summary": "Veut renforcer la sûreté dans les transports, c'est-à-dire la protection des personnes dans les transports.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-03-18",
-        "title": "l'ensemble de la proposition de loi relative au renforcement de la sûreté dans les transports (texte de la commission mixte paritaire).",
-        "textName": "proposition de loi relative au renforcement de la sûreté dans les transports (texte de la commission mixte paritaire)",
-        "kind": "ensemble",
-        "position": "contre",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1041"
-      },
-      {
-        "number": "1040",
-        "headline": "Motion de rejet préalable — Proposition de loi relative au renforcement de la sûreté dans les transports",
-        "tags": [
-          "Motion"
-        ],
-        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
-        "summaryMethod": "fixed",
-        "date": "2025-03-18",
-        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi relative au renforcement de la sûreté dans les transports (texte de la commission mixte paritaire).",
-        "textName": "proposition de loi relative au renforcement de la sûreté dans les transports (texte de la commission mixte paritaire)",
-        "kind": "motion",
-        "position": "pour",
-        "result": "rejected",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1040"
-      },
-      {
         "number": "931",
         "headline": "Proposition de loi simplifiant l'ouverture des débits de boissons en zone rurale",
         "tags": [
@@ -862,39 +783,6 @@
         "position": "pour",
         "result": "adopted",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/898"
-      },
-      {
-        "number": "788",
-        "headline": "Proposition de loi relative à la sûreté dans les transports",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Traite de la sûreté dans les transports, c'est-à-dire de la protection des personnes dans les transports.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-02-11",
-        "title": "l'ensemble de la proposition de loi relative à la sûreté dans les transports (première lecture).",
-        "textName": "proposition de loi relative à la sûreté dans les transports",
-        "kind": "ensemble",
-        "position": "contre",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/788"
-      },
-      {
-        "number": "743",
-        "headline": "Motion de rejet préalable — Proposition de loi relative au renforcement de la sûreté dans les transports",
-        "tags": [
-          "Motion"
-        ],
-        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
-        "summaryMethod": "fixed",
-        "date": "2025-02-10",
-        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi relative au renforcement de la sûreté dans les transports (première lecture).",
-        "textName": "proposition de loi relative au renforcement de la sûreté dans les transports",
-        "kind": "motion",
-        "position": "abstention",
-        "result": "rejected",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/743"
       },
       {
         "number": "682",
@@ -1032,24 +920,6 @@
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/439"
       },
       {
-        "number": "289",
-        "headline": "Proposition de loi visant à renforcer les outils de régulation des meublés de tourisme à l'échelle locale",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi",
-          "Version commune Assemblée–Sénat"
-        ],
-        "summary": "Vise à donner plus d'outils aux communes pour réguler les meublés de tourisme, c'est-à-dire les logements loués aux touristes.",
-        "summaryMethod": "llm-assisted",
-        "date": "2024-11-07",
-        "title": "l'ensemble de la proposition de loi visant à renforcer les outils de régulation des meublés de tourisme à l'échelle locale (texte de la commission mixte paritaire).",
-        "textName": "proposition de loi visant à renforcer les outils de régulation des meublés de tourisme à l'échelle locale (texte de la commission mixte paritaire)",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/289"
-      },
-      {
         "number": "4",
         "headline": "Motion de rejet préalable — Projet de loi relatif aux résultats de la gestion et portant approbation des comptes de l'année 2023",
         "tags": [
@@ -1068,23 +938,6 @@
     ],
     "social": [
       {
-        "number": "8694",
-        "headline": "Proposition de loi visant à assouplir la procédure d'autorisation des établissements et services sociaux et médico-sociaux à caractère expérimental",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Veut rendre plus souple la procédure pour autoriser les établissements et services sociaux et médico-sociaux qui fonctionnent à titre d'expérience.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-10-12",
-        "title": "l'ensemble de la proposition de loi visant à assouplir la procédure d'autorisation des établissements et services sociaux et médico-sociaux à caractère expérimental (première lecture).",
-        "textName": "proposition de loi visant à assouplir la procédure d'autorisation des établissements et services sociaux et médico-sociaux à caractère expérimental",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8694"
-      },
-      {
         "number": "8430",
         "headline": "Projet de loi relatif à la protection des enfants",
         "tags": [
@@ -1102,41 +955,6 @@
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8430"
       },
       {
-        "number": "8419",
-        "headline": "Proposition de loi visant à doter la France d'une stratégie nationale de lutte contre les maladies cardio-neuro-vasculaires",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi",
-          "Version commune Assemblée–Sénat"
-        ],
-        "summary": "Veut doter la France d'un plan national de lutte contre les maladies du cœur, du cerveau et des vaisseaux sanguins.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-07-20",
-        "title": "l'ensemble de la proposition de loi visant à doter la France d'une stratégie nationale de lutte contre les maladies cardio-neuro-vasculaires (texte de la commission mixte paritaire).",
-        "textName": "proposition de loi visant à doter la France d'une stratégie nationale de lutte contre les maladies cardio-neuro-vasculaires (texte de la commission mixte paritaire)",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8419"
-      },
-      {
-        "number": "8280",
-        "headline": "Proposition de loi relative au droit à l'aide à mourir",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Crée un droit à l'aide à mourir et en fixe le cadre.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-07-15",
-        "title": "l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).",
-        "textName": "proposition de loi relative au droit à l'aide à mourir",
-        "kind": "ensemble",
-        "position": "abstention",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280"
-      },
-      {
         "number": "7904",
         "headline": "Proposition de loi visant à assurer le droit de chaque enfant à être assisté d'un avocat dans le cadre d'une mesure d'assistance éducative et de protection de l'enfance",
         "tags": [
@@ -1152,37 +970,6 @@
         "position": "pour",
         "result": "adopted",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7904"
-      },
-      {
-        "number": "7894",
-        "headline": "Proposition de loi relative au droit à l'aide à mourir",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Crée un droit à l'aide à mourir et en fixe le cadre.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-06-30",
-        "title": "l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).",
-        "textName": "proposition de loi relative au droit à l'aide à mourir",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7894"
-      },
-      {
-        "number": "7432",
-        "headline": "La motion de rejet péalable, déposée par M. Patrick Hetzel, de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).",
-        "tags": [],
-        "summary": "Crée un droit à l'aide à mourir et en fixe le cadre.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-06-22",
-        "title": "la motion de rejet péalable, déposée par M. Patrick Hetzel, de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).",
-        "textName": "proposition de loi relative au droit à l'aide à mourir",
-        "kind": "motion",
-        "position": "contre",
-        "result": "rejected",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7432"
       },
       {
         "number": "7354",
@@ -1235,23 +1022,6 @@
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7313"
       },
       {
-        "number": "7303",
-        "headline": "Proposition de loi visant à protéger l'alimentation des Français et des Françaises des contaminations au cadmium",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Vise à protéger l'alimentation des Français des contaminations par le cadmium, un métal polluant.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-06-03",
-        "title": "l'ensemble de la proposition de loi visant à protéger l'alimentation des Français et des Françaises des contaminations au cadmium (première lecture).",
-        "textName": "proposition de loi visant à protéger l'alimentation des Français et des Françaises des contaminations au cadmium",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7303"
-      },
-      {
         "number": "7270",
         "headline": "Proposition de loi visant à améliorer la protection et l'accompagnement des parents d'enfants atteints d'un cancer, d'une maladie grave ou d'un handicap",
         "tags": [
@@ -1269,23 +1039,6 @@
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7270"
       },
       {
-        "number": "7027",
-        "headline": "Proposition de loi pour la mobilisation de l'habitat existant en réponse à la crise du logement",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Vise à mobiliser les logements déjà existants pour répondre à la crise du logement.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-05-28",
-        "title": "l'ensemble de la proposition de loi pour la mobilisation de l'habitat existant en réponse à la crise du logement (première lecture).",
-        "textName": "proposition de loi pour la mobilisation de l'habitat existant en réponse à la crise du logement",
-        "kind": "ensemble",
-        "position": "abstention",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7027"
-      },
-      {
         "number": "7004",
         "headline": "Proposition de loi visant à étendre à toutes les communes la compensation financière prévue pour les communes de plus de 3 500 habitants pour l'exercice de l'ensemble des compétences du service public de la petite enfance",
         "tags": [
@@ -1301,6 +1054,426 @@
         "position": "pour",
         "result": "adopted",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7004"
+      },
+      {
+        "number": "5283",
+        "headline": "Proposition de loi relative à l'intérêt des enfants",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Traite de l'intérêt des enfants. L'intitulé reste général sur les mesures prévues.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-01-29",
+        "title": "l'ensemble de la proposition de loi relative à l'intérêt des enfants (première lecture).",
+        "textName": "proposition de loi relative à l'intérêt des enfants",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5283"
+      },
+      {
+        "number": "5243",
+        "headline": "Proposition de loi visant à mettre fin au devoir conjugal",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Veut mettre fin au « devoir conjugal », l'idée selon laquelle les époux seraient tenus d'avoir des relations sexuelles.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-01-28",
+        "title": "l'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (première lecture).",
+        "textName": "proposition de loi visant à mettre fin au devoir conjugal",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5243"
+      },
+      {
+        "number": "5226",
+        "headline": "Proposition de résolution tendant à la création d'une commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices",
+        "tags": [
+          "Vote final sur le texte",
+          "Résolution"
+        ],
+        "summary": "Demande la création d'une commission d'enquête sur le traitement par la justice des violences sexuelles incestueuses commises par un parent sur des enfants, et sur la situation des parents protecteurs. Sans effet de loi.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-01-28",
+        "title": "l'ensemble de la proposition de résolution tendant à la création d'une commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices.",
+        "textName": "proposition de résolution tendant à la création d'une commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5226"
+      },
+      {
+        "number": "4836",
+        "headline": "Proposition de loi portant réparation des personnes condamnées pour homosexualité entre 1945 et 1982",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Prévoit une réparation pour les personnes condamnées pour homosexualité entre 1945 et 1982.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-12-18",
+        "title": "l'ensemble de la proposition de loi portant réparation des personnes condamnées pour homosexualité entre 1945 et 1982 (deuxième lecture).",
+        "textName": "proposition de loi portant réparation des personnes condamnées pour homosexualité entre 1945 et 1982",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4836"
+      },
+      {
+        "number": "4758",
+        "headline": "Projet de loi de financement de la sécurité sociale pour 2026",
+        "tags": [
+          "Vote final sur le texte",
+          "Projet de loi"
+        ],
+        "summary": "Fixe les recettes et les dépenses de la Sécurité sociale (santé, retraites, famille) pour l'année 2026.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-12-16",
+        "title": "l'ensemble du projet de loi de financement de la sécurité sociale pour 2026 (lecture définitive).",
+        "textName": "projet de loi de financement de la sécurité sociale pour 2026",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4758"
+      },
+      {
+        "number": "4757",
+        "headline": "Motion de rejet préalable — Projet de loi de financement de la sécurité sociale pour 2026",
+        "tags": [
+          "Motion"
+        ],
+        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
+        "summaryMethod": "fixed",
+        "date": "2025-12-16",
+        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, du projet de loi de financement de la sécurité sociale pour 2026 (lecture définitive).",
+        "textName": "projet de loi de financement de la sécurité sociale pour 2026",
+        "kind": "motion",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4757"
+      },
+      {
+        "number": "4714",
+        "headline": "Proposition de loi visant à assurer le droit de chaque enfant à être assisté d'un avocat dans le cadre d'une mesure d'assistance éducative et de protection de l'enfance",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Vise à garantir à chaque enfant le droit d'être assisté par un avocat quand une mesure d'aide éducative ou de protection de l'enfance le concerne.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-12-11",
+        "title": "l'ensemble de la proposition de loi visant à assurer le droit de chaque enfant à être assisté d'un avocat dans le cadre d'une mesure d'assistance éducative et de protection de l'enfance (première lecture).",
+        "textName": "proposition de loi visant à assurer le droit de chaque enfant à être assisté d'un avocat dans le cadre d'une mesure d'assistance éducative et de protection de l'enfance",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4714"
+      },
+      {
+        "number": "4707",
+        "headline": "Proposition de loi relative à la protection sociale complémentaire des agents publics territoriaux",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Traite de la protection sociale complémentaire (par exemple la mutuelle et la prévoyance) des agents des collectivités locales.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-12-11",
+        "title": "l'ensemble de la proposition de loi relative à la protection sociale complémentaire des agents publics territoriaux (première lecture).",
+        "textName": "proposition de loi relative à la protection sociale complémentaire des agents publics territoriaux",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4707"
+      },
+      {
+        "number": "4696",
+        "headline": "Projet de loi de financement de la sécurité sociale pour 2026",
+        "tags": [
+          "Vote final sur le texte",
+          "Projet de loi"
+        ],
+        "summary": "Fixe les recettes et les dépenses de la Sécurité sociale (santé, retraites, famille) pour l'année 2026.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-12-09",
+        "title": "l'ensemble du projet de loi de financement de la sécurité sociale pour 2026 (nouvelle lecture).",
+        "textName": "projet de loi de financement de la sécurité sociale pour 2026",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4696"
+      },
+      {
+        "number": "4443",
+        "headline": "Motion de rejet préalable — Projet de loi de financement de la sécurité sociale pour 2026",
+        "tags": [
+          "Motion"
+        ],
+        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
+        "summaryMethod": "fixed",
+        "date": "2025-12-02",
+        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, du projet de loi de financement de la sécurité sociale pour 2026 (nouvelle lecture).",
+        "textName": "projet de loi de financement de la sécurité sociale pour 2026",
+        "kind": "motion",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4443"
+      },
+      {
+        "number": "3398",
+        "headline": "Motion de rejet préalable — Projet de loi de financement de la sécurité sociale pour 2026",
+        "tags": [
+          "Motion"
+        ],
+        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
+        "summaryMethod": "fixed",
+        "date": "2025-11-04",
+        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).",
+        "textName": "projet de loi de financement de la sécurité sociale pour 2026",
+        "kind": "motion",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3398"
+      },
+      {
+        "number": "2277",
+        "headline": "Motion de rejet préalable — Projet de loi portant approbation des comptes de la sécurité sociale de l'année 2024",
+        "tags": [
+          "Motion"
+        ],
+        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
+        "summaryMethod": "fixed",
+        "date": "2025-06-10",
+        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, du projet de loi portant approbation des comptes de la sécurité sociale de l'année 2024 (première lecture).",
+        "textName": "projet de loi portant approbation des comptes de la sécurité sociale de l'année 2024",
+        "kind": "motion",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2277"
+      },
+      {
+        "number": "2272",
+        "headline": "Proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Veut que les allocations familiales soient versées dès le premier enfant.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-06-05",
+        "title": "l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).",
+        "textName": "proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2272"
+      },
+      {
+        "number": "2220",
+        "headline": "Proposition de loi portant reconnaissance de la Nation envers les rapatriés d'Indochine et réparation des préjudices subis par ceux-ci et leurs familles du fait de l'indignité de leurs conditions d'accueil et de vie dans certaines structures sur le territoire français",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Reconnaît officiellement la responsabilité de la Nation envers les rapatriés d'Indochine et prévoit de réparer les préjudices subis par eux et leurs familles à cause de leurs conditions d'accueil et de vie en France.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-06-03",
+        "title": "l'ensemble de la proposition de loi portant reconnaissance de la Nation envers les rapatriés d'Indochine et réparation des préjudices subis par ceux-ci et leurs familles du fait de l'indignité de leurs conditions d'accueil et de vie dans certaines structures sur le territoire français (première lecture).",
+        "textName": "proposition de loi portant reconnaissance de la Nation envers les rapatriés d'Indochine et réparation des préjudices subis par ceux-ci et leurs familles du fait de l'indignité de leurs conditions d'accueil et de vie dans certaines structures sur le territoire français",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2220"
+      },
+      {
+        "number": "612",
+        "headline": "Proposition de loi prenant des mesures d'urgence pour protéger nos enfants accueillis en crèches privées à but lucratif",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Prévoit des mesures d'urgence pour protéger les enfants accueillis dans les crèches privées qui cherchent à faire du profit.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-01-23",
+        "title": "l'ensemble de la proposition de loi prenant des mesures d'urgence pour protéger nos enfants accueillis en crèches privées à but lucratif (première lecture).",
+        "textName": "proposition de loi prenant des mesures d'urgence pour protéger nos enfants accueillis en crèches privées à but lucratif",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/612"
+      },
+      {
+        "number": "515",
+        "headline": "Proposition de loi visant à optimiser la protection et l'accompagnement des parents d'enfants atteints de cancers, de maladies graves et de handicaps",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Veut améliorer la protection et l'accompagnement des parents dont l'enfant est atteint d'un cancer, d'une maladie grave ou d'un handicap.",
+        "summaryMethod": "llm-assisted",
+        "date": "2024-12-03",
+        "title": "l'ensemble de la proposition de loi visant à optimiser la protection et l'accompagnement des parents d'enfants atteints de cancers, de maladies graves et de handicaps (première lecture).",
+        "textName": "proposition de loi visant à optimiser la protection et l'accompagnement des parents d'enfants atteints de cancers, de maladies graves et de handicaps",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/515"
+      },
+      {
+        "number": "242",
+        "headline": "Projet de loi de financement de la sécurité sociale pour 2025",
+        "tags": [
+          "Vote final sur le texte",
+          "Projet de loi"
+        ],
+        "summary": "Fixe les recettes et les dépenses de la Sécurité sociale (santé, retraites, famille) pour l'année 2025.",
+        "summaryMethod": "llm-assisted",
+        "date": "2024-11-04",
+        "title": "l'ensemble de la deuxième partie du projet de loi de financement de la sécurité sociale pour 2025 (première lecture).",
+        "textName": "projet de loi de financement de la sécurité sociale pour 2025",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/242"
+      },
+      {
+        "number": "217",
+        "headline": "Proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l’âge de départ et le nombre d’annuités",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Veut annuler les dernières réformes sur l'âge de départ à la retraite et le nombre d'années de cotisation, pour un système de retraite plus juste.",
+        "summaryMethod": "llm-assisted",
+        "date": "2024-10-31",
+        "title": "l'ensemble de la proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l’âge de départ et le nombre d’annuités (première lecture).",
+        "textName": "proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l’âge de départ et le nombre d’annuités",
+        "kind": "ensemble",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/217"
+      },
+      {
+        "number": "5",
+        "headline": "Motion de rejet préalable — Projet de loi d'approbation des comptes de la sécurité sociale de l'année 2023",
+        "tags": [
+          "Motion"
+        ],
+        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
+        "summaryMethod": "fixed",
+        "date": "2024-10-15",
+        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, du projet de loi d'approbation des comptes de la sécurité sociale de l'année 2023 (première lecture).",
+        "textName": "projet de loi d'approbation des comptes de la sécurité sociale de l'année 2023",
+        "kind": "motion",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5"
+      }
+    ],
+    "health": [
+      {
+        "number": "8694",
+        "headline": "Proposition de loi visant à assouplir la procédure d'autorisation des établissements et services sociaux et médico-sociaux à caractère expérimental",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Veut rendre plus souple la procédure pour autoriser les établissements et services sociaux et médico-sociaux qui fonctionnent à titre d'expérience.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-10-12",
+        "title": "l'ensemble de la proposition de loi visant à assouplir la procédure d'autorisation des établissements et services sociaux et médico-sociaux à caractère expérimental (première lecture).",
+        "textName": "proposition de loi visant à assouplir la procédure d'autorisation des établissements et services sociaux et médico-sociaux à caractère expérimental",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8694"
+      },
+      {
+        "number": "8419",
+        "headline": "Proposition de loi visant à doter la France d'une stratégie nationale de lutte contre les maladies cardio-neuro-vasculaires",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi",
+          "Version commune Assemblée–Sénat"
+        ],
+        "summary": "Veut doter la France d'un plan national de lutte contre les maladies du cœur, du cerveau et des vaisseaux sanguins.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-07-20",
+        "title": "l'ensemble de la proposition de loi visant à doter la France d'une stratégie nationale de lutte contre les maladies cardio-neuro-vasculaires (texte de la commission mixte paritaire).",
+        "textName": "proposition de loi visant à doter la France d'une stratégie nationale de lutte contre les maladies cardio-neuro-vasculaires (texte de la commission mixte paritaire)",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8419"
+      },
+      {
+        "number": "8280",
+        "headline": "Proposition de loi relative au droit à l'aide à mourir",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Crée un droit à l'aide à mourir et en fixe le cadre.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-07-15",
+        "title": "l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).",
+        "textName": "proposition de loi relative au droit à l'aide à mourir",
+        "kind": "ensemble",
+        "position": "abstention",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280"
+      },
+      {
+        "number": "7894",
+        "headline": "Proposition de loi relative au droit à l'aide à mourir",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Crée un droit à l'aide à mourir et en fixe le cadre.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-06-30",
+        "title": "l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).",
+        "textName": "proposition de loi relative au droit à l'aide à mourir",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7894"
+      },
+      {
+        "number": "7432",
+        "headline": "La motion de rejet péalable, déposée par M. Patrick Hetzel, de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).",
+        "tags": [],
+        "summary": "Crée un droit à l'aide à mourir et en fixe le cadre.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-06-22",
+        "title": "la motion de rejet péalable, déposée par M. Patrick Hetzel, de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).",
+        "textName": "proposition de loi relative au droit à l'aide à mourir",
+        "kind": "motion",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7432"
+      },
+      {
+        "number": "7303",
+        "headline": "Proposition de loi visant à protéger l'alimentation des Français et des Françaises des contaminations au cadmium",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Vise à protéger l'alimentation des Français des contaminations par le cadmium, un métal polluant.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-06-03",
+        "title": "l'ensemble de la proposition de loi visant à protéger l'alimentation des Français et des Françaises des contaminations au cadmium (première lecture).",
+        "textName": "proposition de loi visant à protéger l'alimentation des Français et des Françaises des contaminations au cadmium",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7303"
       },
       {
         "number": "6572",
@@ -1422,23 +1595,6 @@
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5415"
       },
       {
-        "number": "5283",
-        "headline": "Proposition de loi relative à l'intérêt des enfants",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Traite de l'intérêt des enfants. L'intitulé reste général sur les mesures prévues.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-01-29",
-        "title": "l'ensemble de la proposition de loi relative à l'intérêt des enfants (première lecture).",
-        "textName": "proposition de loi relative à l'intérêt des enfants",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5283"
-      },
-      {
         "number": "5254",
         "headline": "Proposition de loi visant à garantir la gratuité des parkings des hôpitaux publics pour les patients, les visiteurs et les personnels sur leur temps de travail",
         "tags": [
@@ -1454,208 +1610,6 @@
         "position": "pour",
         "result": "adopted",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5254"
-      },
-      {
-        "number": "5243",
-        "headline": "Proposition de loi visant à mettre fin au devoir conjugal",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Veut mettre fin au « devoir conjugal », l'idée selon laquelle les époux seraient tenus d'avoir des relations sexuelles.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-01-28",
-        "title": "l'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (première lecture).",
-        "textName": "proposition de loi visant à mettre fin au devoir conjugal",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5243"
-      },
-      {
-        "number": "5226",
-        "headline": "Proposition de résolution tendant à la création d'une commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices",
-        "tags": [
-          "Vote final sur le texte",
-          "Résolution"
-        ],
-        "summary": "Demande la création d'une commission d'enquête sur le traitement par la justice des violences sexuelles incestueuses commises par un parent sur des enfants, et sur la situation des parents protecteurs. Sans effet de loi.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-01-28",
-        "title": "l'ensemble de la proposition de résolution tendant à la création d'une commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices.",
-        "textName": "proposition de résolution tendant à la création d'une commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5226"
-      },
-      {
-        "number": "4836",
-        "headline": "Proposition de loi portant réparation des personnes condamnées pour homosexualité entre 1945 et 1982",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Prévoit une réparation pour les personnes condamnées pour homosexualité entre 1945 et 1982.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-12-18",
-        "title": "l'ensemble de la proposition de loi portant réparation des personnes condamnées pour homosexualité entre 1945 et 1982 (deuxième lecture).",
-        "textName": "proposition de loi portant réparation des personnes condamnées pour homosexualité entre 1945 et 1982",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4836"
-      },
-      {
-        "number": "4758",
-        "headline": "Projet de loi de financement de la sécurité sociale pour 2026",
-        "tags": [
-          "Vote final sur le texte",
-          "Projet de loi"
-        ],
-        "summary": "Fixe les recettes et les dépenses de la Sécurité sociale (santé, retraites, famille) pour l'année 2026.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-12-16",
-        "title": "l'ensemble du projet de loi de financement de la sécurité sociale pour 2026 (lecture définitive).",
-        "textName": "projet de loi de financement de la sécurité sociale pour 2026",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4758"
-      },
-      {
-        "number": "4757",
-        "headline": "Motion de rejet préalable — Projet de loi de financement de la sécurité sociale pour 2026",
-        "tags": [
-          "Motion"
-        ],
-        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
-        "summaryMethod": "fixed",
-        "date": "2025-12-16",
-        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, du projet de loi de financement de la sécurité sociale pour 2026 (lecture définitive).",
-        "textName": "projet de loi de financement de la sécurité sociale pour 2026",
-        "kind": "motion",
-        "position": "contre",
-        "result": "rejected",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4757"
-      },
-      {
-        "number": "4745",
-        "headline": "Proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Veut rétablir la confiance et l'équilibre dans les relations entre propriétaires et locataires.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-12-11",
-        "title": "l'ensemble de la proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs (première lecture).",
-        "textName": "proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4745"
-      },
-      {
-        "number": "4714",
-        "headline": "Proposition de loi visant à assurer le droit de chaque enfant à être assisté d'un avocat dans le cadre d'une mesure d'assistance éducative et de protection de l'enfance",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Vise à garantir à chaque enfant le droit d'être assisté par un avocat quand une mesure d'aide éducative ou de protection de l'enfance le concerne.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-12-11",
-        "title": "l'ensemble de la proposition de loi visant à assurer le droit de chaque enfant à être assisté d'un avocat dans le cadre d'une mesure d'assistance éducative et de protection de l'enfance (première lecture).",
-        "textName": "proposition de loi visant à assurer le droit de chaque enfant à être assisté d'un avocat dans le cadre d'une mesure d'assistance éducative et de protection de l'enfance",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4714"
-      },
-      {
-        "number": "4707",
-        "headline": "Proposition de loi relative à la protection sociale complémentaire des agents publics territoriaux",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Traite de la protection sociale complémentaire (par exemple la mutuelle et la prévoyance) des agents des collectivités locales.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-12-11",
-        "title": "l'ensemble de la proposition de loi relative à la protection sociale complémentaire des agents publics territoriaux (première lecture).",
-        "textName": "proposition de loi relative à la protection sociale complémentaire des agents publics territoriaux",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4707"
-      },
-      {
-        "number": "4696",
-        "headline": "Projet de loi de financement de la sécurité sociale pour 2026",
-        "tags": [
-          "Vote final sur le texte",
-          "Projet de loi"
-        ],
-        "summary": "Fixe les recettes et les dépenses de la Sécurité sociale (santé, retraites, famille) pour l'année 2026.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-12-09",
-        "title": "l'ensemble du projet de loi de financement de la sécurité sociale pour 2026 (nouvelle lecture).",
-        "textName": "projet de loi de financement de la sécurité sociale pour 2026",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4696"
-      },
-      {
-        "number": "4443",
-        "headline": "Motion de rejet préalable — Projet de loi de financement de la sécurité sociale pour 2026",
-        "tags": [
-          "Motion"
-        ],
-        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
-        "summaryMethod": "fixed",
-        "date": "2025-12-02",
-        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, du projet de loi de financement de la sécurité sociale pour 2026 (nouvelle lecture).",
-        "textName": "projet de loi de financement de la sécurité sociale pour 2026",
-        "kind": "motion",
-        "position": "contre",
-        "result": "rejected",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4443"
-      },
-      {
-        "number": "3398",
-        "headline": "Motion de rejet préalable — Projet de loi de financement de la sécurité sociale pour 2026",
-        "tags": [
-          "Motion"
-        ],
-        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
-        "summaryMethod": "fixed",
-        "date": "2025-11-04",
-        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).",
-        "textName": "projet de loi de financement de la sécurité sociale pour 2026",
-        "kind": "motion",
-        "position": "contre",
-        "result": "rejected",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3398"
-      },
-      {
-        "number": "3056",
-        "headline": "Proposition de loi de simplification du droit de l'urbanisme et du logement",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi",
-          "Version commune Assemblée–Sénat"
-        ],
-        "summary": "Veut simplifier les règles de l'urbanisme (construction, aménagement) et du logement.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-10-15",
-        "title": "l'ensemble de la proposition de loi de simplification du droit de l'urbanisme et du logement (texte de la commission mixte paritaire).",
-        "textName": "proposition de loi de simplification du droit de l'urbanisme et du logement (texte de la commission mixte paritaire)",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3056"
       },
       {
         "number": "2685",
@@ -1692,74 +1646,6 @@
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2684"
       },
       {
-        "number": "2277",
-        "headline": "Motion de rejet préalable — Projet de loi portant approbation des comptes de la sécurité sociale de l'année 2024",
-        "tags": [
-          "Motion"
-        ],
-        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
-        "summaryMethod": "fixed",
-        "date": "2025-06-10",
-        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, du projet de loi portant approbation des comptes de la sécurité sociale de l'année 2024 (première lecture).",
-        "textName": "projet de loi portant approbation des comptes de la sécurité sociale de l'année 2024",
-        "kind": "motion",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2277"
-      },
-      {
-        "number": "2272",
-        "headline": "Proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Veut que les allocations familiales soient versées dès le premier enfant.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-06-05",
-        "title": "l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).",
-        "textName": "proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2272"
-      },
-      {
-        "number": "2220",
-        "headline": "Proposition de loi portant reconnaissance de la Nation envers les rapatriés d'Indochine et réparation des préjudices subis par ceux-ci et leurs familles du fait de l'indignité de leurs conditions d'accueil et de vie dans certaines structures sur le territoire français",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Reconnaît officiellement la responsabilité de la Nation envers les rapatriés d'Indochine et prévoit de réparer les préjudices subis par eux et leurs familles à cause de leurs conditions d'accueil et de vie en France.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-06-03",
-        "title": "l'ensemble de la proposition de loi portant reconnaissance de la Nation envers les rapatriés d'Indochine et réparation des préjudices subis par ceux-ci et leurs familles du fait de l'indignité de leurs conditions d'accueil et de vie dans certaines structures sur le territoire français (première lecture).",
-        "textName": "proposition de loi portant reconnaissance de la Nation envers les rapatriés d'Indochine et réparation des préjudices subis par ceux-ci et leurs familles du fait de l'indignité de leurs conditions d'accueil et de vie dans certaines structures sur le territoire français",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2220"
-      },
-      {
-        "number": "2215",
-        "headline": "Proposition de loi visant à faciliter la transformation des bureaux et autres bâtiments en logements",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi",
-          "Version commune Assemblée–Sénat"
-        ],
-        "summary": "Veut faciliter la transformation de bureaux et d'autres bâtiments en logements.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-06-03",
-        "title": "l'ensemble de la proposition de loi visant à faciliter la transformation des bureaux et autres bâtiments en logements (texte de la commission mixte paritaire).",
-        "textName": "proposition de loi visant à faciliter la transformation des bureaux et autres bâtiments en logements (texte de la commission mixte paritaire)",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2215"
-      },
-      {
         "number": "1723",
         "headline": "Proposition de loi visant à lutter contre la mortalité infantile",
         "tags": [
@@ -1775,23 +1661,6 @@
         "position": "pour",
         "result": "adopted",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1723"
-      },
-      {
-        "number": "1717",
-        "headline": "Proposition de loi de simplification du droit de l'urbanisme et du logement",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Veut simplifier les règles de l'urbanisme (construction, aménagement) et du logement.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-05-15",
-        "title": "l'ensemble de la proposition de loi de simplification du droit de l'urbanisme et du logement (première lecture).",
-        "textName": "proposition de loi de simplification du droit de l'urbanisme et du logement",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1717"
       },
       {
         "number": "1607",
@@ -1843,23 +1712,6 @@
         "position": "pour",
         "result": "adopted",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1265"
-      },
-      {
-        "number": "1018",
-        "headline": "Proposition de résolution tendant à la création d'une commission d'enquête sur les effets psychologiques de TikTok sur les mineurs",
-        "tags": [
-          "Vote final sur le texte",
-          "Résolution"
-        ],
-        "summary": "Demande la création d'une commission d'enquête sur les effets psychologiques de TikTok sur les mineurs. Simple demande, sans effet de loi.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-03-13",
-        "title": "l'ensemble de la proposition de résolution tendant à la création d'une commission d'enquête sur les effets psychologiques de TikTok sur les mineurs.",
-        "textName": "proposition de résolution tendant à la création d'une commission d'enquête sur les effets psychologiques de TikTok sur les mineurs",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1018"
       },
       {
         "number": "944",
@@ -1949,40 +1801,6 @@
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/658"
       },
       {
-        "number": "612",
-        "headline": "Proposition de loi prenant des mesures d'urgence pour protéger nos enfants accueillis en crèches privées à but lucratif",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Prévoit des mesures d'urgence pour protéger les enfants accueillis dans les crèches privées qui cherchent à faire du profit.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-01-23",
-        "title": "l'ensemble de la proposition de loi prenant des mesures d'urgence pour protéger nos enfants accueillis en crèches privées à but lucratif (première lecture).",
-        "textName": "proposition de loi prenant des mesures d'urgence pour protéger nos enfants accueillis en crèches privées à but lucratif",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/612"
-      },
-      {
-        "number": "611",
-        "headline": "Proposition de loi visant à lutter contre les pannes d'ascenceur non prises en charge",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Vise à lutter contre les pannes d'ascenseur qui ne sont pas prises en charge.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-01-23",
-        "title": "l'ensemble de la proposition de loi visant à lutter contre les pannes d'ascenceur non prises en charge (première lecture).",
-        "textName": "proposition de loi visant à lutter contre les pannes d'ascenceur non prises en charge",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/611"
-      },
-      {
         "number": "600",
         "headline": "Proposition de loi, relative à l'instauration d'un nombre minimum de soignants par patient hospitalisé",
         "tags": [
@@ -2016,73 +1834,182 @@
         "position": "pour",
         "result": "adopted",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/516"
-      },
+      }
+    ],
+    "housing": [
       {
-        "number": "515",
-        "headline": "Proposition de loi visant à optimiser la protection et l'accompagnement des parents d'enfants atteints de cancers, de maladies graves et de handicaps",
+        "number": "7408",
+        "headline": "Proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics",
         "tags": [
           "Vote final sur le texte",
-          "Proposition de loi"
+          "Proposition de loi",
+          "Version commune Assemblée–Sénat"
         ],
-        "summary": "Veut améliorer la protection et l'accompagnement des parents dont l'enfant est atteint d'un cancer, d'une maladie grave ou d'un handicap.",
+        "summary": "Vise à faciliter l'accès au logement pour les personnes qui travaillent dans les services publics.",
         "summaryMethod": "llm-assisted",
-        "date": "2024-12-03",
-        "title": "l'ensemble de la proposition de loi visant à optimiser la protection et l'accompagnement des parents d'enfants atteints de cancers, de maladies graves et de handicaps (première lecture).",
-        "textName": "proposition de loi visant à optimiser la protection et l'accompagnement des parents d'enfants atteints de cancers, de maladies graves et de handicaps",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/515"
-      },
-      {
-        "number": "242",
-        "headline": "Projet de loi de financement de la sécurité sociale pour 2025",
-        "tags": [
-          "Vote final sur le texte",
-          "Projet de loi"
-        ],
-        "summary": "Fixe les recettes et les dépenses de la Sécurité sociale (santé, retraites, famille) pour l'année 2025.",
-        "summaryMethod": "llm-assisted",
-        "date": "2024-11-04",
-        "title": "l'ensemble de la deuxième partie du projet de loi de financement de la sécurité sociale pour 2025 (première lecture).",
-        "textName": "projet de loi de financement de la sécurité sociale pour 2025",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/242"
-      },
-      {
-        "number": "217",
-        "headline": "Proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l’âge de départ et le nombre d’annuités",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Veut annuler les dernières réformes sur l'âge de départ à la retraite et le nombre d'années de cotisation, pour un système de retraite plus juste.",
-        "summaryMethod": "llm-assisted",
-        "date": "2024-10-31",
-        "title": "l'ensemble de la proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l’âge de départ et le nombre d’annuités (première lecture).",
-        "textName": "proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l’âge de départ et le nombre d’annuités",
+        "date": "2026-06-17",
+        "title": "l'ensemble de la proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics (texte de la commission mixte paritaire).",
+        "textName": "proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics (texte de la commission mixte paritaire)",
         "kind": "ensemble",
         "position": "contre",
-        "result": "rejected",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/217"
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7408"
       },
       {
-        "number": "5",
-        "headline": "Motion de rejet préalable — Projet de loi d'approbation des comptes de la sécurité sociale de l'année 2023",
+        "number": "7027",
+        "headline": "Proposition de loi pour la mobilisation de l'habitat existant en réponse à la crise du logement",
         "tags": [
-          "Motion"
+          "Vote final sur le texte",
+          "Proposition de loi"
         ],
-        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
-        "summaryMethod": "fixed",
-        "date": "2024-10-15",
-        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, du projet de loi d'approbation des comptes de la sécurité sociale de l'année 2023 (première lecture).",
-        "textName": "projet de loi d'approbation des comptes de la sécurité sociale de l'année 2023",
-        "kind": "motion",
+        "summary": "Vise à mobiliser les logements déjà existants pour répondre à la crise du logement.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-05-28",
+        "title": "l'ensemble de la proposition de loi pour la mobilisation de l'habitat existant en réponse à la crise du logement (première lecture).",
+        "textName": "proposition de loi pour la mobilisation de l'habitat existant en réponse à la crise du logement",
+        "kind": "ensemble",
+        "position": "abstention",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7027"
+      },
+      {
+        "number": "4962",
+        "headline": "Proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Vise à faciliter l'accès au logement pour les personnes qui travaillent dans les services publics.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-01-12",
+        "title": "l'ensemble de la proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics (première lecture).",
+        "textName": "proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics",
+        "kind": "ensemble",
+        "position": "abstention",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4962"
+      },
+      {
+        "number": "4745",
+        "headline": "Proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Veut rétablir la confiance et l'équilibre dans les relations entre propriétaires et locataires.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-12-11",
+        "title": "l'ensemble de la proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs (première lecture).",
+        "textName": "proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs",
+        "kind": "ensemble",
         "position": "pour",
         "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5"
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4745"
+      },
+      {
+        "number": "3056",
+        "headline": "Proposition de loi de simplification du droit de l'urbanisme et du logement",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi",
+          "Version commune Assemblée–Sénat"
+        ],
+        "summary": "Veut simplifier les règles de l'urbanisme (construction, aménagement) et du logement.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-10-15",
+        "title": "l'ensemble de la proposition de loi de simplification du droit de l'urbanisme et du logement (texte de la commission mixte paritaire).",
+        "textName": "proposition de loi de simplification du droit de l'urbanisme et du logement (texte de la commission mixte paritaire)",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3056"
+      },
+      {
+        "number": "2262",
+        "headline": "Proposition de loi expérimentant l'encadrement des loyers et améliorant l'habitat dans les outre-mer",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Prévoit de tester, à titre d'expérience, un encadrement des loyers dans les outre-mer et vise à améliorer l'habitat.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-06-05",
+        "title": "l'ensemble de la proposition de loi expérimentant l'encadrement des loyers et améliorant l'habitat dans les outre-mer (première lecture).",
+        "textName": "proposition de loi expérimentant l'encadrement des loyers et améliorant l'habitat dans les outre-mer",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2262"
+      },
+      {
+        "number": "2215",
+        "headline": "Proposition de loi visant à faciliter la transformation des bureaux et autres bâtiments en logements",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi",
+          "Version commune Assemblée–Sénat"
+        ],
+        "summary": "Veut faciliter la transformation de bureaux et d'autres bâtiments en logements.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-06-03",
+        "title": "l'ensemble de la proposition de loi visant à faciliter la transformation des bureaux et autres bâtiments en logements (texte de la commission mixte paritaire).",
+        "textName": "proposition de loi visant à faciliter la transformation des bureaux et autres bâtiments en logements (texte de la commission mixte paritaire)",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2215"
+      },
+      {
+        "number": "1717",
+        "headline": "Proposition de loi de simplification du droit de l'urbanisme et du logement",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Veut simplifier les règles de l'urbanisme (construction, aménagement) et du logement.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-05-15",
+        "title": "l'ensemble de la proposition de loi de simplification du droit de l'urbanisme et du logement (première lecture).",
+        "textName": "proposition de loi de simplification du droit de l'urbanisme et du logement",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1717"
+      },
+      {
+        "number": "611",
+        "headline": "Proposition de loi visant à lutter contre les pannes d'ascenceur non prises en charge",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Vise à lutter contre les pannes d'ascenseur qui ne sont pas prises en charge.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-01-23",
+        "title": "l'ensemble de la proposition de loi visant à lutter contre les pannes d'ascenceur non prises en charge (première lecture).",
+        "textName": "proposition de loi visant à lutter contre les pannes d'ascenceur non prises en charge",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/611"
+      },
+      {
+        "number": "289",
+        "headline": "Proposition de loi visant à renforcer les outils de régulation des meublés de tourisme à l'échelle locale",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi",
+          "Version commune Assemblée–Sénat"
+        ],
+        "summary": "Vise à donner plus d'outils aux communes pour réguler les meublés de tourisme, c'est-à-dire les logements loués aux touristes.",
+        "summaryMethod": "llm-assisted",
+        "date": "2024-11-07",
+        "title": "l'ensemble de la proposition de loi visant à renforcer les outils de régulation des meublés de tourisme à l'échelle locale (texte de la commission mixte paritaire).",
+        "textName": "proposition de loi visant à renforcer les outils de régulation des meublés de tourisme à l'échelle locale (texte de la commission mixte paritaire)",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/289"
       }
     ],
     "ecology": [
@@ -2290,6 +2217,41 @@
         "position": "pour",
         "result": "adopted",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/685"
+      }
+    ],
+    "transport": [
+      {
+        "number": "6541",
+        "headline": "Proposition de loi visant à accélérer le développement du transport maritime à propulsion vélique",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Vise à accélérer le développement du transport maritime à la voile.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-05-12",
+        "title": "l'ensemble de la proposition de loi visant à accélérer le développement du transport maritime à propulsion vélique (première lecture).",
+        "textName": "proposition de loi visant à accélérer le développement du transport maritime à propulsion vélique",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6541"
+      },
+      {
+        "number": "2208",
+        "headline": "Motion de rejet préalable — Proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse",
+        "tags": [
+          "Motion"
+        ],
+        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
+        "summaryMethod": "fixed",
+        "date": "2025-06-02",
+        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (première lecture).",
+        "textName": "proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse",
+        "kind": "motion",
+        "position": "abstention",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2208"
       }
     ],
     "agriculture": [
@@ -2600,6 +2562,23 @@
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/789"
       },
       {
+        "number": "617",
+        "headline": "Proposition de loi visant à améliorer le traitement des maladies affectant les cultures végétales à l'aide d'aéronefs télépilotés",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Vise à améliorer le traitement des maladies des cultures végétales à l'aide d'aéronefs pilotés à distance, comme les drones.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-01-27",
+        "title": "l'ensemble de la proposition de loi visant à améliorer le traitement des maladies affectant les cultures végétales à l'aide d'aéronefs télépilotés (première lecture).",
+        "textName": "proposition de loi visant à améliorer le traitement des maladies affectant les cultures végétales à l'aide d'aéronefs télépilotés",
+        "kind": "ensemble",
+        "position": "contre",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/617"
+      },
+      {
         "number": "589",
         "headline": "Proposition de loi relative à l'exercice de la démocratie agricole",
         "tags": [
@@ -2668,24 +2647,6 @@
         "position": "pour",
         "result": "rejected",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8432"
-      },
-      {
-        "number": "8431",
-        "headline": "Proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi",
-          "Version commune Assemblée–Sénat"
-        ],
-        "summary": "Vise à protéger les enfants et adolescents contre les risques liés à l'utilisation des réseaux sociaux.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-07-21",
-        "title": "l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte de la commission mixte paritaire).",
-        "textName": "proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte de la commission mixte paritaire)",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8431"
       },
       {
         "number": "8279",
@@ -2958,23 +2919,6 @@
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5358"
       },
       {
-        "number": "5192",
-        "headline": "Proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Vise à protéger les mineurs des risques liés à l'utilisation des réseaux sociaux.",
-        "summaryMethod": "llm-assisted",
-        "date": "2026-01-26",
-        "title": "l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (première lecture).",
-        "textName": "proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux",
-        "kind": "ensemble",
-        "position": "abstention",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5192"
-      },
-      {
         "number": "4839",
         "headline": "Proposition de loi visant à reconnaître le préjudice subi par les personnes condamnées sur le fondement de la législation pénalisant l'avortement, et par toutes les femmes, avant la loi n° 75-17 du 17 janvier 1975 relative à l'interruption volontaire de grossesse",
         "tags": [
@@ -3230,6 +3174,40 @@
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1194"
       },
       {
+        "number": "1041",
+        "headline": "Proposition de loi relative au renforcement de la sûreté dans les transports",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi",
+          "Version commune Assemblée–Sénat"
+        ],
+        "summary": "Veut renforcer la sûreté dans les transports, c'est-à-dire la protection des personnes dans les transports.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-03-18",
+        "title": "l'ensemble de la proposition de loi relative au renforcement de la sûreté dans les transports (texte de la commission mixte paritaire).",
+        "textName": "proposition de loi relative au renforcement de la sûreté dans les transports (texte de la commission mixte paritaire)",
+        "kind": "ensemble",
+        "position": "contre",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1041"
+      },
+      {
+        "number": "1040",
+        "headline": "Motion de rejet préalable — Proposition de loi relative au renforcement de la sûreté dans les transports",
+        "tags": [
+          "Motion"
+        ],
+        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
+        "summaryMethod": "fixed",
+        "date": "2025-03-18",
+        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi relative au renforcement de la sûreté dans les transports (texte de la commission mixte paritaire).",
+        "textName": "proposition de loi relative au renforcement de la sûreté dans les transports (texte de la commission mixte paritaire)",
+        "kind": "motion",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1040"
+      },
+      {
         "number": "1039",
         "headline": "Motion de rejet préalable — Proposition de loi organique fixant le statut du procureur national anti-stupéfiants",
         "tags": [
@@ -3294,6 +3272,39 @@
         "position": "pour",
         "result": "rejected",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/792"
+      },
+      {
+        "number": "788",
+        "headline": "Proposition de loi relative à la sûreté dans les transports",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Traite de la sûreté dans les transports, c'est-à-dire de la protection des personnes dans les transports.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-02-11",
+        "title": "l'ensemble de la proposition de loi relative à la sûreté dans les transports (première lecture).",
+        "textName": "proposition de loi relative à la sûreté dans les transports",
+        "kind": "ensemble",
+        "position": "contre",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/788"
+      },
+      {
+        "number": "743",
+        "headline": "Motion de rejet préalable — Proposition de loi relative au renforcement de la sûreté dans les transports",
+        "tags": [
+          "Motion"
+        ],
+        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
+        "summaryMethod": "fixed",
+        "date": "2025-02-10",
+        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi relative au renforcement de la sûreté dans les transports (première lecture).",
+        "textName": "proposition de loi relative au renforcement de la sûreté dans les transports",
+        "kind": "motion",
+        "position": "abstention",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/743"
       },
       {
         "number": "657",
@@ -3777,23 +3788,6 @@
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/840"
       },
       {
-        "number": "617",
-        "headline": "Proposition de loi visant à améliorer le traitement des maladies affectant les cultures végétales à l'aide d'aéronefs télépilotés",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Vise à améliorer le traitement des maladies des cultures végétales à l'aide d'aéronefs pilotés à distance, comme les drones.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-01-27",
-        "title": "l'ensemble de la proposition de loi visant à améliorer le traitement des maladies affectant les cultures végétales à l'aide d'aéronefs télépilotés (première lecture).",
-        "textName": "proposition de loi visant à améliorer le traitement des maladies affectant les cultures végétales à l'aide d'aéronefs télépilotés",
-        "kind": "ensemble",
-        "position": "contre",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/617"
-      },
-      {
         "number": "606",
         "headline": "Proposition de loi visant à rendre accessible à tous les étudiants le repas à 1 euro",
         "tags": [
@@ -3843,6 +3837,93 @@
         "position": "pour",
         "result": "adopted",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/451"
+      }
+    ],
+    "digital": [
+      {
+        "number": "8431",
+        "headline": "Proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi",
+          "Version commune Assemblée–Sénat"
+        ],
+        "summary": "Vise à protéger les enfants et adolescents contre les risques liés à l'utilisation des réseaux sociaux.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-07-21",
+        "title": "l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte de la commission mixte paritaire).",
+        "textName": "proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte de la commission mixte paritaire)",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8431"
+      },
+      {
+        "number": "5427",
+        "headline": "Proposition de loi visant à améliorer la protection des commerçants grâce à l'usage d'outils numériques",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Vise à mieux protéger les commerçants grâce à des outils numériques.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-02-16",
+        "title": "l'ensemble de la proposition de loi visant à améliorer la protection des commerçants grâce à l'usage d'outils numériques (première lecture).",
+        "textName": "proposition de loi visant à améliorer la protection des commerçants grâce à l'usage d'outils numériques",
+        "kind": "ensemble",
+        "position": "contre",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5427"
+      },
+      {
+        "number": "5286",
+        "headline": "Motion de rejet préalable — Proposition de loi visant à améliorer la protection des commerçants grâce à l'usage d'outils numériques",
+        "tags": [
+          "Motion"
+        ],
+        "summary": "Demande de rejeter le texte sans l'examiner en détail : si elle est adoptée, le texte s'arrête là.",
+        "summaryMethod": "fixed",
+        "date": "2026-02-02",
+        "title": "la motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi visant à améliorer la protection des commerçants grâce à l'usage d'outils numériques (première lecture).",
+        "textName": "proposition de loi visant à améliorer la protection des commerçants grâce à l'usage d'outils numériques",
+        "kind": "motion",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5286"
+      },
+      {
+        "number": "5192",
+        "headline": "Proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux",
+        "tags": [
+          "Vote final sur le texte",
+          "Proposition de loi"
+        ],
+        "summary": "Vise à protéger les mineurs des risques liés à l'utilisation des réseaux sociaux.",
+        "summaryMethod": "llm-assisted",
+        "date": "2026-01-26",
+        "title": "l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (première lecture).",
+        "textName": "proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux",
+        "kind": "ensemble",
+        "position": "abstention",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5192"
+      },
+      {
+        "number": "1018",
+        "headline": "Proposition de résolution tendant à la création d'une commission d'enquête sur les effets psychologiques de TikTok sur les mineurs",
+        "tags": [
+          "Vote final sur le texte",
+          "Résolution"
+        ],
+        "summary": "Demande la création d'une commission d'enquête sur les effets psychologiques de TikTok sur les mineurs. Simple demande, sans effet de loi.",
+        "summaryMethod": "llm-assisted",
+        "date": "2025-03-13",
+        "title": "l'ensemble de la proposition de résolution tendant à la création d'une commission d'enquête sur les effets psychologiques de TikTok sur les mineurs.",
+        "textName": "proposition de résolution tendant à la création d'une commission d'enquête sur les effets psychologiques de TikTok sur les mineurs",
+        "kind": "ensemble",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1018"
       }
     ],
     "international": [
@@ -4585,23 +4666,6 @@
         "position": "pour",
         "result": "rejected",
         "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2876"
-      },
-      {
-        "number": "2262",
-        "headline": "Proposition de loi expérimentant l'encadrement des loyers et améliorant l'habitat dans les outre-mer",
-        "tags": [
-          "Vote final sur le texte",
-          "Proposition de loi"
-        ],
-        "summary": "Prévoit de tester, à titre d'expérience, un encadrement des loyers dans les outre-mer et vise à améliorer l'habitat.",
-        "summaryMethod": "llm-assisted",
-        "date": "2025-06-05",
-        "title": "l'ensemble de la proposition de loi expérimentant l'encadrement des loyers et améliorant l'habitat dans les outre-mer (première lecture).",
-        "textName": "proposition de loi expérimentant l'encadrement des loyers et améliorant l'habitat dans les outre-mer",
-        "kind": "ensemble",
-        "position": "pour",
-        "result": "adopted",
-        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2262"
       },
       {
         "number": "2244",

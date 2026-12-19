@@ -1,9 +1,9 @@
 import fs from "node:fs";
 import path from "node:path";
-import { THEMES } from "../../lib/data/themes";
+import { THEMES, type ThemeId } from "../../lib/data/themes";
 import { PATHS } from "../config";
 import { log, readJson, writeJson } from "../lib/io";
-import type { Measure } from "./lfi";
+import { measuresFile, type Measure } from "./lfi";
 
 /**
  * Assemble le programme analysé d'un parti : mesures extraites (pipeline/work) +
@@ -11,21 +11,9 @@ import type { Measure } from "./lfi";
  *
  *   npm run programs:build
  */
-const THEME_LIST = THEMES.map((t) => t.id);
-type Theme = string;
+const THEME_OR_OTHER: string[] = [...THEMES.map((t) => t.id), "other"];
 
-export type ProgramMeasure = {
-  id: string;
-  theme: Theme | "other";
-  chapter: number;
-  section: number;
-  sectionTitle: string;
-  sectionIntro: string;
-  key: boolean;
-  text: string;
-  sourceUrl: string;
-  archiveUrl: string;
-};
+export type ProgramMeasure = Measure & { theme: ThemeId | "other" };
 
 export type PartyProgram = {
   partyId: string;
@@ -40,7 +28,7 @@ export type PartyProgram = {
     classifiedAt: string;
     reviewed: boolean;
   };
-  counts: Record<Theme | "other", number>;
+  counts: Record<ThemeId | "other", number>;
   measures: ProgramMeasure[];
 };
 
@@ -55,21 +43,17 @@ type ThemesFile = {
   model: string;
   classifiedAt: string;
   reviewed: boolean;
-  themes: Record<string, Theme | "other">;
+  themes: Record<string, ThemeId | "other">;
 };
 
 export function buildProgram(partyId: string): void {
-  const measuresFile = path.join(
-    PATHS.work,
-    "programs",
-    `${partyId}-measures.json`,
-  );
-  if (!fs.existsSync(measuresFile)) {
+  const measuresPath = measuresFile(partyId);
+  if (!fs.existsSync(measuresPath)) {
     throw new Error(
-      `Mesures absentes (${measuresFile}) : lancer d'abord « npm run programs:lfi »`,
+      `Mesures absentes (${measuresPath}) : lancer d'abord « npm run programs:lfi »`,
     );
   }
-  const src = readJson<MeasuresFile>(measuresFile, null as never);
+  const src = readJson<MeasuresFile>(measuresPath, null as never);
   const themesFile = path.join(
     process.cwd(),
     "data/curated/programs",
@@ -79,11 +63,11 @@ export function buildProgram(partyId: string): void {
 
   const errors: string[] = [];
   const counts = Object.fromEntries(
-    [...THEME_LIST, "other"].map((t) => [t, 0]),
+    THEME_OR_OTHER.map((t) => [t, 0]),
   ) as PartyProgram["counts"];
   const measures: ProgramMeasure[] = src.measures.map((m) => {
     const theme = cls.themes[m.id];
-    if (!theme || ![...THEME_LIST, "other"].includes(theme)) {
+    if (!theme || !THEME_OR_OTHER.includes(theme)) {
       errors.push(`${m.id} : thème absent ou invalide (${theme})`);
     } else {
       counts[theme]++;

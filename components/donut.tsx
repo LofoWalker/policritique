@@ -1,10 +1,22 @@
 "use client";
 
+import type { ThemeShare } from "@/lib/types";
+
 export type DonutSlice = {
   id: string;
   color: string;
   value: number;
 };
+
+export const themeSlices = (
+  shares: ThemeShare[],
+  value: (s: ThemeShare) => number,
+): DonutSlice[] =>
+  shares.map((s) => ({
+    id: s.theme.id,
+    color: s.theme.color,
+    value: value(s),
+  }));
 
 const RADIUS = 70;
 const CIRCUMFERENCE = 2 * Math.PI * RADIUS;
@@ -28,12 +40,13 @@ export function Donut({
   className?: string;
 }) {
   const total = slices.reduce((a, s) => a + s.value, 0) || 1;
-  const arcs = slices.map((s, i) => {
-    const before = slices
-      .slice(0, i)
-      .reduce((a, x) => a + (x.value / total) * CIRCUMFERENCE, 0);
-    return { slice: s, len: (s.value / total) * CIRCUMFERENCE, before };
-  });
+  const arcs: { slice: DonutSlice; len: number; before: number }[] = [];
+  let before = 0;
+  for (const slice of slices) {
+    const len = (slice.value / total) * CIRCUMFERENCE;
+    arcs.push({ slice, len, before });
+    before += len;
+  }
   return (
     <svg
       viewBox="0 0 200 200"
@@ -43,7 +56,6 @@ export function Donut({
     >
       {arcs.map(({ slice: s, len, before }) => {
         const shown = Math.max(len - 1.5, 0.5);
-        const offset = -before;
         const active = activeId === s.id;
         return (
           <circle
@@ -60,7 +72,7 @@ export function Donut({
               stroke: s.color,
               strokeWidth: active ? 44 : 36,
               strokeDasharray: `${shown} ${CIRCUMFERENCE - shown}`,
-              strokeDashoffset: offset,
+              strokeDashoffset: -before,
               opacity: activeId === null || active ? 1 : 0.25,
               cursor: "pointer",
               transition: "opacity 120ms, stroke-width 120ms",

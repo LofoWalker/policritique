@@ -32,11 +32,13 @@ export default async function ThemePage({
     getThemeShares(id, "laws"),
     getThemeShares(id, "all"),
   ]);
-  const share = laws.find((s) => s.theme.id === theme.id);
-  const shareAll = all.find((s) => s.theme.id === theme.id);
+  const share = laws.find((s) => s.theme.id === theme.id)!;
+  const shareAll = all.find((s) => s.theme.id === theme.id)!;
   const analysis = programAnalysis(party.program);
   const published = analysis === "available";
-  const propositions = published ? await getPropositions(id, theme.id) : [];
+  const { propositions, sectionIntros } = published
+    ? await getPropositions(id, theme.id)
+    : { propositions: [], sectionIntros: {} };
   const themeVotes = await getThemeVotes(id, theme.id);
 
   const count = (s: PropositionStatus) =>
@@ -72,7 +74,7 @@ export default async function ThemePage({
             />
             Thème · {party.name}
           </div>
-          <h2 className="font-display text-[44px] font-bold leading-[1.1] tracking-[-0.02em]">
+          <h2 className="font-display text-[40px] font-medium leading-[1.1] tracking-[-0.02em]">
             {theme.name}
           </h2>
         </div>
@@ -80,9 +82,7 @@ export default async function ThemePage({
           <Stat
             color={theme.color}
             value={
-              share?.programShare === null || !share
-                ? "—"
-                : `${share.programShare} %`
+              share.programShare === null ? "—" : `${share.programShare} %`
             }
             label="du programme"
           />
@@ -91,8 +91,8 @@ export default async function ThemePage({
             value={
               <ScopedValue
                 values={{
-                  laws: `${share?.voteShare ?? 0} %`,
-                  all: `${shareAll?.voteShare ?? 0} %`,
+                  laws: `${share.voteShare} %`,
+                  all: `${shareAll.voteShare} %`,
                 }}
               />
             }
@@ -108,6 +108,7 @@ export default async function ThemePage({
           </BriefBox>
           <PropositionList
             propositions={propositions}
+            sectionIntros={sectionIntros}
             themeColor={theme.color}
           />
         </>
@@ -123,7 +124,7 @@ export default async function ThemePage({
 
       <section className="flex flex-col gap-4 border-t border-line pt-8">
         <div className="flex flex-col gap-1.5">
-          <h2 className="flex items-center gap-3 font-display text-[26px] font-bold">
+          <h2 className="flex items-center gap-3 font-display text-[28px] font-medium">
             <span
               className="h-7 w-1.5 rounded-full"
               style={{ background: theme.color }}
@@ -168,7 +169,7 @@ function Stat({
 }) {
   return (
     <div className="rounded-xl border border-line bg-surface px-5 py-3.5">
-      <div className="font-display text-[28px] font-bold" style={{ color }}>
+      <div className="font-display text-[28px] font-medium" style={{ color }}>
         {value}
       </div>
       <div className="text-[13px] text-muted">{label}</div>

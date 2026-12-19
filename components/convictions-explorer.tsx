@@ -15,12 +15,7 @@ import { Tooltip } from "@/components/tooltip";
 
 const CATEGORIES: ("Toutes" | ConvictionCategory)[] = [
   "Toutes",
-  "Probité",
-  "Financement",
-  "Fraude fiscale",
-  "Violences",
-  "Diffamation",
-  "Autre",
+  ...(Object.keys(CATEGORY_DEFINITION) as ConvictionCategory[]),
 ];
 
 export function ConvictionsExplorer({ data }: { data: PartyConvictions }) {
@@ -77,7 +72,7 @@ export function ConvictionsExplorer({ data }: { data: PartyConvictions }) {
                 type="button"
                 aria-pressed={category === c}
                 onClick={() => setCategory(c)}
-                className={`min-h-11 cursor-pointer rounded-full border px-4 text-sm font-semibold ${
+                className={`min-h-11 cursor-pointer rounded-full border px-4 text-sm font-medium ${
                   category === c
                     ? "border-ink bg-ink text-white"
                     : "border-[#B5BCC9] bg-surface text-ink"
@@ -99,7 +94,7 @@ export function ConvictionsExplorer({ data }: { data: PartyConvictions }) {
 
       {finals.length > 0 && (
         <section className="flex flex-col gap-3">
-          <h3 className="font-display text-xl font-bold">
+          <h3 className="font-display text-xl font-medium">
             Condamnations définitives
           </h3>
           <CardGrid
@@ -113,7 +108,7 @@ export function ConvictionsExplorer({ data }: { data: PartyConvictions }) {
         <section className="flex flex-col gap-3" aria-labelledby="non-final">
           <h3
             id="non-final"
-            className="font-display text-xl font-bold text-[#4A3300]"
+            className="font-display text-xl font-medium text-[#4A3300]"
           >
             Décisions non définitives (non comptées)
           </h3>
@@ -171,7 +166,7 @@ function ConvictionCard({ conviction: c }: { conviction: Conviction }) {
     >
       <header className="flex flex-wrap items-start justify-between gap-x-3 gap-y-1.5">
         <div>
-          <h4 className="font-display text-xl font-bold leading-tight">
+          <h4 className="font-display text-xl font-medium leading-tight">
             {c.person}
           </h4>
           <p className="text-sm text-muted">{c.roleAtTime}</p>
@@ -184,7 +179,7 @@ function ConvictionCard({ conviction: c }: { conviction: Conviction }) {
             focusable
           >
             <span
-              className={`cursor-help rounded-full px-3 py-1 text-[13px] font-bold ${
+              className={`cursor-help rounded-full px-3 py-1 text-[13px] font-semibold ${
                 final
                   ? "bg-[#E3F3EF] text-[#0B4F44]"
                   : "border border-dashed border-[#6B4100] bg-[#FDF1DC] text-[#6B4100]"
@@ -195,7 +190,7 @@ function ConvictionCard({ conviction: c }: { conviction: Conviction }) {
           </Tooltip>
           <span className="text-xs text-muted">{c.decidedAt}</span>
           {!c.reviewed && (
-            <span className="rounded-full bg-[#EEF0F4] px-2.5 py-0.5 text-xs font-semibold text-[#3A4357]">
+            <span className="rounded-full bg-[#EEF0F4] px-2.5 py-0.5 text-xs font-medium text-[#3A4357]">
               Non relu par un humain
             </span>
           )}
@@ -204,7 +199,7 @@ function ConvictionCard({ conviction: c }: { conviction: Conviction }) {
 
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
         <Tooltip content={CATEGORY_DEFINITION[c.category]} focusable>
-          <span className="cursor-help rounded-full bg-[#EEE9FA] px-2.5 py-0.5 text-[13px] font-semibold text-[#3F2A7A] underline decoration-dotted underline-offset-4">
+          <span className="cursor-help rounded-full bg-[#EEE9FA] px-2.5 py-0.5 text-[13px] font-medium text-[#3F2A7A] underline decoration-dotted underline-offset-4">
             {c.category}
           </span>
         </Tooltip>
@@ -220,7 +215,7 @@ function ConvictionCard({ conviction: c }: { conviction: Conviction }) {
         </span>
         <Tooltip content={c.stillInOfficeNote} focusable>
           <span
-            className={`cursor-help rounded-full px-2.5 py-0.5 text-[13px] font-semibold ${
+            className={`cursor-help rounded-full px-2.5 py-0.5 text-[13px] font-medium ${
               c.stillInOffice
                 ? "bg-[#FBE9E9] text-[#8A1F1F]"
                 : "bg-[#EEF0F4] text-[#3A4357]"
@@ -237,29 +232,29 @@ function ConvictionCard({ conviction: c }: { conviction: Conviction }) {
         </summary>
         <div className="mt-2 flex flex-col gap-2 leading-snug">
           <p>
-            <span className="font-semibold">Infraction : </span>
+            <span className="font-medium">Infraction : </span>
             {c.offence}
           </p>
           <p>
-            <span className="font-semibold">
+            <span className="font-medium">
               {final ? "Peine : " : "Peine prononcée : "}
             </span>
             {c.penalty}
           </p>
           {c.procedureNote && (
             <p>
-              <span className="font-semibold">Statut : </span>
+              <span className="font-medium">Statut : </span>
               {c.procedureNote}
             </p>
           )}
           <p>
-            <span className="font-semibold">En poste : </span>
+            <span className="font-medium">En poste : </span>
             {c.stillInOfficeNote}
             {c.officeSource === "assemblee" &&
               " (source : Assemblée nationale)"}
           </p>
           <div className="flex flex-col gap-1">
-            <span className="font-semibold">Sources</span>
+            <span className="font-medium">Sources</span>
             {c.sources.map((s) => (
               <a
                 key={s.url}
@@ -273,7 +268,7 @@ function ConvictionCard({ conviction: c }: { conviction: Conviction }) {
           </div>
           {c.reviewNotes && c.reviewNotes.length > 0 && (
             <div className="flex flex-col gap-1">
-              <span className="font-semibold">Points à vérifier</span>
+              <span className="font-medium">Points à vérifier</span>
               <ul className="list-disc pl-5">
                 {c.reviewNotes.map((note) => (
                   <li key={note}>{note}</li>
@@ -292,8 +287,8 @@ function ConvictionCard({ conviction: c }: { conviction: Conviction }) {
 
 function Kpi({ value, label }: { value: string; label: string }) {
   return (
-    <div className="rounded-xl bg-ground p-[18px]">
-      <div className="font-display text-4xl font-bold">{value}</div>
+    <div className="rounded-xl bg-ground p-5">
+      <div className="font-display text-4xl font-medium">{value}</div>
       <div className="text-sm text-muted">{label}</div>
     </div>
   );

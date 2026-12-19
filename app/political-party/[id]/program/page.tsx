@@ -10,10 +10,13 @@ export default async function ProgramPage({
   params,
 }: PageProps<"/political-party/[id]/program">) {
   const { id } = await params;
-  const party = await getParty(id);
-  const shares = await getThemeShares(id);
-  const info = await getProgramInfo(id);
-  const analysis = party ? programAnalysis(party.program) : "unpublished";
+  const [party, shares, info] = await Promise.all([
+    getParty(id),
+    getThemeShares(id),
+    getProgramInfo(id),
+  ]);
+  const { program } = party!;
+  const analysis = programAnalysis(program);
 
   return (
     <Panel
@@ -37,7 +40,7 @@ export default async function ProgramPage({
         </>
       ) : (
         <div className="flex flex-col items-center gap-2 rounded-2xl border-2 border-dashed border-[#B5BCC9] px-6 py-12 text-center">
-          <div className="font-display text-[22px] font-bold">
+          <div className="font-display text-2xl font-medium">
             {analysis === "pending"
               ? "Programme publié, analyse à venir"
               : "Pas encore de programme"}
@@ -47,19 +50,19 @@ export default async function ProgramPage({
               ? "Le programme est publié mais nous ne l'avons pas encore analysé : la répartition par thème sera ajoutée prochainement. En attendant, ses votes sont consultables."
               : "Ce parti n'a pas publié son programme pour 2027. Nous l'ajouterons dès sa publication ; en attendant, ses votes sont consultables."}
           </div>
-          {party?.program.status === "published" && party.program.url && (
+          {program.status === "published" && program.url && (
             <a
-              href={party.program.url}
+              href={program.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[15px] font-semibold"
+              className="text-[15px] font-medium"
             >
               Lire le programme officiel
             </a>
           )}
           <Link
             href={`/political-party/${id}/votes`}
-            className="mt-2 flex min-h-[46px] items-center rounded-[10px] bg-ink px-5 text-[15px] font-semibold !text-white no-underline"
+            className="mt-2 flex min-h-11 items-center rounded-[10px] bg-ink px-5 text-[15px] font-medium !text-white no-underline"
           >
             Voir les votes
           </Link>

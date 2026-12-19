@@ -30,6 +30,7 @@ body {
   background: var(--ground);
   color: var(--ink);
   font-family: var(--font-figtree), system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
 }
 
 a {
@@ -42,4 +43,11 @@ a:hover {
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
+}
+
+@layer base {
+  p a {
+    text-decoration-line: underline;
+    text-underline-offset: 2px;
+  }
 }

@@ -1,6 +1,14 @@
 "use client";
 
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type PointerEvent,
+  type ReactNode,
+} from "react";
+
+const DRAG_THRESHOLD = 5;
 
 function Arrow({
   direction,
@@ -41,6 +49,9 @@ function Arrow({
 export function PartyCarousel({ children }: { children: ReactNode }) {
   const track = useRef<HTMLDivElement>(null);
   const [edges, setEdges] = useState({ start: true, end: false });
+  const drag = useRef<{ x: number; left: number; moved: boolean } | null>(null);
+  const suppressClick = useRef(false);
+  const [dragging, setDragging] = useState(false);
 
   const update = () => {
     const el = track.current;
@@ -63,16 +74,57 @@ export function PartyCarousel({ children }: { children: ReactNode }) {
       behavior: "smooth",
     });
 
+  const startDrag = (e: PointerEvent<HTMLDivElement>) => {
+    suppressClick.current = false;
+    if (e.pointerType !== "mouse" || e.button !== 0) return;
+    drag.current = {
+      x: e.clientX,
+      left: e.currentTarget.scrollLeft,
+      moved: false,
+    };
+  };
+
+  const moveDrag = (e: PointerEvent<HTMLDivElement>) => {
+    const d = drag.current;
+    if (!d) return;
+    const dx = e.clientX - d.x;
+    if (!d.moved) {
+      if (Math.abs(dx) < DRAG_THRESHOLD) return;
+      d.moved = true;
+      setDragging(true);
+      e.currentTarget.setPointerCapture(e.pointerId);
+    }
+    e.currentTarget.scrollLeft = d.left - dx;
+  };
+
+  const endDrag = () => {
+    if (!drag.current) return;
+    suppressClick.current = drag.current.moved;
+    drag.current = null;
+    setDragging(false);
+  };
+
   return (
     <div className="relative">
       <Arrow direction={-1} hidden={edges.start} onClick={() => scroll(-1)} />
       <div
         ref={track}
         onScroll={update}
+        onPointerDown={startDrag}
+        onPointerMove={moveDrag}
+        onPointerUp={endDrag}
+        onPointerCancel={endDrag}
+        onDragStart={(e) => e.preventDefault()}
+        onClickCapture={(e) => {
+          if (!suppressClick.current) return;
+          suppressClick.current = false;
+          e.preventDefault();
+          e.stopPropagation();
+        }}
         role="region"
         aria-label="Partis"
         tabIndex={0}
-        className="grid snap-x snap-mandatory auto-cols-[85%] grid-flow-col grid-rows-[repeat(5,auto)] gap-x-5 overflow-x-auto pb-2 [scrollbar-width:none] sm:auto-cols-[calc((100%-1.25rem)/2)] lg:auto-cols-[calc((100%-2.5rem)/3)] [&>*]:snap-start"
+        className={`grid ${dragging ? "cursor-grabbing select-none" : "cursor-grab"} auto-cols-[85%] grid-flow-col grid-rows-[repeat(5,auto)] gap-x-5 overflow-x-auto pb-2 [scrollbar-width:none] sm:auto-cols-[calc((100%-1.25rem)/2)] lg:auto-cols-[calc((100%-2.5rem)/3)]`}
       >
         {children}
       </div>
