@@ -1,0 +1,1824 @@
+{
+  "partyId": "rassemblement-national",
+  "method": "llm-assisted",
+  "minCountedVotes": 3,
+  "themes": {
+    "health": {
+      "coherent": 1,
+      "contrary": 0,
+      "abstentions": 0,
+      "ownAmendments": 3,
+      "score": null
+    },
+    "security": {
+      "coherent": 8,
+      "contrary": 0,
+      "abstentions": 0,
+      "ownAmendments": 7,
+      "score": 100
+    },
+    "immigration": {
+      "coherent": 0,
+      "contrary": 0,
+      "abstentions": 0,
+      "ownAmendments": 6,
+      "score": null
+    },
+    "international": {
+      "coherent": 1,
+      "contrary": 0,
+      "abstentions": 0,
+      "ownAmendments": 5,
+      "score": null
+    },
+    "social": {
+      "coherent": 9,
+      "contrary": 1,
+      "abstentions": 1,
+      "ownAmendments": 1,
+      "score": 90
+    },
+    "economy": {
+      "coherent": 2,
+      "contrary": 0,
+      "abstentions": 0,
+      "ownAmendments": 3,
+      "score": null
+    },
+    "transport": {
+      "coherent": 4,
+      "contrary": 1,
+      "abstentions": 0,
+      "ownAmendments": 0,
+      "score": 80
+    },
+    "housing": {
+      "coherent": 0,
+      "contrary": 0,
+      "abstentions": 0,
+      "ownAmendments": 1,
+      "score": null
+    },
+    "ecology": {
+      "coherent": 10,
+      "contrary": 1,
+      "abstentions": 1,
+      "ownAmendments": 8,
+      "score": 91
+    },
+    "agriculture": {
+      "coherent": 5,
+      "contrary": 2,
+      "abstentions": 2,
+      "ownAmendments": 4,
+      "score": 71
+    },
+    "institutions": {
+      "coherent": 1,
+      "contrary": 0,
+      "abstentions": 0,
+      "ownAmendments": 2,
+      "score": null
+    }
+  },
+  "measures": {
+    "rn-c1-s1-02": [
+      {
+        "label": "Amendement n° 2364 (EcoS) - projet de loi de financement de la sécurité sociale pour 2025",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Étend l'exonération de cotisations des médecins en cumul emploi-retraite à ceux des centres de santé non lucratifs, ce qui allège ce cumul.",
+        "scrutinNumber": "183",
+        "date": "2024-10-29",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/183",
+        "verdict": "coherent"
+      }
+    ],
+    "rn-c1-s2-02": [
+      {
+        "label": "Amendement n° 77 (RN) - proposition de loi visant à sortir la France du piège du narcotrafic",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Suspend les allocations familiales des parents d'enfants délinquants condamnés pour trafic de stupéfiants.",
+        "scrutinNumber": "1110",
+        "date": "2025-03-21",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1110",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 150 (DR) - projet de loi visant à offrir des réponses immédiates aux phénomènes …",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Instaure la suspension des allocations familiales en cas de condamnation définitive d'un mineur.",
+        "scrutinNumber": "8236",
+        "date": "2026-07-10",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8236",
+        "verdict": "coherent"
+      }
+    ],
+    "rn-c1-s3-01": [
+      {
+        "label": "proposition de loi visant à assouplir les conditions d’expulsion des étrangers constituant une menace grave pour l’ordre public",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Cette proposition de loi assouplit les conditions d'expulsion des étrangers menaçant gravement l'ordre public, ce qui lève des obstacles à l'expulsion.",
+        "scrutinNumber": null,
+        "date": null,
+        "position": null,
+        "result": null,
+        "url": null,
+        "verdict": "no-vote"
+      },
+      {
+        "label": "Amendement n° 375 (RN) - proposition de loi visant à sortir la France du piège du narcotrafic",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Crée une interdiction du territoire systématique pour les étrangers condamnés pour narcotrafic, ce qui écarte les cas où ils échappent à l'éloignement.",
+        "scrutinNumber": "1146",
+        "date": "2025-03-24",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1146",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c1-s3-02": [
+      {
+        "label": "proposition de loi visant au rétablissement du délit de séjour irrégulier",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Cette proposition de loi rétablit le délit de séjour irrégulier.",
+        "scrutinNumber": null,
+        "date": null,
+        "position": null,
+        "result": null,
+        "url": null,
+        "verdict": "no-vote"
+      }
+    ],
+    "rn-c1-s3-03": [
+      {
+        "label": "proposition de loi visant à renforcer les conditions d'accès à la nationalité française à Mayotte",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Cette loi durcit l'accès à la nationalité française à Mayotte, ce qui restreint le droit du sol sur ce seul territoire.",
+        "scrutinNumber": "1308",
+        "date": "2025-04-08",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1308",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 29 (RN) - projet de loi de programmation pour la refondation de Mayotte",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Cet amendement du RN inscrit clairement la suppression du droit du sol à Mayotte dans la loi.",
+        "scrutinNumber": "2815",
+        "date": "2025-06-27",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2815",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 1 (LFI-NFP) - proposition de loi visant à renforcer les conditions d'accès à la nat…",
+        "stance": "opposes",
+        "relation": "partial",
+        "rationale": "Cet amendement supprime la loi qui restreint le droit du sol à Mayotte, ce qui bloque un recul du droit du sol.",
+        "scrutinNumber": "695",
+        "date": "2025-02-06",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/695",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 7 (RN) - proposition de loi visant à renforcer les conditions d'accès à la nat…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Cet amendement du RN demande l'abrogation du droit du sol et l'applique au moins à Mayotte.",
+        "scrutinNumber": "697",
+        "date": "2025-02-06",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/697",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 88 (?) - proposition de loi visant à renforcer les conditions d'accès à la nat…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Cet amendement de repli durcit les conditions du droit du sol à Mayotte en allongeant la durée de résidence exigée.",
+        "scrutinNumber": "708",
+        "date": "2025-02-06",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/708",
+        "verdict": "not-counted"
+      }
+    ],
+    "rn-c1-s3-04": [
+      {
+        "label": "Amendement n° 73 (RN) - projet de loi de programmation pour la refondation de Mayotte",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "S'oppose à l'extension de l'aide médicale d'État à Mayotte, dans le sens de sa restriction.",
+        "scrutinNumber": "2773",
+        "date": "2025-06-27",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2773",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c2-s1-01": [
+      {
+        "label": "Amendement n° 98 (RN) - projet de loi actualisant la programmation militaire pour les années …",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Dénonce l'écart entre le modèle d'armée affiché et les capacités prévues, et demande de les renforcer.",
+        "scrutinNumber": "6298",
+        "date": "2026-05-04",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6298",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 186 (LFI-NFP) - projet de loi actualisant la programmation militaire pour les années …",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Réaffirme le principe de souveraineté nationale et d'autonomie de la dissuasion nucléaire française.",
+        "scrutinNumber": "6419",
+        "date": "2026-05-07",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6419",
+        "verdict": "not-counted"
+      }
+    ],
+    "rn-c2-s1-02": [
+      {
+        "label": "Amendement n° 571 (RN) - projet de loi actualisant la programmation militaire pour les années …",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "S'oppose à la construction d'une Europe de la défense portée par la Commission et veut que la défense reste française.",
+        "scrutinNumber": "6293",
+        "date": "2026-05-04",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6293",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 525 (RN) - projet de loi actualisant la programmation militaire pour les années …",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Réaffirme la primauté de l'approche nationale en matière de défense face à la coopération européenne.",
+        "scrutinNumber": "6358",
+        "date": "2026-05-06",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6358",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 4 (RN) - proposition de résolution européenne visant à condamner la dérive ill…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Réaffirme la règle de l'unanimité au Conseil de l'UE en politique étrangère et de sécurité, contre un transfert de compétences.",
+        "scrutinNumber": "6524",
+        "date": "2026-05-11",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6524",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c2-s1-03": [
+      {
+        "label": "Amendement n° 315 (DR) - projet de loi actualisant la programmation militaire pour les années …",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Cet amendement précise que 2,5 % du PIB en 2030 est un minimum et non un plafond, ce qui protège la trajectoire de défense.",
+        "scrutinNumber": "6290",
+        "date": "2026-05-04",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6290",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 603 (RN) - projet de loi actualisant la programmation militaire pour les années …",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Cet amendement demande au Gouvernement de confirmer que la trajectoire de la programmation militaire est garantie pour les budgets à venir.",
+        "scrutinNumber": "6295",
+        "date": "2026-05-04",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6295",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c2-s2-02": [
+      {
+        "label": "Amendement n° 337 (LFI-NFP) - projet de loi relatif à la lutte contre les fraudes sociales et fisca…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Double la majoration des cotisations en cas de récidive de travail dissimulé.",
+        "scrutinNumber": "5776",
+        "date": "2026-02-26",
+        "position": "abstention",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5776",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 346 (LFI-NFP) - projet de loi relatif à la lutte contre les fraudes sociales et fisca…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Oblige les entreprises coupables de travail dissimulé à rembourser des déductions.",
+        "scrutinNumber": "5970",
+        "date": "2026-04-01",
+        "position": "abstention",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5970",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 355 (LFI-NFP) - projet de loi relatif à la lutte contre les fraudes sociales et fisca…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Fait perdre des exonérations de cotisations aux entreprises coupables de travail dissimulé.",
+        "scrutinNumber": "5975",
+        "date": "2026-04-01",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5975",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 1024 (RN) - projet de loi relatif à la lutte contre les fraudes sociales et fisca…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Renforce les sanctions contre l'emploi d'étrangers non autorisés à travailler.",
+        "scrutinNumber": "5990",
+        "date": "2026-04-01",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5990",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c2-s2-05": [
+      {
+        "label": "Amendement n° 44 (RN) - proposition de loi visant à accorder le versement des allocations fam…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Réserve le bénéfice des allocations familiales à certains foyers, dans une logique de préférence nationale.",
+        "scrutinNumber": "2265",
+        "date": "2025-06-05",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2265",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c2-s3-03": [
+      {
+        "label": "proposition de loi visant à faire exécuter les peines d’emprisonnement ferme",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Vise à faire exécuter effectivement les peines de prison ferme, donc à limiter les aménagements.",
+        "scrutinNumber": "1262",
+        "date": "2025-04-03",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1262",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 12 (RN) - proposition de loi visant à sortir la France du piège du narcotrafic",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Exclut des réductions de peine les personnes condamnées pour trafic de stupéfiants.",
+        "scrutinNumber": "1150",
+        "date": "2025-03-24",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1150",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 63 (EcoS) - proposition de loi visant à faire exécuter les peines d’emprisonnemen…",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Fait de l'aménagement de peine la règle pour les peines de moins de deux ans.",
+        "scrutinNumber": "1239",
+        "date": "2025-04-03",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1239",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 10 (LFI-NFP) - proposition de loi visant à faire exécuter les peines d’emprisonnemen…",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Défend la liberté des juges d'aménager les peines contre un dispositif qui les limite.",
+        "scrutinNumber": "1240",
+        "date": "2025-04-03",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1240",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 48 (RN) - proposition de loi visant à faire exécuter les peines d’emprisonnemen…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Retire la possibilité d'aménager les peines pour les violences physiques contre les personnes.",
+        "scrutinNumber": "1241",
+        "date": "2025-04-03",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1241",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 670 (DR) - projet de loi visant à offrir des réponses immédiates aux phénomènes …",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Renforce l'effectivité des peines en encadrant les aménagements pour les infractions créées ou aggravées.",
+        "scrutinNumber": "8252",
+        "date": "2026-07-10",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8252",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 482 (LFI-NFP) - projet de loi visant à offrir des réponses immédiates aux phénomènes …",
+        "stance": "opposes",
+        "relation": "partial",
+        "rationale": "Supprime l'interdiction des aménagements de peine pour la criminalité organisée.",
+        "scrutinNumber": "8254",
+        "date": "2026-07-10",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8254",
+        "verdict": "not-counted"
+      }
+    ],
+    "rn-c2-s3-04": [
+      {
+        "label": "Amendement n° 51 (EPR) - proposition de loi visant à restaurer l'autorité de la justice à l'ég…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Accélère le jugement des mineurs en élargissant l'audience unique.",
+        "scrutinNumber": "794",
+        "date": "2025-02-13",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/794",
+        "verdict": "not-counted"
+      }
+    ],
+    "rn-c2-s3-07": [
+      {
+        "label": "proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Reconnaît une présomption de légitime défense pour les forces de l'ordre en service.",
+        "scrutinNumber": "7987",
+        "date": "2026-07-07",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7987",
+        "verdict": "coherent"
+      }
+    ],
+    "rn-c2-s3-08": [
+      {
+        "label": "proposition de loi visant à sortir la France du piège du narcotrafic",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Vise à lutter contre le narcotrafic et le trafic de drogue.",
+        "scrutinNumber": "1473",
+        "date": "2025-04-29",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1473",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 9 (SOC) - proposition de loi visant à sortir la France du piège du narcotrafic",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Supprime les quartiers de lutte contre la criminalité organisée.",
+        "scrutinNumber": "1054",
+        "date": "2025-03-19",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1054",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 60 (RN) - proposition de loi visant à sortir la France du piège du narcotrafic",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Refuse les bourses sur critères sociaux aux personnes condamnées pour trafic de stupéfiants.",
+        "scrutinNumber": "1109",
+        "date": "2025-03-21",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1109",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 746 (RN) - proposition de loi visant à sortir la France du piège du narcotrafic",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Informe systématiquement le maire des infractions de trafic de drogue dans sa commune.",
+        "scrutinNumber": "1112",
+        "date": "2025-03-21",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1112",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 745 (RN) - proposition de loi visant à sortir la France du piège du narcotrafic",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Permet d'affecter les biens saisis aussi aux douanes, qui luttent contre le trafic.",
+        "scrutinNumber": "1126",
+        "date": "2025-03-21",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1126",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 12 (RN) - proposition de loi visant à sortir la France du piège du narcotrafic",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Exclut des réductions de peine les personnes condamnées pour trafic de drogue.",
+        "scrutinNumber": "1150",
+        "date": "2025-03-24",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1150",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 610 (Dem) - proposition de loi visant à sortir la France du piège du narcotrafic",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Rend obligatoires des enquêtes de sécurité avant certains recrutements dans la lutte contre le narcotrafic.",
+        "scrutinNumber": "1172",
+        "date": "2025-03-24",
+        "position": "contre",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1172",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 426 (LFI-NFP) - projet de loi visant à offrir des réponses immédiates aux phénomènes …",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Supprime la peine pour usage illicite de stupéfiants.",
+        "scrutinNumber": "8129",
+        "date": "2026-07-09",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8129",
+        "verdict": "coherent"
+      }
+    ],
+    "rn-c2-s4-01": [
+      {
+        "label": "Amendement n° 588 (HOR) - projet de loi relatif à la lutte contre les fraudes sociales et fisca…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Permet aux agents de contrôle de la Sécurité sociale d'interroger le registre des Français établis hors de France.",
+        "scrutinNumber": "5799",
+        "date": "2026-02-27",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5799",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 247 (DR) - projet de loi relatif à la lutte contre les fraudes sociales et fisca…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Donne aux organismes sociaux accès au fichier des comptes bancaires (FICOBA) pour lutter contre la fraude.",
+        "scrutinNumber": "5822",
+        "date": "2026-02-27",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5822",
+        "verdict": "coherent"
+      }
+    ],
+    "rn-c2-s4-02": [
+      {
+        "label": "Amendement n° 276 (DR) - projet de loi de financement de la sécurité sociale pour 2025",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Cet amendement porte sur le certificat de vie exigé des retraités vivant à l'étranger, ce qui va dans le sens d'un contrôle que les bénéficiaires sont bien vivants.",
+        "scrutinNumber": "207",
+        "date": "2024-10-30",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/207",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 417 (DR) - projet de loi relatif à la lutte contre les fraudes sociales et fisca…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Cet amendement reprend une proposition contre la fraude aux pensions de retraite françaises versées à l'étranger, ce qui renforce le contrôle des bénéficiaires.",
+        "scrutinNumber": "5823",
+        "date": "2026-02-27",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5823",
+        "verdict": "coherent"
+      }
+    ],
+    "rn-c2-s4-04": [
+      {
+        "label": "proposition de résolution européenne relative à l’adoption et à la mise en œuvre d’exigences à l’importation pour le respect de normes de production équivalentes aux normes de production essentielles, en matière de santé, d’environnement, de biodiversité et de bien-être animal applicables dans l’Union européenne",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Demande à l'Union européenne d'imposer aux produits importés des normes équivalentes aux normes européennes, mais sans effet de loi.",
+        "scrutinNumber": "685",
+        "date": "2025-01-30",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/685",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 930 (RN) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Renforce les contrôles sanitaires sur les denrées et produits agricoles en tenant compte des risques propres aux produits importés.",
+        "scrutinNumber": "6975",
+        "date": "2026-05-27",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6975",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c2-s5-01": [
+      {
+        "label": "Amendement n° 1812 (RN) - projet de loi de financement de la sécurité sociale pour 2025",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Plafonne à 10 % la part du personnel non soignant dans les établissements de santé.",
+        "scrutinNumber": "256",
+        "date": "2024-11-05",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/256",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c2-s5-02": [
+      {
+        "label": "Amendement n° 1749 (RN) - projet de loi de financement de la sécurité sociale pour 2026",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Refuse d'étendre les compétences des ARS, ce qui freine leur rôle sans les supprimer.",
+        "scrutinNumber": "3612",
+        "date": "2025-11-08",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3612",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 32 (RN) - proposition de loi visant à prévenir le mal-être et le risque suicida…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Amendement d'appel qui demande de supprimer les ARS et de les remplacer par des directions départementales.",
+        "scrutinNumber": "7338",
+        "date": "2026-06-04",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7338",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c2-s5-05": [
+      {
+        "label": "proposition de loi visant à optimiser la protection et l'accompagnement des parents d'enfants atteints de cancers, de maladies graves et de handicaps",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Améliore la protection et l'accompagnement des parents d'enfants gravement malades ou handicapés, qui sont des aidants.",
+        "scrutinNumber": "515",
+        "date": "2024-12-03",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/515",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 958 (RN) - projet de loi de financement de la sécurité sociale pour 2026",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Revalorise le congé du proche aidant avec une indemnisation indexée sur les revenus.",
+        "scrutinNumber": "3589",
+        "date": "2025-11-08",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3589",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c2-s6-01": [
+      {
+        "label": "Amendement n° 12 (NI) - projet de loi portant diverses dispositions d'adaptation au droit de …",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Aligne la loi française sur l'objectif européen d'interdire la vente de voitures thermiques en 2035, ce que la mesure veut abandonner.",
+        "scrutinNumber": "832",
+        "date": "2025-02-17",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/832",
+        "verdict": "contrary"
+      }
+    ],
+    "rn-c2-s6-02": [
+      {
+        "label": "proposition de loi visant à abroger les zones à faibles émissions-mobilités",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Cette proposition de loi abroge les zones à faibles émissions.",
+        "scrutinNumber": null,
+        "date": null,
+        "position": null,
+        "result": null,
+        "url": null,
+        "verdict": "no-vote"
+      },
+      {
+        "label": "Amendement n° 1724 (EPR) - projet de loi de simplification de la vie économique",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Vise à rétablir les ZFE face à l'article qui les supprimait dans le projet de simplification.",
+        "scrutinNumber": "2152",
+        "date": "2025-05-28",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2152",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 2726 (EcoS) - projet de loi de simplification de la vie économique",
+        "stance": "opposes",
+        "relation": "partial",
+        "rationale": "Limite la portée de la réintroduction des ZFE par le Gouvernement, pour qu'elles restent obligatoires dans les grandes agglomérations.",
+        "scrutinNumber": "2156",
+        "date": "2025-05-28",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2156",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 2727 (EcoS) - projet de loi de simplification de la vie économique",
+        "stance": "opposes",
+        "relation": "partial",
+        "rationale": "Limite la portée de la réintroduction des ZFE, pour qu'elles restent obligatoires dans toutes les grandes agglomérations.",
+        "scrutinNumber": "2157",
+        "date": "2025-05-28",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2157",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 2730 (EcoS) - projet de loi de simplification de la vie économique",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Rétablit les ZFE, en les faisant évoluer, à la place de leur suppression pure et simple.",
+        "scrutinNumber": "2170",
+        "date": "2025-05-28",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2170",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 1867 (EcoS) - projet de loi de simplification de la vie économique",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Propose de réformer les Crit'air au lieu de supprimer les ZFE.",
+        "scrutinNumber": "2185",
+        "date": "2025-05-28",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2185",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 7 (EcoS) - proposition de loi visant à abroger les zones à faibles émissions-mob…",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Supprime l'article unique qui abroge les ZFE, donc maintient ces zones.",
+        "scrutinNumber": "8613",
+        "date": "2026-10-08",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8613",
+        "verdict": "coherent"
+      }
+    ],
+    "rn-c2-s6-03": [
+      {
+        "label": "proposition de loi visant à réduire les contraintes énergétiques pesant sur l’offre locative et à juguler leurs effets sur la crise du logement",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Vise à réduire les contraintes énergétiques qui pèsent sur la location de logements, donc les interdictions liées au DPE.",
+        "scrutinNumber": null,
+        "date": null,
+        "position": null,
+        "result": null,
+        "url": null,
+        "verdict": "no-vote"
+      },
+      {
+        "label": "Amendement n° 2 (RN) - proposition de loi expérimentant l'encadrement des loyers et améliora…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Reporte de 5 ans en outre-mer le calendrier d'interdiction de location des passoires énergétiques, faute de pouvoir le supprimer.",
+        "scrutinNumber": "2261",
+        "date": "2025-06-05",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2261",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 22 (HOR) - proposition de loi pour la mobilisation de l'habitat existant en répo…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Introduit une dérogation outre-mer à l'interdiction de location des logements mal classés au DPE.",
+        "scrutinNumber": "7010",
+        "date": "2026-05-28",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7010",
+        "verdict": "not-counted"
+      }
+    ],
+    "rn-c2-s6-04": [
+      {
+        "label": "Amendement n° 71 (RN) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Structure des chaînes de valeur ancrées dans les territoires (nucléaire, hydroélectricité, rénovation), ce qui soutient la relocalisation.",
+        "scrutinNumber": "2462",
+        "date": "2025-06-17",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2462",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 136 (RN) - proposition de loi visant à la nationalisation d'ArcelorMittal France…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Impose aux marchés publics d'acheter en priorité l'acier français, puis européen, ce qui favorise les acteurs nationaux.",
+        "scrutinNumber": "4377",
+        "date": "2025-11-27",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4377",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 590 (RN) - projet de loi actualisant la programmation militaire pour les années …",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Affirme que la préférence européenne ne doit pas primer sur les solutions nationales dans les achats de défense.",
+        "scrutinNumber": "6364",
+        "date": "2026-05-06",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6364",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 23 (EPR) - proposition de loi visant à mettre en place un programme de soutien à…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Exonère d'une contribution les entreprises qui fabriquent surtout en France ou en Europe, ce qui avantage la production locale.",
+        "scrutinNumber": "6570",
+        "date": "2026-05-13",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6570",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 1265 (RN) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Renforce l'ancrage territorial de la restauration collective publique, donc les circuits courts dans la commande publique.",
+        "scrutinNumber": "7073",
+        "date": "2026-05-29",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7073",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c2-s6-05": [
+      {
+        "label": "proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Facilite l'accès au logement des travailleurs des services publics, ce qui crée une priorité pour des métiers essentiels.",
+        "scrutinNumber": "7408",
+        "date": "2026-06-17",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7408",
+        "verdict": "not-counted"
+      }
+    ],
+    "rn-c3-s1-02": [
+      {
+        "label": "Amendement n° 168 (RN) - projet de loi de finances pour 2026",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Supprime la CVAE dès 2026 dans le cadre de la suppression des impôts de production.",
+        "scrutinNumber": "5064",
+        "date": "2026-01-15",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5064",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c3-s1-03": [
+      {
+        "label": "projet de loi de simplification de la vie économique",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Simplifie les règles de la vie économique pour les entreprises.",
+        "scrutinNumber": "6184",
+        "date": "2026-04-14",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6184",
+        "verdict": "coherent"
+      },
+      {
+        "label": "proposition de loi simplifiant l'ouverture des débits de boissons en zone rurale",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Simplifie l'ouverture des débits de boissons en zone rurale.",
+        "scrutinNumber": "931",
+        "date": "2025-03-10",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/931",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "proposition de loi visant à simplifier la gestion de la commande publique par les acheteurs publics et les opérateurs économiques",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Simplifie la gestion de la commande publique.",
+        "scrutinNumber": "6131",
+        "date": "2026-04-09",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6131",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 80 (DR) - projet de loi de simplification de la vie économique",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Rétablit un article qui simplifie une procédure pour les entreprises.",
+        "scrutinNumber": "1464",
+        "date": "2025-04-11",
+        "position": "abstention",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1464",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 135 (DR) - projet de loi de simplification de la vie économique",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Facilite l'aménagement des domaines skiables en allégeant des contraintes environnementales.",
+        "scrutinNumber": "2145",
+        "date": "2025-05-28",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2145",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 547 (EcoS) - projet de loi de simplification de la vie économique",
+        "stance": "opposes",
+        "relation": "partial",
+        "rationale": "Supprime l'assouplissement du code minier prévu pour accélérer les procédures.",
+        "scrutinNumber": "2366",
+        "date": "2025-06-13",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2366",
+        "verdict": "not-counted"
+      }
+    ],
+    "rn-c3-s1-04": [
+      {
+        "label": "proposition de loi d'abrogation de la retraite à 64 ans",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Abroge la retraite à 64 ans.",
+        "scrutinNumber": null,
+        "date": null,
+        "position": null,
+        "result": null,
+        "url": null,
+        "verdict": "no-vote"
+      },
+      {
+        "label": "proposition de loi visant à restaurer un système de retraite plus juste en annulant les dernières réformes portant sur l’âge de départ et le nombre d’annuités",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Annule les dernières réformes sur l'âge de départ et le nombre d'annuités.",
+        "scrutinNumber": "217",
+        "date": "2024-10-31",
+        "position": "abstention",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/217",
+        "verdict": "abstention"
+      },
+      {
+        "label": "proposition de résolution visant à abroger la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 dite réforme des retraites",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Résolution qui demande d'abroger la loi de 2023 sur la réforme des retraites, sans force de loi.",
+        "scrutinNumber": null,
+        "date": null,
+        "position": null,
+        "result": null,
+        "url": null,
+        "verdict": "no-vote"
+      },
+      {
+        "label": "Amendement n° 146 (SOC) - projet de loi de financement de la sécurité sociale pour 2025",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Abroge la réforme des retraites, notamment le passage de l'âge légal de 62 à 64 ans.",
+        "scrutinNumber": "182",
+        "date": "2024-10-29",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/182",
+        "verdict": "contrary"
+      },
+      {
+        "label": "Amendement n° 142 (SOC) - projet de loi de financement de la sécurité sociale pour 2025",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Abroge la réforme des retraites, dont l'âge de 64 ans et l'accélération de la durée de cotisation.",
+        "scrutinNumber": "239",
+        "date": "2024-11-04",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/239",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 384 (SOC) - projet de loi de financement de la sécurité sociale pour 2026",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Abroge la réforme des retraites et le report de l'âge légal à 64 ans.",
+        "scrutinNumber": "4579",
+        "date": "2025-12-05",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/4579",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 871 (HOR) - proposition de loi d'abrogation de la retraite à 64 ans",
+        "stance": "opposes",
+        "relation": "partial",
+        "rationale": "Ajoute au texte une critique de l'abrogation, sans la bloquer directement.",
+        "scrutinNumber": "462",
+        "date": "2024-11-28",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/462",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 798 (HOR) - proposition de loi d'abrogation de la retraite à 64 ans",
+        "stance": "opposes",
+        "relation": "partial",
+        "rationale": "Demande une analyse approfondie avant toute réforme, ce qui retarde l'abrogation.",
+        "scrutinNumber": "472",
+        "date": "2024-11-28",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/472",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 392 (EPR) - proposition de loi d'abrogation de la retraite à 64 ans",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Supprime l'abrogation du report de l'âge légal à 64 ans.",
+        "scrutinNumber": "475",
+        "date": "2024-11-28",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/475",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 83 (EPR) - proposition de loi d'abrogation de la retraite à 64 ans",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Défend la réforme de 2023 et vise à modifier le texte d'abrogation.",
+        "scrutinNumber": "480",
+        "date": "2024-11-28",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/480",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 415 (EPR) - proposition de loi d'abrogation de la retraite à 64 ans",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Supprime l'abrogation du report de l'âge légal à 64 ans.",
+        "scrutinNumber": "487",
+        "date": "2024-11-28",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/487",
+        "verdict": "coherent"
+      }
+    ],
+    "rn-c3-s2-02": [
+      {
+        "label": "Amendement n° 727 (EcoS) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Supprime l'objectif de 27 GW de nouvelles capacités nucléaires d'ici 2050.",
+        "scrutinNumber": "2488",
+        "date": "2025-06-18",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2488",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 769 (DR) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Renforce les objectifs de nouvelles capacités nucléaires d'ici 2050.",
+        "scrutinNumber": "2493",
+        "date": "2025-06-18",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2493",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 741 (LFI-NFP) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Supprime l'objectif de lancer la construction d'au moins 10 GW de nouveaux réacteurs, soit 6 puis 8 EPR.",
+        "scrutinNumber": "2495",
+        "date": "2025-06-18",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2495",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 780 (DR) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Rétablit l'ambition de recycler les combustibles usés, base de la filière des réacteurs à neutrons rapides.",
+        "scrutinNumber": "2503",
+        "date": "2025-06-18",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2503",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 731 (EcoS) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Supprime le soutien aux réacteurs à neutrons rapides, qui font partie du plan voulu.",
+        "scrutinNumber": "2510",
+        "date": "2025-06-18",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2510",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 753 (DR) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Fixe un calendrier pour déployer industriellement le réacteur à neutrons rapides d'ici 2040.",
+        "scrutinNumber": "2512",
+        "date": "2025-06-18",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2512",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 803 (RN) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Fixe un objectif de chaleur nucléaire par petits réacteurs, proche de la relance des petits réacteurs.",
+        "scrutinNumber": "2518",
+        "date": "2025-06-18",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2518",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 108 (RN) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Fixe un objectif de chaleur nucléaire par petits réacteurs, proche de la relance des petits réacteurs.",
+        "scrutinNumber": "2526",
+        "date": "2025-06-18",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2526",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 143 (RN) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Fait du réacteur à neutrons rapides une priorité nationale avec un démonstrateur à lancer.",
+        "scrutinNumber": "2527",
+        "date": "2025-06-18",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2527",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 507 (DR) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Valorise l'uranium appauvri comme combustible des réacteurs à neutrons rapides, filière visée par la mesure.",
+        "scrutinNumber": "2532",
+        "date": "2025-06-18",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2532",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 258 (LFI-NFP) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Fixe une trajectoire de sortie du nucléaire avec 100 % de renouvelables en 2050, à l'inverse de la relance.",
+        "scrutinNumber": "2549",
+        "date": "2025-06-18",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2549",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 25 (?) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Permet de classer des matières radioactives en stock stratégique pour des projets de réacteurs à neutrons rapides.",
+        "scrutinNumber": "2615",
+        "date": "2025-06-19",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2615",
+        "verdict": "not-counted"
+      }
+    ],
+    "rn-c3-s2-03": [
+      {
+        "label": "Amendement n° 343 (LFI-NFP) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Fixe l'objectif d'obtenir une dérogation à la directive Concessions pour éviter la mise en concurrence des barrages.",
+        "scrutinNumber": "2619",
+        "date": "2025-06-19",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2619",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 43 (LFI-NFP) - proposition de loi visant à relancer les investissements dans le sect…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Fixe l'objectif de réviser les directives européennes qui menacent le régime actuel des barrages.",
+        "scrutinNumber": "5318",
+        "date": "2026-02-05",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5318",
+        "verdict": "contrary"
+      },
+      {
+        "label": "Amendement n° 3 (LFI-NFP) - proposition de loi visant à relancer les investissements dans le sect…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Reporte le passage au nouveau régime d'autorisation à la fin des concessions en cours.",
+        "scrutinNumber": "5319",
+        "date": "2026-02-05",
+        "position": "abstention",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5319",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 17 (LFI-NFP) - proposition de loi visant à relancer les investissements dans le sect…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Supprime des mesures compensatoires liées à l'ouverture, qui se feraient au détriment d'EDF.",
+        "scrutinNumber": "5327",
+        "date": "2026-02-05",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5327",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 19 (LFI-NFP) - proposition de loi visant à relancer les investissements dans le sect…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Supprime des mesures compensatoires liées à l'ouverture, qui se feraient au détriment d'EDF.",
+        "scrutinNumber": "5329",
+        "date": "2026-02-05",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5329",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 158 (DR) - proposition de loi visant à relancer les investissements dans le sect…",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Veut garantir l'ouverture d'au moins 40 % des capacités hydroélectriques à d'autres entreprises qu'EDF.",
+        "scrutinNumber": "5339",
+        "date": "2026-02-05",
+        "position": "contre",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5339",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 50 (LFI-NFP) - proposition de loi visant à relancer les investissements dans le sect…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Garantit que le parc hydroélectrique ne pourra pas être ouvert à la concurrence.",
+        "scrutinNumber": "5343",
+        "date": "2026-02-05",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5343",
+        "verdict": "coherent"
+      }
+    ],
+    "rn-c3-s2-04": [
+      {
+        "label": "proposition de loi visant à relancer les investissements dans le secteur de l’hydroélectricité pour contribuer à la transition énergétique",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Vise à relancer les investissements dans l'hydroélectricité.",
+        "scrutinNumber": "7409",
+        "date": "2026-06-17",
+        "position": "abstention",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7409",
+        "verdict": "abstention"
+      },
+      {
+        "label": "Amendement n° 43 (LFI-NFP) - proposition de loi visant à relancer les investissements dans le sect…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Vise à réviser les directives européennes qui bloquent les investissements dans les barrages.",
+        "scrutinNumber": "5318",
+        "date": "2026-02-05",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5318",
+        "verdict": "not-counted"
+      }
+    ],
+    "rn-c3-s2-05": [
+      {
+        "label": "proposition de loi visant à convertir des centrales à charbon vers des combustibles moins émetteurs en dioxyde de carbone pour permettre une transition écologique plus juste socialement",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Convertit des centrales à charbon vers des combustibles moins émetteurs.",
+        "scrutinNumber": "1306",
+        "date": "2025-04-07",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1306",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 56 (RN) - proposition de loi portant programmation nationale énergie et climat …",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Fixe un objectif d'hydrogène totalement décarboné en 2035, une des technologies vertes citées.",
+        "scrutinNumber": "2535",
+        "date": "2025-06-18",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2535",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c3-s5-01": [
+      {
+        "label": "proposition de résolution européenne relative à l’adoption et à la mise en œuvre d’exigences à l’importation pour le respect de normes de production équivalentes aux normes de production essentielles, en matière de santé, d’environnement, de biodiversité et de bien-être animal applicables dans l’Union européenne",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Demande à l'Union européenne d'imposer aux produits importés des normes équivalentes aux nôtres, mais sans effet de loi.",
+        "scrutinNumber": "685",
+        "date": "2025-01-30",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/685",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 2295 (RN) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Demande l'interdiction claire d'importer les produits qui ne respectent pas les normes françaises.",
+        "scrutinNumber": "6768",
+        "date": "2026-05-20",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6768",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 1666 (LFI-NFP) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Vise à mettre fin à la concurrence déloyale de produits importés qui échappent aux normes imposées aux agriculteurs français.",
+        "scrutinNumber": "6769",
+        "date": "2026-05-20",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6769",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 1999 (DR) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Ajoute des sanctions administratives si les produits importés ne respectent pas les règles, ce qui rend les contrôles effectifs.",
+        "scrutinNumber": "6973",
+        "date": "2026-05-27",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6973",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 930 (RN) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Renforce les contrôles sanitaires sur les denrées importées, qui ne respectent pas toujours nos normes.",
+        "scrutinNumber": "6975",
+        "date": "2026-05-27",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6975",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 379 (RN) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Précise que les contrôles sanitaires par ordonnance visent en priorité les produits importés.",
+        "scrutinNumber": "6977",
+        "date": "2026-05-27",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6977",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c3-s5-02": [
+      {
+        "label": "Amendement n° 1774 (LFI-NFP) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Impose aux acheteurs publics un prix plancher d'achat des produits agricoles.",
+        "scrutinNumber": "7058",
+        "date": "2026-05-29",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7058",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 2164 (Dem) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Développe les contrats écrits pour sécuriser les débouchés et les revenus des agriculteurs.",
+        "scrutinNumber": "7149",
+        "date": "2026-05-29",
+        "position": "abstention",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7149",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 54 (LFI-NFP) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Fixe des prix planchers pour garantir des prix rémunérateurs aux agriculteurs.",
+        "scrutinNumber": "7150",
+        "date": "2026-05-29",
+        "position": "abstention",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7150",
+        "verdict": "abstention"
+      },
+      {
+        "label": "Amendement n° 55 (LFI-NFP) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Fixe des prix planchers pour garantir des prix rémunérateurs aux agriculteurs.",
+        "scrutinNumber": "7151",
+        "date": "2026-05-29",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7151",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 1736 (LFI-NFP) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Renforce le poids des indicateurs de coûts de production dans la construction des prix agricoles.",
+        "scrutinNumber": "7156",
+        "date": "2026-05-29",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7156",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 1741 (LFI-NFP) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Vise à garantir une rémunération décente aux agriculteurs.",
+        "scrutinNumber": "7158",
+        "date": "2026-05-29",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7158",
+        "verdict": "contrary"
+      },
+      {
+        "label": "Amendement n° 1740 (LFI-NFP) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Vise à garantir une rémunération décente aux agriculteurs.",
+        "scrutinNumber": "7159",
+        "date": "2026-05-29",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7159",
+        "verdict": "contrary"
+      },
+      {
+        "label": "Amendement n° 1734 (LFI-NFP) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Durcit les sanctions contre les acheteurs qui contournent les organisations de producteurs, pour protéger la rémunération.",
+        "scrutinNumber": "7161",
+        "date": "2026-05-29",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7161",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 67 (LFI-NFP) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Protège les agriculteurs des prix abusivement bas et leur permet d'obtenir réparation.",
+        "scrutinNumber": "7179",
+        "date": "2026-05-30",
+        "position": "abstention",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7179",
+        "verdict": "abstention"
+      }
+    ],
+    "rn-c3-s5-03": [
+      {
+        "label": "proposition de loi visant à rendre systématique l'information du consommateur sur l'origine des denrées alimentaires par le moyen de l'étiquetage",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Cette loi rend obligatoire l'indication de l'origine des denrées alimentaires sur l'étiquette.",
+        "scrutinNumber": "3273",
+        "date": "2025-10-30",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3273",
+        "verdict": "coherent"
+      },
+      {
+        "label": "Amendement n° 1019 (RN) - projet de loi d'urgence pour la protection et la souveraineté agricol…",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Cet amendement ajoute une information sur le respect des normes dans la transparence sur la qualité et l'origine des produits.",
+        "scrutinNumber": "7076",
+        "date": "2026-05-29",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7076",
+        "verdict": "own-amendment"
+      }
+    ],
+    "rn-c4-s1-01": [
+      {
+        "label": "proposition de résolution visant à suspendre toute nouvelle création d'instances administratives pour lutter contre le phénomène d'agencification de l'État et rendre plus lisible le fonctionnement de l'administration française (art. 34-1 de la Constitution)",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Demande de suspendre la création de nouvelles agences pour freiner leur multiplication.",
+        "scrutinNumber": null,
+        "date": null,
+        "position": null,
+        "result": null,
+        "url": null,
+        "verdict": "no-vote"
+      },
+      {
+        "label": "Amendement n° 2296 (?) - projet de loi de simplification de la vie économique",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Supprime l'Agence nationale du sport, un opérateur de l'État.",
+        "scrutinNumber": "1431",
+        "date": "2025-04-11",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1431",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 1589 (RN) - projet de loi de simplification de la vie économique",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Supprime la Haute Autorité de santé au nom de la baisse des dépenses publiques.",
+        "scrutinNumber": "2292",
+        "date": "2025-06-13",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2292",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 1562 (RN) - projet de loi de simplification de la vie économique",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Supprime la Haute Autorité de santé au nom de la baisse des dépenses publiques.",
+        "scrutinNumber": "2293",
+        "date": "2025-06-13",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2293",
+        "verdict": "own-amendment"
+      },
+      {
+        "label": "Amendement n° 25 (DR) - projet de loi de finances de fin de gestion pour 2025",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Refuse la hausse des emplois des opérateurs de l'État pour réduire les dépenses de fonctionnement.",
+        "scrutinNumber": "3933",
+        "date": "2025-11-18",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3933",
+        "verdict": "not-counted"
+      }
+    ],
+    "rn-c4-s1-04": [
+      {
+        "label": "proposition de loi visant à simplifier le millefeuille territorial par la collectivité unique",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Simplifie le millefeuille territorial en créant une collectivité unique.",
+        "scrutinNumber": "6045",
+        "date": "2026-04-08",
+        "position": "pour",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/6045",
+        "verdict": "coherent"
+      }
+    ],
+    "rn-c4-s3-02": [
+      {
+        "label": "Amendement n° 2487 (HOR) - projet de loi de finances pour 2026",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Supprime un article qui restreint le pacte Dutreil, dispositif de transmission d'entreprise.",
+        "scrutinNumber": "5030",
+        "date": "2026-01-15",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5030",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 2488 (HOR) - projet de loi de finances pour 2026",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Supprime un article qui durcit les obligations du pacte Dutreil.",
+        "scrutinNumber": "5033",
+        "date": "2026-01-15",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5033",
+        "verdict": "not-counted"
+      },
+      {
+        "label": "Amendement n° 2489 (HOR) - projet de loi de finances pour 2026",
+        "stance": "supports",
+        "relation": "partial",
+        "rationale": "Supprime un article qui durcit les conditions du pacte Dutreil.",
+        "scrutinNumber": "5036",
+        "date": "2026-01-15",
+        "position": "abstention",
+        "result": "adopted",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5036",
+        "verdict": "not-counted"
+      }
+    ],
+    "rn-c4-s4-02": [
+      {
+        "label": "Amendement n° 233 (EcoS) - projet de loi de financement de la sécurité sociale pour 2026",
+        "stance": "opposes",
+        "relation": "direct",
+        "rationale": "Crée une contribution sur les successions et donations, à l'inverse d'une exonération.",
+        "scrutinNumber": "3431",
+        "date": "2025-11-05",
+        "position": "contre",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3431",
+        "verdict": "coherent"
+      }
+    ],
+    "rn-c4-s4-03": [
+      {
+        "label": "Amendement n° 160 (RN) - projet de loi de finances pour 2026",
+        "stance": "supports",
+        "relation": "direct",
+        "rationale": "Remplace la contribution sur les hauts patrimoines par l'impôt sur la fortune financière.",
+        "scrutinNumber": "5023",
+        "date": "2026-01-15",
+        "position": "pour",
+        "result": "rejected",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5023",
+        "verdict": "own-amendment"
+      }
+    ]
+  }
+}

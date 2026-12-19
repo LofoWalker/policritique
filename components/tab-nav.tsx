@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { scopeQuery, useScope } from "@/components/scope";
 
 const TABS: { segment: string; label: string; scoped?: true }[] = [
-  { segment: "program-vs-votes", label: "Programme vs votes", scoped: true },
+  { segment: "program-vs-votes", label: "Programme vs votes" },
   { segment: "convictions", label: "Condamnations" },
   { segment: "votes", label: "Votes", scoped: true },
   { segment: "program", label: "Programme" },

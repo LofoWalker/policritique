@@ -12,7 +12,12 @@
     "convictions:candidates": "tsx pipeline/convictions/candidates.ts",
     "convictions:lookup": "tsx pipeline/convictions/lookup.ts",
     "programs:lfi": "tsx pipeline/programs/lfi.ts",
-    "programs:build": "tsx pipeline/programs/build.ts"
+    "programs:build": "tsx pipeline/programs/build.ts",
+    "matching:amendments": "tsx pipeline/matching/amendments.ts",
+    "matching:candidates": "tsx pipeline/matching/candidates.ts",
+    "matching:judge-input": "tsx pipeline/matching/judge-input.ts",
+    "matching:export": "tsx pipeline/matching/export.ts",
+    "matching:build": "tsx pipeline/matching/build.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "1.21.0",

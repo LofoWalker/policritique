@@ -2,6 +2,7 @@ import path from "node:path";
 import { buildVotes } from "./build";
 import { PATHS } from "./config";
 import { buildConvictions } from "./convictions/build";
+import { buildCoherence } from "./matching/build";
 import { classifyTexts } from "./classify";
 import { fetchSources } from "./fetch";
 import { readJson } from "./lib/io";
@@ -30,6 +31,7 @@ async function main() {
   const { created, pending } = await summarizeNewTexts();
   buildVotes();
   buildConvictions();
+  buildCoherence();
 
   writeReport({
     scrutinsAdded: normalized.total - (published ?? 0),

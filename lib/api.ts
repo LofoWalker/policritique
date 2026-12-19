@@ -17,6 +17,8 @@ import {
   type VotesMeta,
 } from "@/lib/data/votes";
 import { readConvictions } from "@/lib/data/convictions";
+import { readCoherence } from "@/lib/data/coherence";
+import type { CoherenceVote, ThemeCoherence } from "@/pipeline/matching/build";
 
 function withVotes(base: (typeof PARTIES)[number]): Party {
   const convictions = readConvictions(base.id);
@@ -204,4 +206,46 @@ export async function getConvictions(
       decidedAt: fmtDecision(r.decidedAt),
     })),
   };
+}
+
+export type ThemeCoherenceSummary = {
+  theme: Theme;
+  measures: number;
+  coherence: ThemeCoherence | null;
+};
+
+export async function getCoherenceOverview(
+  partyId: string,
+): Promise<ThemeCoherenceSummary[]> {
+  const program = readProgram(partyId);
+  const coherence = readCoherence(partyId);
+  return THEMES.map((theme) => ({
+    theme,
+    measures: program?.measures.filter((m) => m.theme === theme.id).length ?? 0,
+    coherence: coherence?.themes[theme.id] ?? null,
+  })).filter((t) => t.measures > 0);
+}
+
+export type MeasureCoherence = {
+  measureId: string;
+  text: string;
+  votes: CoherenceVote[];
+};
+
+export async function getThemeCoherence(
+  partyId: string,
+  themeId: string,
+): Promise<{ theme: ThemeCoherence; measures: MeasureCoherence[] } | null> {
+  const coherence = readCoherence(partyId);
+  const theme = coherence?.themes[themeId];
+  if (!coherence || !theme || theme.score === null) return null;
+  const program = readProgram(partyId);
+  const measures = (program?.measures ?? [])
+    .filter((m) => m.theme === themeId && coherence.measures[m.id])
+    .map((m) => ({
+      measureId: m.id,
+      text: m.text,
+      votes: coherence.measures[m.id],
+    }));
+  return { theme, measures };
 }

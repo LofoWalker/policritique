@@ -1,20 +1,20 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
+  getThemeCoherence,
   getThemeVotes,
   getParty,
   getPropositions,
   getTheme,
   getThemes,
-  getThemeShares,
 } from "@/lib/api";
 import { STATUS_LABEL, tint } from "@/lib/labels";
 import type { PropositionStatus } from "@/lib/types";
 import { BriefBox } from "@/components/brief-box";
 import { PropositionList } from "@/components/proposition-list";
-import { ScopedValue } from "@/components/scope";
 import { programAnalysis } from "@/lib/program";
 import { VotesByPosition } from "@/components/votes-by-position";
+import { CoherenceDetail } from "@/components/coherence-detail";
 
 export async function generateStaticParams() {
   const themes = await getThemes();
@@ -28,18 +28,13 @@ export default async function ThemePage({
   const [party, theme] = await Promise.all([getParty(id), getTheme(themeId)]);
   if (!party || !theme) notFound();
 
-  const [laws, all] = await Promise.all([
-    getThemeShares(id, "laws"),
-    getThemeShares(id, "all"),
-  ]);
-  const share = laws.find((s) => s.theme.id === theme.id)!;
-  const shareAll = all.find((s) => s.theme.id === theme.id)!;
   const analysis = programAnalysis(party.program);
   const published = analysis === "available";
   const { propositions, sectionIntros } = published
     ? await getPropositions(id, theme.id)
     : { propositions: [], sectionIntros: {} };
   const themeVotes = await getThemeVotes(id, theme.id);
+  const coherence = published ? await getThemeCoherence(id, theme.id) : null;
 
   const count = (s: PropositionStatus) =>
     propositions.filter((p) => p.status === s).length;
@@ -79,25 +74,15 @@ export default async function ThemePage({
           </h2>
         </div>
         <div className="flex flex-wrap gap-3">
-          <Stat
-            color={theme.color}
-            value={
-              share.programShare === null ? "—" : `${share.programShare} %`
-            }
-            label="du programme"
-          />
-          <Stat
-            color={theme.color}
-            value={
-              <ScopedValue
-                values={{
-                  laws: `${share.voteShare} %`,
-                  all: `${shareAll.voteShare} %`,
-                }}
+          {coherence && (
+            <a href="#coherence" className="no-underline">
+              <Stat
+                color={theme.color}
+                value={`${coherence.theme.score} %`}
+                label="de cohérence programme / votes"
               />
-            }
-            label="des votes"
-          />
+            </a>
+          )}
         </div>
       </section>
 
@@ -111,6 +96,13 @@ export default async function ThemePage({
             sectionIntros={sectionIntros}
             themeColor={theme.color}
           />
+          {coherence && (
+            <CoherenceDetail
+              theme={coherence.theme}
+              measures={coherence.measures}
+              themeColor={theme.color}
+            />
+          )}
         </>
       ) : (
         <BriefBox background={tint(theme.color, 10)}>
@@ -135,8 +127,7 @@ export default async function ThemePage({
             Position majoritaire du groupe sur l&apos;ensemble d&apos;un texte
             ou sur une motion, du plus récent au plus ancien. Les amendements et
             les articles ne sont pas listés ici. Données de l&apos;Assemblée
-            nationale ; le rapprochement avec les propositions du programme
-            n&apos;est pas encore automatisé.
+            nationale.
           </p>
         </div>
         {themeVotes.length === 0 ? (
