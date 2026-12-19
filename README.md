@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Policritique
 
-## Getting Started
+For each French political party: the themes of its programme, the themes of its votes in the Assemblée nationale, and the final criminal convictions of its current members.
 
-First, run the development server:
+Status: beta. Votes come from the Assemblée nationale open data. Programmes and convictions are collected with AI and are still being reviewed.
+
+## Run locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm ci
+npm run dev        # http://localhost:3000
+npm run build      # static export to out/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Node 24 is required.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Data
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Folder | Content | Produced by |
+| --- | --- | --- |
+| `data/generated/votes/` | votes per party | `npm run pipeline` (see `pipeline/README.md`) |
+| `data/generated/programs/` | programme measures per theme | `npm run programs:build` |
+| `data/generated/convictions/` | published convictions | `npm run convictions` |
+| `data/curated/` | reviewed inputs: programme measures, conviction proposals | humans and the `data-analyst` agent |
 
-## Learn More
+A GitHub Action fetches new votes every night and opens a pull request. Nothing is published before a human merges it.
 
-To learn more about Next.js, take a look at the following resources:
+## Rules the data follows
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- A conviction is counted only when it is final, and backed by a court decision or two independent media sources.
+- A person is counted in the party they belong to today.
+- Decisions before 2002 are out of scope.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Deploy
 
-## Deploy on Vercel
+The `CI` workflow builds the site on every push to `main` and uploads `out/` by FTP to the host.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Contributing
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report a factual error with the [issue form](https://github.com/LofoWalker/policritique/issues/new?template=factual-error.yml).
+
+## License
+
+- Code: [AGPL-3.0](LICENSE).
+- Data in `data/`: [ODbL 1.0](DATA_LICENSE.md).

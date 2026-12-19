@@ -3,11 +3,11 @@ import { PATHS } from "./config";
 import { log, readJson, writeJson } from "./lib/io";
 import { classifyByKeywords, type ThemeId } from "./lib/keywords";
 import { textKey } from "./lib/scrutin-text";
-import { STORE_FILE, type ScrutinStore } from "./normalize";
+import { readStore } from "./normalize";
 
-export type ClassificationMethod = "keywords" | "llm" | "manual";
+type ClassificationMethod = "keywords" | "llm" | "manual";
 
-export type TextTheme = {
+type TextTheme = {
   name: string;
   themeId: ThemeId | null;
   method: ClassificationMethod;
@@ -35,10 +35,7 @@ export function classifyTexts(): {
   unclassified: number;
   created: NewClassification[];
 } {
-  const store = readJson<ScrutinStore>(STORE_FILE, {
-    version: 1,
-    scrutins: {},
-  });
+  const store = readStore();
   const previous = readJson<TextThemes>(TEXT_THEMES_FILE, {});
   const overrides = readJson<Record<string, ThemeId>>(OVERRIDES_FILE, {});
 
@@ -71,12 +68,14 @@ export function classifyTexts(): {
         scrutins,
       };
     }
+    if (!prev)
+      created.push({
+        name: result[key].name,
+        themeId: result[key].themeId,
+        method: result[key].method,
+      });
   }
 
-  for (const [key, t] of Object.entries(result)) {
-    if (!previous[key])
-      created.push({ name: t.name, themeId: t.themeId, method: t.method });
-  }
   writeJson(TEXT_THEMES_FILE, result);
   const unclassified = Object.values(result).filter((t) => !t.themeId).length;
   log("classify", `${names.size} textes classés, ${unclassified} sans thème`);

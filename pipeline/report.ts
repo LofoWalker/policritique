@@ -1,11 +1,12 @@
 import path from "node:path";
 import fs from "node:fs";
+import { THEMES } from "../lib/data/themes";
 import { PATHS } from "./config";
 import { ensureDir } from "./lib/io";
 import type { NewClassification } from "./classify";
 import type { NewSummary } from "./summarize";
 
-export type RunReport = {
+type RunReport = {
   scrutinsAdded: number;
   scrutinsTotal: number;
   textsClassified: NewClassification[];
@@ -14,18 +15,7 @@ export type RunReport = {
   summariesPending: number;
 };
 
-export const REPORT_FILE = path.join(PATHS.work, "report.md");
-
-const THEME_LABEL: Record<string, string> = {
-  economy: "Économie et emploi",
-  social: "Social et santé",
-  ecology: "Écologie et énergie",
-  security: "Sécurité et justice",
-  immigration: "Immigration",
-  education: "Éducation et culture",
-  international: "International et défense",
-  institutions: "Institutions",
-};
+const REPORT_FILE = path.join(PATHS.work, "report.md");
 
 /**
  * Rapport de l'exécution, utilisé comme description de la pull request :
@@ -64,7 +54,7 @@ export function writeReport(r: RunReport): string {
     );
     for (const t of r.textsClassified) {
       lines.push(
-        `- [ ] **${t.themeId ? THEME_LABEL[t.themeId] : "sans thème"}** : ${t.name}`,
+        `- [ ] **${THEMES.find((x) => x.id === t.themeId)?.name ?? "sans thème"}** : ${t.name}`,
       );
     }
     lines.push("");

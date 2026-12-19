@@ -7,15 +7,9 @@ import { useEffect, useRef } from "react";
  * Le HTML serveur contient la valeur finale (lisible sans JS) ; l'animation
  * est sautée si l'utilisateur préfère réduire les animations.
  */
-export function CountUp({
-  value,
-  durationMs = 1200,
-  className,
-}: {
-  value: number;
-  durationMs?: number;
-  className?: string;
-}) {
+const DURATION_MS = 1200;
+
+export function CountUp({ value }: { value: number }) {
   const ref = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
@@ -27,17 +21,17 @@ export function CountUp({
     let frame = 0;
     const start = performance.now();
     const tick = (now: number) => {
-      const t = Math.min((now - start) / durationMs, 1);
+      const t = Math.min((now - start) / DURATION_MS, 1);
       const eased = 1 - Math.pow(1 - t, 3);
       el.textContent = String(Math.round(value * eased));
       if (t < 1) frame = requestAnimationFrame(tick);
     };
     frame = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frame);
-  }, [value, durationMs]);
+  }, [value]);
 
   return (
-    <span ref={ref} className={`tabular-nums ${className ?? ""}`}>
+    <span ref={ref} className="tabular-nums">
       {value}
     </span>
   );

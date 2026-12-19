@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import type { LinkedVote, VotePosition } from "@/lib/types";
-import { POSITION_LABEL, POSITION_STYLE } from "@/lib/labels";
+import { POSITION_LABEL, POSITION_STYLE, badgeStyle } from "@/lib/labels";
 import { ResultLabel } from "@/components/vote-badges";
 
 const COLUMNS: Exclude<VotePosition, "split">[] = [
@@ -55,12 +55,8 @@ export function VotesByPosition({ votes }: { votes: LinkedVote[] }) {
           return (
             <section key={p} className="flex flex-col gap-3">
               <h3
-                className="flex items-baseline justify-between rounded-xl px-4 py-3 font-display text-xl font-bold"
-                style={{
-                  background: style.bg,
-                  color: style.fg,
-                  border: `1px ${style.border} ${style.fg}`,
-                }}
+                className="flex items-baseline justify-between rounded-xl px-4 py-3 font-display text-xl font-medium"
+                style={badgeStyle(style)}
               >
                 {POSITION_LABEL[p]}
                 <span className="text-base tabular-nums">{list.length}</span>
@@ -85,7 +81,7 @@ export function VotesByPosition({ votes }: { votes: LinkedVote[] }) {
                     <ResultLabel result={v.result} />
                   </div>
 
-                  <h4 className="text-[15px] font-semibold leading-snug text-ink">
+                  <h4 className="text-[15px] font-medium leading-snug text-ink">
                     {v.headline ?? v.title}
                   </h4>
 
@@ -104,7 +100,7 @@ export function VotesByPosition({ votes }: { votes: LinkedVote[] }) {
 
                   {v.summary && (
                     <p className="text-sm leading-snug text-ink">
-                      <span className="font-semibold">En clair : </span>
+                      <span className="font-medium">En clair : </span>
                       {v.summary}
                       {v.summaryMethod === "llm-assisted" && (
                         <span className="mt-1 block text-xs text-muted">
@@ -133,7 +129,7 @@ export function VotesByPosition({ votes }: { votes: LinkedVote[] }) {
                   type="button"
                   aria-expanded={!!open}
                   onClick={() => setExpanded((e) => ({ ...e, [p]: !e[p] }))}
-                  className="min-h-11 cursor-pointer rounded-[10px] border border-[#B5BCC9] bg-surface px-4 text-sm font-semibold text-ink"
+                  className="min-h-11 cursor-pointer rounded-[10px] border border-[#B5BCC9] bg-surface px-4 text-sm font-medium text-ink"
                 >
                   {open
                     ? "Réduire"

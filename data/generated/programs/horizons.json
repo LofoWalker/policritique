@@ -11,15 +11,19 @@
     "reviewed": false
   },
   "counts": {
-    "economy": 46,
-    "social": 83,
-    "ecology": 22,
+    "economy": 34,
+    "social": 24,
+    "health": 36,
+    "housing": 21,
+    "ecology": 20,
+    "transport": 5,
     "agriculture": 5,
-    "security": 42,
+    "security": 40,
     "immigration": 19,
     "education": 23,
+    "digital": 14,
     "international": 8,
-    "institutions": 3,
+    "institutions": 2,
     "other": 0
   },
   "measures": [
@@ -1453,7 +1457,7 @@
     },
     {
       "id": "hor-c10-s1-04",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 10,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -1561,7 +1565,7 @@
     },
     {
       "id": "hor-c11-s1-06",
-      "theme": "security",
+      "theme": "digital",
       "chapter": 11,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -1573,7 +1577,7 @@
     },
     {
       "id": "hor-c11-s1-07",
-      "theme": "social",
+      "theme": "digital",
       "chapter": 11,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -1621,7 +1625,7 @@
     },
     {
       "id": "hor-c11-s10-01",
-      "theme": "social",
+      "theme": "digital",
       "chapter": 11,
       "section": 10,
       "sectionTitle": "Que fera Édouard Philippe contre la pédocriminalité en ligne ?",
@@ -1633,7 +1637,7 @@
     },
     {
       "id": "hor-c12-s1-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -1645,7 +1649,7 @@
     },
     {
       "id": "hor-c12-s1-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -1657,7 +1661,7 @@
     },
     {
       "id": "hor-c12-s1-03",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -1669,7 +1673,7 @@
     },
     {
       "id": "hor-c12-s1-04",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -1681,7 +1685,7 @@
     },
     {
       "id": "hor-c12-s1-05",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -1693,7 +1697,7 @@
     },
     {
       "id": "hor-c12-s1-06",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -1705,7 +1709,7 @@
     },
     {
       "id": "hor-c12-s1-07",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -1717,7 +1721,7 @@
     },
     {
       "id": "hor-c12-s1-08",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -1729,7 +1733,7 @@
     },
     {
       "id": "hor-c12-s1-09",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -1741,7 +1745,7 @@
     },
     {
       "id": "hor-c12-s1-10",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -1753,7 +1757,7 @@
     },
     {
       "id": "hor-c12-s1-11",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -1765,7 +1769,7 @@
     },
     {
       "id": "hor-c12-s6-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 6,
       "sectionTitle": "Les infirmiers et les pharmaciens auront-ils plus de missions avec Édouard Philippe ?",
@@ -1777,7 +1781,7 @@
     },
     {
       "id": "hor-c12-s6-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 6,
       "sectionTitle": "Les infirmiers et les pharmaciens auront-ils plus de missions avec Édouard Philippe ?",
@@ -1789,7 +1793,7 @@
     },
     {
       "id": "hor-c12-s11-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 11,
       "sectionTitle": "Que fera Édouard Philippe pour la santé des femmes ?",
@@ -1801,7 +1805,7 @@
     },
     {
       "id": "hor-c12-s11-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 11,
       "sectionTitle": "Que fera Édouard Philippe pour la santé des femmes ?",
@@ -1813,7 +1817,7 @@
     },
     {
       "id": "hor-c12-s12-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 12,
       "sectionTitle": "Que deviendra la médecine scolaire avec Édouard Philippe ?",
@@ -1825,7 +1829,7 @@
     },
     {
       "id": "hor-c12-s12-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 12,
       "sectionTitle": "Que deviendra la médecine scolaire avec Édouard Philippe ?",
@@ -1837,7 +1841,7 @@
     },
     {
       "id": "hor-c12-s13-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 13,
       "sectionTitle": "Que propose Édouard Philippe pour la santé mentale des enfants ?",
@@ -1849,7 +1853,7 @@
     },
     {
       "id": "hor-c12-s13-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 13,
       "sectionTitle": "Que propose Édouard Philippe pour la santé mentale des enfants ?",
@@ -1861,7 +1865,7 @@
     },
     {
       "id": "hor-c12-s14-01",
-      "theme": "social",
+      "theme": "digital",
       "chapter": 12,
       "section": 14,
       "sectionTitle": "Qu’est-ce que la « loi Évin des écrans » ?",
@@ -1873,7 +1877,7 @@
     },
     {
       "id": "hor-c12-s14-02",
-      "theme": "social",
+      "theme": "digital",
       "chapter": 12,
       "section": 14,
       "sectionTitle": "Qu’est-ce que la « loi Évin des écrans » ?",
@@ -1885,7 +1889,7 @@
     },
     {
       "id": "hor-c12-s15-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 15,
       "sectionTitle": "Comment Édouard Philippe veut-il lutter contre les addictions ?",
@@ -1897,7 +1901,7 @@
     },
     {
       "id": "hor-c12-s15-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 15,
       "sectionTitle": "Comment Édouard Philippe veut-il lutter contre les addictions ?",
@@ -1909,7 +1913,7 @@
     },
     {
       "id": "hor-c12-s15-03",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 15,
       "sectionTitle": "Comment Édouard Philippe veut-il lutter contre les addictions ?",
@@ -1933,7 +1937,7 @@
     },
     {
       "id": "hor-c12-s17-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 17,
       "sectionTitle": "Que propose Édouard Philippe contre le surpoids et l’obésité ?",
@@ -1945,7 +1949,7 @@
     },
     {
       "id": "hor-c12-s18-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 18,
       "sectionTitle": "Comment Édouard Philippe rétablira-t-il l’équilibre de l’Assurance maladie ?",
@@ -1957,7 +1961,7 @@
     },
     {
       "id": "hor-c12-s18-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 18,
       "sectionTitle": "Comment Édouard Philippe rétablira-t-il l’équilibre de l’Assurance maladie ?",
@@ -1969,7 +1973,7 @@
     },
     {
       "id": "hor-c12-s19-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 19,
       "sectionTitle": "Les Français seront-ils moins bien remboursés avec Édouard Philippe ?",
@@ -1981,7 +1985,7 @@
     },
     {
       "id": "hor-c12-s19-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 19,
       "sectionTitle": "Les Français seront-ils moins bien remboursés avec Édouard Philippe ?",
@@ -1993,7 +1997,7 @@
     },
     {
       "id": "hor-c12-s20-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 20,
       "sectionTitle": "Que changera Édouard Philippe pour les arrêts de travail ?",
@@ -2005,7 +2009,7 @@
     },
     {
       "id": "hor-c12-s21-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 21,
       "sectionTitle": "Comment Édouard Philippe veut-il refonder l’hôpital ?",
@@ -2017,7 +2021,7 @@
     },
     {
       "id": "hor-c12-s21-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 21,
       "sectionTitle": "Comment Édouard Philippe veut-il refonder l’hôpital ?",
@@ -2029,7 +2033,7 @@
     },
     {
       "id": "hor-c12-s21-03",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 21,
       "sectionTitle": "Comment Édouard Philippe veut-il refonder l’hôpital ?",
@@ -2041,7 +2045,7 @@
     },
     {
       "id": "hor-c12-s22-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 22,
       "sectionTitle": "Comment Édouard Philippe veut-il mettre fin aux pénuries de médicaments ?",
@@ -2053,7 +2057,7 @@
     },
     {
       "id": "hor-c12-s22-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 22,
       "sectionTitle": "Comment Édouard Philippe veut-il mettre fin aux pénuries de médicaments ?",
@@ -2065,7 +2069,7 @@
     },
     {
       "id": "hor-c12-s22-03",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 22,
       "sectionTitle": "Comment Édouard Philippe veut-il mettre fin aux pénuries de médicaments ?",
@@ -2077,7 +2081,7 @@
     },
     {
       "id": "hor-c12-s23-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 23,
       "sectionTitle": "Que changera l’intelligence artificielle pour les patients ?",
@@ -2089,7 +2093,7 @@
     },
     {
       "id": "hor-c12-s23-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 12,
       "section": 23,
       "sectionTitle": "Que changera l’intelligence artificielle pour les patients ?",
@@ -2101,7 +2105,7 @@
     },
     {
       "id": "hor-c13-s1-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -2113,7 +2117,7 @@
     },
     {
       "id": "hor-c13-s1-02",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -2125,7 +2129,7 @@
     },
     {
       "id": "hor-c13-s1-03",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -2137,7 +2141,7 @@
     },
     {
       "id": "hor-c13-s1-04",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -2149,7 +2153,7 @@
     },
     {
       "id": "hor-c13-s1-05",
-      "theme": "economy",
+      "theme": "housing",
       "chapter": 13,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -2161,7 +2165,7 @@
     },
     {
       "id": "hor-c13-s1-06",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -2173,7 +2177,7 @@
     },
     {
       "id": "hor-c13-s2-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 2,
       "sectionTitle": "Que propose Édouard Philippe pour le logement ?",
@@ -2185,7 +2189,7 @@
     },
     {
       "id": "hor-c13-s5-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 5,
       "sectionTitle": "Édouard Philippe va-t-il créer un prêt à taux zéro pour les familles ?",
@@ -2197,7 +2201,7 @@
     },
     {
       "id": "hor-c13-s6-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 6,
       "sectionTitle": "Édouard Philippe va-t-il faciliter les donations pour acheter un premier logement ?",
@@ -2209,7 +2213,7 @@
     },
     {
       "id": "hor-c13-s8-01",
-      "theme": "economy",
+      "theme": "housing",
       "chapter": 13,
       "section": 8,
       "sectionTitle": "Édouard Philippe va-t-il supprimer l’IFI pour les logements loués ?",
@@ -2221,7 +2225,7 @@
     },
     {
       "id": "hor-c13-s9-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 9,
       "sectionTitle": "Que fera Édouard Philippe contre les loyers impayés ?",
@@ -2233,7 +2237,7 @@
     },
     {
       "id": "hor-c13-s11-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 11,
       "sectionTitle": "Que deviennent la RE2020 et l’interdiction de louer les passoires thermiques ?",
@@ -2245,7 +2249,7 @@
     },
     {
       "id": "hor-c13-s12-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 12,
       "sectionTitle": "Que sont les « zones d’accélération du logement » ?",
@@ -2257,7 +2261,7 @@
     },
     {
       "id": "hor-c13-s14-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 14,
       "sectionTitle": "Quels pouvoirs Édouard Philippe veut-il donner aux maires pour le logement ?",
@@ -2269,7 +2273,7 @@
     },
     {
       "id": "hor-c13-s15-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 15,
       "sectionTitle": "Comment Édouard Philippe veut-il produire plus de logements abordables ?",
@@ -2281,7 +2285,7 @@
     },
     {
       "id": "hor-c13-s16-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 16,
       "sectionTitle": "Édouard Philippe va-t-il supprimer la réduction de loyer de solidarité (RLS) ?",
@@ -2293,7 +2297,7 @@
     },
     {
       "id": "hor-c13-s17-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 17,
       "sectionTitle": "Édouard Philippe veut-il faciliter l’achat de leur logement par les locataires du parc social ?",
@@ -2305,7 +2309,7 @@
     },
     {
       "id": "hor-c13-s18-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 18,
       "sectionTitle": "Les locataires qui ont des revenus très élevés par rapport à leur loyer paieront-ils plus cher dans le logement social ?",
@@ -2317,7 +2321,7 @@
     },
     {
       "id": "hor-c13-s19-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 19,
       "sectionTitle": "Que propose Édouard Philippe pour les communes qui ont beaucoup de logements sociaux ?",
@@ -2329,7 +2333,7 @@
     },
     {
       "id": "hor-c13-s20-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 13,
       "section": 20,
       "sectionTitle": "Un délinquant pourra-t-il garder son logement social ?",
@@ -2413,7 +2417,7 @@
     },
     {
       "id": "hor-c15-s1-01",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -2425,7 +2429,7 @@
     },
     {
       "id": "hor-c15-s1-02",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -2437,7 +2441,7 @@
     },
     {
       "id": "hor-c15-s1-03",
-      "theme": "institutions",
+      "theme": "digital",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -2485,7 +2489,7 @@
     },
     {
       "id": "hor-c15-s1-07",
-      "theme": "security",
+      "theme": "digital",
       "chapter": 15,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -2497,7 +2501,7 @@
     },
     {
       "id": "hor-c15-s3-01",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 15,
       "section": 3,
       "sectionTitle": "Que fera Édouard Philippe face aux géants américains et chinois du numérique ?",
@@ -2509,7 +2513,7 @@
     },
     {
       "id": "hor-c15-s4-01",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 15,
       "section": 4,
       "sectionTitle": "Édouard Philippe veut-il une IA européenne pour rivaliser avec ChatGPT ?",
@@ -2521,7 +2525,7 @@
     },
     {
       "id": "hor-c15-s9-01",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 15,
       "section": 9,
       "sectionTitle": "Édouard Philippe veut-il simplifier les règles européennes sur l’IA ?",
@@ -2533,7 +2537,7 @@
     },
     {
       "id": "hor-c15-s11-01",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 15,
       "section": 11,
       "sectionTitle": "Édouard Philippe veut-il réserver de l’électricité aux data centers ?",
@@ -2557,7 +2561,7 @@
     },
     {
       "id": "hor-c15-s14-02",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 15,
       "section": 14,
       "sectionTitle": "C’est quoi le plan Horizon 2050 d’Édouard Philippe ?",
@@ -2617,7 +2621,7 @@
     },
     {
       "id": "hor-c16-s1-05",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 16,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -2665,7 +2669,7 @@
     },
     {
       "id": "hor-c16-s12-01",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 16,
       "section": 12,
       "sectionTitle": "Que propose Édouard Philippe pour aider à acheter une voiture électrique ?",
@@ -2821,7 +2825,7 @@
     },
     {
       "id": "hor-c18-s1-02",
-      "theme": "economy",
+      "theme": "transport",
       "chapter": 18,
       "section": 1,
       "sectionTitle": "Nos propositions phares",
@@ -2941,7 +2945,7 @@
     },
     {
       "id": "hor-c18-s9-01",
-      "theme": "economy",
+      "theme": "transport",
       "chapter": 18,
       "section": 9,
       "sectionTitle": "Édouard Philippe va-t-il construire la nouvelle piste de l’aéroport de Mayotte ?",
@@ -2953,7 +2957,7 @@
     },
     {
       "id": "hor-c18-s10-01",
-      "theme": "economy",
+      "theme": "transport",
       "chapter": 18,
       "section": 10,
       "sectionTitle": "Édouard Philippe veut-il développer le train à La Réunion et en Guyane ?",

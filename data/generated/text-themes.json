@@ -31,7 +31,7 @@
   },
   "projet de loi autorisant la ratification de la convention n 155 sur la securite et la sante des travailleurs 1981": {
     "name": "projet de loi autorisant la ratification de la convention n° 155 sur la sécurité et la santé des travailleurs, 1981",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 1
   },
@@ -259,20 +259,20 @@
   },
   "projet de loi portant diverses dispositions d adaptation au droit de l union europeenne en matiere economique financiere environnementale energetique de sante et de circulation des personnes": {
     "name": "projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne en matière économique, financière, environnementale, énergétique, de santé et de circulation des personnes",
-    "themeId": "ecology",
-    "method": "keywords",
+    "themeId": "economy",
+    "method": "manual",
     "scrutins": 32
   },
   "projet de loi portant diverses dispositions d adaptation au droit de l union europeenne en matiere economique financiere environnementale energetique de transport de sante et de circulation des personnes": {
     "name": "projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne en matière économique, financière, environnementale, énergétique, de transport, de santé et de circulation des personnes",
     "themeId": "economy",
-    "method": "keywords",
+    "method": "manual",
     "scrutins": 5
   },
   "projet de loi portant diverses dispositions d adaptation au droit de l union europeenne en matiere economique financiere environnementale energetique de transport de sante et de circulation des personnes texte de la commission mixte paritaire": {
     "name": "projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne en matière économique, financière, environnementale, énergétique, de transport, de santé et de circulation des personnes (texte de la commission mixte paritaire)",
     "themeId": "economy",
-    "method": "keywords",
+    "method": "manual",
     "scrutins": 1
   },
   "projet de loi portant habilitation de l assemblee de martinique a fixer des regles applicables sur son territoire en application de l article 73 de la constitution en matiere d energie d eau et d assainissement": {
@@ -421,13 +421,13 @@
   },
   "proposition de loi adoptee par le senat pour ameliorer la prise en charge de la sclerose laterale amyotrophique et d autres maladies evolutives graves": {
     "name": "proposition de loi, adoptée par le Sénat, pour améliorer la prise en charge de la sclérose latérale amyotrophique et d'autres maladies évolutives graves",
-    "themeId": "social",
+    "themeId": "health",
     "method": "manual",
     "scrutins": 1
   },
   "proposition de loi adoptee par le senat relative a l instauration d un nombre minimum de soignants par patient hospitalise": {
     "name": "proposition de loi, adoptée par le Sénat, relative à l'instauration d'un nombre minimum de soignants par patient hospitalisé",
-    "themeId": "social",
+    "themeId": "health",
     "method": "manual",
     "scrutins": 4
   },
@@ -476,7 +476,7 @@
   "proposition de loi creant l homicide routier et visant a lutter contre la violence routiere": {
     "name": "proposition de loi créant l'homicide routier et visant à lutter contre la violence routière",
     "themeId": "security",
-    "method": "keywords",
+    "method": "manual",
     "scrutins": 2
   },
   "proposition de loi creant une derogation a la participation minimale pour la maitrise d ouvrage pour les communes rurales": {
@@ -499,19 +499,19 @@
   },
   "proposition de loi de simplification du droit de l urbanisme et du logement": {
     "name": "proposition de loi de simplification du droit de l'urbanisme et du logement",
-    "themeId": "social",
+    "themeId": "housing",
     "method": "keywords",
     "scrutins": 42
   },
   "proposition de loi de simplification du droit de l urbanisme et du logement texte de la commission mixte paritaire": {
     "name": "proposition de loi de simplification du droit de l'urbanisme et du logement (texte de la commission mixte paritaire)",
-    "themeId": "social",
+    "themeId": "housing",
     "method": "keywords",
     "scrutins": 1
   },
   "proposition de loi de ssimplification du droit de l urbanisme et du logement": {
     "name": "proposition de loi de ssimplification du droit de l'urbanisme et du logement",
-    "themeId": "social",
+    "themeId": "housing",
     "method": "keywords",
     "scrutins": 1
   },
@@ -523,19 +523,19 @@
   },
   "proposition de loi experimentant l encadrement des loyers et ameliorant l habitat dans les outre mer": {
     "name": "proposition de loi expérimentant l'encadrement des loyers et améliorant l'habitat dans les outre-mer",
-    "themeId": "institutions",
+    "themeId": "housing",
     "method": "keywords",
     "scrutins": 5
   },
   "proposition de loi facilitant l exercice en france des medecins diplomes au royaume uni avant le brexit": {
     "name": "proposition de loi facilitant l'exercice en France des médecins diplômés au Royaume-Uni avant le Brexit",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 1
   },
   "proposition de loi facilitant l exercice en france des medecins diplomes au royaume uni ayant debute leurs etudes avant le brexit": {
     "name": "proposition de loi facilitant l'exercice en France des médecins diplômés au Royaume-Uni ayant débuté leurs études avant le Brexit",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 1
   },
@@ -691,7 +691,7 @@
   },
   "proposition de loi pour la mobilisation de l habitat existant en reponse a la crise du logement": {
     "name": "proposition de loi pour la mobilisation de l'habitat existant en réponse à la crise du logement",
-    "themeId": "social",
+    "themeId": "housing",
     "method": "keywords",
     "scrutins": 23
   },
@@ -703,7 +703,7 @@
   },
   "proposition de loi pour retrouver la confiance et l equilibre dans les rapports locatifs": {
     "name": "proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs",
-    "themeId": "social",
+    "themeId": "housing",
     "method": "keywords",
     "scrutins": 22
   },
@@ -733,7 +733,7 @@
   },
   "proposition de loi relative a l accompagnement et aux soins palliatifs": {
     "name": "proposition de loi relative à l'accompagnement et aux soins palliatifs",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 112
   },
@@ -775,19 +775,19 @@
   },
   "proposition de loi relative a l organisation et aux missions des personnels de sante professionnels et volontaires des services d incendie et de secours": {
     "name": "proposition de loi relative à l'organisation et aux missions des personnels de santé professionnels et volontaires des services d'incendie et de secours",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 13
   },
   "proposition de loi relative a l organisation et aux missions des professionnels de sante veterinaires psychotherapeutes et psychologues professionnels et volontaires des services d incendie et de secours": {
     "name": "proposition de loi relative à l'organisation et aux missions des professionnels de santé, vétérinaires, psychothérapeutes et psychologues professionnels et volontaires des services d'incendie et de secours",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 1
   },
   "proposition de loi relative a la gratuite des parkings d hopitaux publics": {
     "name": "proposition de loi relative à la gratuité des parkings d'hôpitaux publics",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 4
   },
@@ -811,7 +811,7 @@
   },
   "proposition de loi relative a la raison imperative d interet public majeur de la liaison autoroutiere entre castres et toulouse": {
     "name": "proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse",
-    "themeId": "economy",
+    "themeId": "transport",
     "method": "manual",
     "scrutins": 1
   },
@@ -835,19 +835,19 @@
   },
   "proposition de loi relative a la surete dans les transports": {
     "name": "proposition de loi relative à la sûreté dans les transports",
-    "themeId": "economy",
-    "method": "keywords",
+    "themeId": "security",
+    "method": "manual",
     "scrutins": 4
   },
   "proposition de loi relative au droit a l aide a mourir": {
     "name": "proposition de loi relative au droit à l'aide à mourir",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 920
   },
   "proposition de loi relative au droit a l aide a mourir seconde deliberation": {
     "name": "proposition de loi relative au droit à l'aide à mourir (seconde délibération)",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 11
   },
@@ -865,19 +865,19 @@
   },
   "proposition de loi relative au renforcement de la surete dans les transports": {
     "name": "proposition de loi relative au renforcement de la sûreté dans les transports",
-    "themeId": "economy",
-    "method": "keywords",
+    "themeId": "security",
+    "method": "manual",
     "scrutins": 42
   },
   "proposition de loi relative au renforcement de la surete dans les transports texte de la commission mixte paritaire": {
     "name": "proposition de loi relative au renforcement de la sûreté dans les transports (texte de la commission mixte paritaire)",
-    "themeId": "economy",
-    "method": "keywords",
+    "themeId": "security",
+    "method": "manual",
     "scrutins": 2
   },
   "proposition de loi relative aux missions des professionnels de sante veterinaires et psychotherapeutes des services d incendie et de secours": {
     "name": "proposition de loi relative aux missions des professionnels de santé, vétérinaires et psychothérapeutes des services d'incendie et de secours",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 1
   },
@@ -889,25 +889,25 @@
   },
   "proposition de loi sur la profession d infirmier": {
     "name": "proposition de loi sur la profession d'infirmier",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 13
   },
   "proposition de loi sur la profession d infirmier texte de la commission mixte paritaire": {
     "name": "proposition de loi sur la profession d’infirmier (texte de la commission mixte paritaire)",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 1
   },
   "proposition de loi sur le remboursement integral des fauteuils roulants par l assurance maladie": {
     "name": "proposition de loi sur le remboursement intégral des fauteuils roulants par l'Assurance maladie",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 1
   },
   "proposition de loi visant a abroger les zones a faibles emissions mobilites": {
     "name": "proposition de loi visant à abroger les zones à faibles émissions-mobilités",
-    "themeId": "ecology",
+    "themeId": "transport",
     "method": "keywords",
     "scrutins": 9
   },
@@ -919,7 +919,7 @@
   },
   "proposition de loi visant a accelerer le developpement du transport maritime a propulsion velique": {
     "name": "proposition de loi visant à accélérer le développement du transport maritime à propulsion vélique",
-    "themeId": "economy",
+    "themeId": "transport",
     "method": "keywords",
     "scrutins": 16
   },
@@ -937,25 +937,25 @@
   },
   "proposition de loi visant a ameliorer l acces au logement des travailleurs des services publics": {
     "name": "proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics",
-    "themeId": "economy",
+    "themeId": "housing",
     "method": "keywords",
     "scrutins": 15
   },
   "proposition de loi visant a ameliorer l acces au logement des travailleurs des services publics texte de la commission mixte paritaire": {
     "name": "proposition de loi visant à améliorer l'accès au logement des travailleurs des services publics (texte de la commission mixte paritaire)",
-    "themeId": "economy",
+    "themeId": "housing",
     "method": "keywords",
     "scrutins": 1
   },
   "proposition de loi visant a ameliorer la prise en charge des soins et dispositifs specifiques au traitement du cancer du sein par l assurance maladie": {
     "name": "proposition de loi visant à améliorer la prise en charge des soins et dispositifs spécifiques au traitement du cancer du sein par l'assurance maladie",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 1
   },
   "proposition de loi visant a ameliorer la protection des commercants grace a l usage d outils numeriques": {
     "name": "proposition de loi visant à améliorer la protection des commerçants grâce à l'usage d'outils numériques",
-    "themeId": "economy",
+    "themeId": "digital",
     "method": "keywords",
     "scrutins": 21
   },
@@ -967,8 +967,8 @@
   },
   "proposition de loi visant a ameliorer le traitement des maladies affectant les cultures vegetales a l aide d aeronefs telepilotes": {
     "name": "proposition de loi visant à améliorer le traitement des maladies affectant les cultures végétales à l'aide d'aéronefs télépilotés",
-    "themeId": "education",
-    "method": "keywords",
+    "themeId": "agriculture",
+    "method": "manual",
     "scrutins": 18
   },
   "proposition de loi visant a ameliorer les moyens d action de l agence de gestion et de recouvrement des avoirs saisis et confisques et a faciliter l exercice des missions d expert judiciaire": {
@@ -985,7 +985,7 @@
   },
   "proposition de loi visant a assouplir la procedure d autorisation des etablissements et services sociaux et medico sociaux a caractere experimental": {
     "name": "proposition de loi visant à assouplir la procédure d'autorisation des établissements et services sociaux et médico-sociaux à caractère expérimental",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 1
   },
@@ -1015,7 +1015,7 @@
   },
   "proposition de loi visant a doter la france d une strategie nationale de lutte contre les maladies cardio neuro vasculaires texte de la commission mixte paritaire": {
     "name": "proposition de loi visant à doter la France d'une stratégie nationale de lutte contre les maladies cardio-neuro-vasculaires (texte de la commission mixte paritaire)",
-    "themeId": "social",
+    "themeId": "health",
     "method": "manual",
     "scrutins": 1
   },
@@ -1063,7 +1063,7 @@
   },
   "proposition de loi visant a faciliter la transformation des bureaux et autres batiments en logements texte de la commission mixte paritaire": {
     "name": "proposition de loi visant à faciliter la transformation des bureaux et autres bâtiments en logements (texte de la commission mixte paritaire)",
-    "themeId": "social",
+    "themeId": "housing",
     "method": "keywords",
     "scrutins": 1
   },
@@ -1081,7 +1081,7 @@
   },
   "proposition de loi visant a garantir l egal acces de tous a l accompagnement et aux soins palliatifs": {
     "name": "proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 76
   },
@@ -1099,7 +1099,7 @@
   },
   "proposition de loi visant a garantir la gratuite des parkings des hopitaux publics pour les patients les visiteurs et les personnels sur leur temps de travail": {
     "name": "proposition de loi visant à garantir la gratuité des parkings des hôpitaux publics pour les patients, les visiteurs et les personnels sur leur temps de travail",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 10
   },
@@ -1159,7 +1159,7 @@
   },
   "proposition de loi visant a interdire les dispositifs electroniques de vapotage a usage unique texte de la commission mixte paritaire": {
     "name": "proposition de loi visant à interdire les dispositifs électroniques de vapotage à usage unique (texte de la commission mixte paritaire)",
-    "themeId": "social",
+    "themeId": "health",
     "method": "manual",
     "scrutins": 1
   },
@@ -1213,7 +1213,7 @@
   },
   "proposition de loi visant a lutter contre la mortalite infantile": {
     "name": "proposition de loi visant à lutter contre la mortalité infantile",
-    "themeId": "social",
+    "themeId": "health",
     "method": "manual",
     "scrutins": 6
   },
@@ -1225,7 +1225,7 @@
   },
   "proposition de loi visant a lutter contre les deserts medicaux d initiative transpartisane": {
     "name": "proposition de loi visant à lutter contre les déserts médicaux, d'initiative transpartisane",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 5
   },
@@ -1237,19 +1237,19 @@
   },
   "proposition de loi visant a lutter contre les pannes d ascenceur non prises en charge": {
     "name": "proposition de loi visant à lutter contre les pannes d'ascenceur non prises en charge",
-    "themeId": "social",
+    "themeId": "housing",
     "method": "manual",
     "scrutins": 5
   },
   "proposition de loi visant a mettre en place un programme de soutien a l innovation therapeutique contre les cancers les maladies rares et les maladies orphelines de l enfant": {
     "name": "proposition de loi visant à mettre en place un programme de soutien à l'innovation thérapeutique contre les cancers, les maladies rares et les maladies orphelines de l'enfant",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 9
   },
   "proposition de loi visant a mettre en place un registre national des cancers": {
     "name": "proposition de loi visant à mettre en place un registre national des cancers",
-    "themeId": "social",
+    "themeId": "health",
     "method": "manual",
     "scrutins": 1
   },
@@ -1333,7 +1333,7 @@
   },
   "proposition de loi visant a prevenir les litiges relatifs aux obligations de decence energetique et a securiser leur application en copropriete": {
     "name": "proposition de loi visant à prévenir les litiges relatifs aux obligations de décence énergétique et à sécuriser leur application en copropriété",
-    "themeId": "social",
+    "themeId": "housing",
     "method": "keywords",
     "scrutins": 15
   },
@@ -1357,7 +1357,7 @@
   },
   "proposition de loi visant a proteger l alimentation des francais et des francaises des contaminations au cadmium": {
     "name": "proposition de loi visant à protéger l'alimentation des Français et des Françaises des contaminations au cadmium",
-    "themeId": "social",
+    "themeId": "health",
     "method": "manual",
     "scrutins": 9
   },
@@ -1381,13 +1381,13 @@
   },
   "proposition de loi visant a proteger les mineurs des risques auxquels les expose l utilisation des reseaux sociaux": {
     "name": "proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux",
-    "themeId": "security",
+    "themeId": "digital",
     "method": "keywords",
     "scrutins": 37
   },
   "proposition de loi visant a proteger les mineurs des risques auxquels les expose l utilisation des reseaux sociaux texte de la commission mixte paritaire": {
     "name": "proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte de la commission mixte paritaire)",
-    "themeId": "security",
+    "themeId": "digital",
     "method": "keywords",
     "scrutins": 1
   },
@@ -1447,7 +1447,7 @@
   },
   "proposition de loi visant a reduire les contraintes energetiques pesant sur l offre locative et a juguler leurs effets sur la crise du logement": {
     "name": "proposition de loi visant à réduire les contraintes énergétiques pesant sur l’offre locative et à juguler leurs effets sur la crise du logement",
-    "themeId": "social",
+    "themeId": "housing",
     "method": "keywords",
     "scrutins": 1
   },
@@ -1519,7 +1519,7 @@
   },
   "proposition de loi visant a renforcer la demographie professionnelle des orthophonistes": {
     "name": "proposition de loi visant à renforcer la démographie professionnelle des orthophonistes",
-    "themeId": "social",
+    "themeId": "health",
     "method": "manual",
     "scrutins": 1
   },
@@ -1543,7 +1543,7 @@
   },
   "proposition de loi visant a renforcer la securite des professionnels de sante texte de la commission mixte paritaire": {
     "name": "proposition de loi visant à renforcer la sécurité des professionnels de santé (texte de la commission mixte paritaire)",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 2
   },
@@ -1597,7 +1597,7 @@
   },
   "proposition de loi visant a renforcer le parcours inclusif des enfants a besoins educatifs particuliers": {
     "name": "proposition de loi visant à renforcer le parcours inclusif des enfants à besoins éducatifs particuliers",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 34
   },
@@ -1615,7 +1615,7 @@
   },
   "proposition de loi visant a renforcer les outils de regulation des meubles de tourisme a l echelle locale texte de la commission mixte paritaire": {
     "name": "proposition de loi visant à renforcer les outils de régulation des meublés de tourisme à l'échelle locale (texte de la commission mixte paritaire)",
-    "themeId": "economy",
+    "themeId": "housing",
     "method": "manual",
     "scrutins": 1
   },
@@ -1741,7 +1741,7 @@
   },
   "proposition de resolution europeenne appelant a la regulation des reseaux sociaux face aux ingerences etrangeres": {
     "name": "proposition de résolution européenne appelant à la régulation des réseaux sociaux face aux ingérences étrangères",
-    "themeId": "security",
+    "themeId": "digital",
     "method": "keywords",
     "scrutins": 1
   },
@@ -1759,7 +1759,7 @@
   },
   "proposition de resolution europeenne relative a la mise en oeuvre du protocole de l organisation mondiale de la sante pour lutter contre le commerce illicite de tabac": {
     "name": "proposition de résolution européenne relative à la mise en oeuvre du Protocole de l'Organisation mondiale de la Santé pour \"lutter contre le commerce illicite de tabac\"",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 2
   },
@@ -1855,13 +1855,13 @@
   },
   "proposition de resolution tendant a la creation d une commission d enquete sur les dysfonctionnements obstruant l acces a une justice adaptee aux besoins des justiciables ultramarins": {
     "name": "proposition de résolution tendant à la création d'une commission d'enquête sur les dysfonctionnements obstruant l'accès à une justice adaptée aux besoins des justiciables ultramarins",
-    "themeId": "social",
+    "themeId": "health",
     "method": "keywords",
     "scrutins": 1
   },
   "proposition de resolution tendant a la creation d une commission d enquete sur les effets psychologiques de tiktok sur les mineurs": {
     "name": "proposition de résolution tendant à la création d'une commission d'enquête sur les effets psychologiques de TikTok sur les mineurs",
-    "themeId": "social",
+    "themeId": "digital",
     "method": "manual",
     "scrutins": 5
   },
@@ -1897,7 +1897,7 @@
   },
   "proposition de resolution visant a evaluer precisement le cout reel et societal de l insecurite routiere et son impact sur les finances publiques article 34 1 de la constitution": {
     "name": "proposition de résolution visant à évaluer précisément le coût réel et sociétal de l’insécurité routière et son impact sur les finances publiques (article 34-1 de la Constitution)",
-    "themeId": "institutions",
+    "themeId": "transport",
     "method": "keywords",
     "scrutins": 1
   },

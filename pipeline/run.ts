@@ -4,14 +4,7 @@ import { classifyTexts } from "./classify";
 import { fetchSources } from "./fetch";
 import { normalizeScrutins } from "./normalize";
 import { writeReport } from "./report";
-import {
-  summarizeNewTexts,
-  textsNeedingSummary,
-  SUMMARIES_FILE,
-  type SummaryEntry,
-} from "./summarize";
-import { STORE_FILE, type ScrutinStore } from "./normalize";
-import { readJson } from "./lib/io";
+import { summarizeNewTexts } from "./summarize";
 
 /**
  * Enchaîne les étapes du pipeline des votes.
@@ -27,22 +20,17 @@ async function main() {
   if (!args.has("--offline")) await fetchSources(args.has("--force"));
   const normalized = normalizeScrutins();
   const classified = classifyTexts();
-  const created = await summarizeNewTexts();
+  const { created, pending } = await summarizeNewTexts();
   buildVotes();
   buildConvictions();
 
-  const store = readJson<ScrutinStore>(STORE_FILE, {
-    version: 1,
-    scrutins: {},
-  });
-  const summaries = readJson<Record<string, SummaryEntry>>(SUMMARIES_FILE, {});
   writeReport({
     scrutinsAdded: normalized.added,
     scrutinsTotal: normalized.total,
     textsClassified: classified.created,
     textsWithoutTheme: classified.unclassified,
     summariesCreated: created,
-    summariesPending: textsNeedingSummary(store, summaries).length,
+    summariesPending: pending,
   });
 }
 

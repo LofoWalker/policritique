@@ -11,15 +11,19 @@
     "reviewed": false
   },
   "counts": {
-    "economy": 17,
-    "social": 18,
-    "ecology": 11,
+    "economy": 18,
+    "social": 8,
+    "health": 9,
+    "housing": 2,
+    "ecology": 8,
+    "transport": 2,
     "agriculture": 4,
     "security": 13,
     "immigration": 12,
     "education": 7,
+    "digital": 0,
     "international": 4,
-    "institutions": 7,
+    "institutions": 6,
     "other": 0
   },
   "measures": [
@@ -37,7 +41,7 @@
     },
     {
       "id": "rn-c1-s1-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 1,
       "section": 1,
       "sectionTitle": "Pouvoir d’achat et santé",
@@ -49,7 +53,7 @@
     },
     {
       "id": "rn-c1-s1-03",
-      "theme": "social",
+      "theme": "health",
       "chapter": 1,
       "section": 1,
       "sectionTitle": "Pouvoir d’achat et santé",
@@ -205,7 +209,7 @@
     },
     {
       "id": "rn-c1-s4-01",
-      "theme": "institutions",
+      "theme": "economy",
       "chapter": 1,
       "section": 4,
       "sectionTitle": "Transparence budgétaire et simplification",
@@ -469,7 +473,7 @@
     },
     {
       "id": "rn-c2-s4-03",
-      "theme": "social",
+      "theme": "health",
       "chapter": 2,
       "section": 4,
       "sectionTitle": "Mettre fin au vol de la France et des Français en luttant contre les fraudes",
@@ -505,7 +509,7 @@
     },
     {
       "id": "rn-c2-s5-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 2,
       "section": 5,
       "sectionTitle": "Relever notre système de santé",
@@ -517,7 +521,7 @@
     },
     {
       "id": "rn-c2-s5-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 2,
       "section": 5,
       "sectionTitle": "Relever notre système de santé",
@@ -529,7 +533,7 @@
     },
     {
       "id": "rn-c2-s5-03",
-      "theme": "social",
+      "theme": "health",
       "chapter": 2,
       "section": 5,
       "sectionTitle": "Relever notre système de santé",
@@ -541,7 +545,7 @@
     },
     {
       "id": "rn-c2-s5-04",
-      "theme": "social",
+      "theme": "health",
       "chapter": 2,
       "section": 5,
       "sectionTitle": "Relever notre système de santé",
@@ -565,7 +569,7 @@
     },
     {
       "id": "rn-c2-s5-06",
-      "theme": "social",
+      "theme": "health",
       "chapter": 2,
       "section": 5,
       "sectionTitle": "Relever notre système de santé",
@@ -577,7 +581,7 @@
     },
     {
       "id": "rn-c2-s5-07",
-      "theme": "social",
+      "theme": "health",
       "chapter": 2,
       "section": 5,
       "sectionTitle": "Relever notre système de santé",
@@ -589,7 +593,7 @@
     },
     {
       "id": "rn-c2-s6-01",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 2,
       "section": 6,
       "sectionTitle": "Défendre la qualité de vie des Français en refusant toute écologie punitive",
@@ -601,7 +605,7 @@
     },
     {
       "id": "rn-c2-s6-02",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 2,
       "section": 6,
       "sectionTitle": "Défendre la qualité de vie des Français en refusant toute écologie punitive",
@@ -613,7 +617,7 @@
     },
     {
       "id": "rn-c2-s6-03",
-      "theme": "ecology",
+      "theme": "housing",
       "chapter": 2,
       "section": 6,
       "sectionTitle": "Défendre la qualité de vie des Français en refusant toute écologie punitive",
@@ -637,7 +641,7 @@
     },
     {
       "id": "rn-c2-s6-05",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 2,
       "section": 6,
       "sectionTitle": "Défendre la qualité de vie des Français en refusant toute écologie punitive",

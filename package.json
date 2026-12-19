@@ -2,10 +2,10 @@
   "name": "programmes-vs-votes",
   "version": "0.1.0",
   "private": true,
+  "license": "AGPL-3.0-only",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
     "lint": "eslint",
     "pipeline": "tsx pipeline/run.ts",
     "convictions": "tsx pipeline/convictions/build.ts",
@@ -17,7 +17,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "0.133.0",
     "fflate": "0.8.3",
-    "next": "16.4.0",
+    "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "zod": "4.6.6"
@@ -28,7 +28,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.0",
+    "eslint-config-next": "16.4.6",
     "tailwindcss": "^4",
     "tsx": "4.23.15",
     "typescript": "^5"

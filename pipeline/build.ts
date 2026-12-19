@@ -1,19 +1,19 @@
-import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { strFromU8, unzipSync } from "fflate";
 import { THEMES } from "../lib/data/themes";
+import type { VoteScope } from "../lib/types";
 import { LEGISLATURE, PARTY_GROUPS, PATHS, SOURCES } from "./config";
 import { readRawManifest } from "./fetch";
-import { log, readJson, writeJson } from "./lib/io";
+import { log, readJson, sha256, writeJson } from "./lib/io";
 import { classifyByKeywords, type ThemeId } from "./lib/keywords";
 import { textKey } from "./lib/scrutin-text";
 import { describeScrutin } from "./lib/describe";
 import { TEXT_THEMES_FILE, type TextThemes } from "./classify";
-import { STORE_FILE, type Scrutin, type ScrutinStore } from "./normalize";
-import { SUMMARIES_FILE, type SummaryEntry } from "./summarize";
+import { readStore, type Scrutin } from "./normalize";
+import { readSummaries } from "./summarize";
 
-export type VotesThemeStats = {
+type VotesThemeStats = {
   themeId: ThemeId;
   scrutins: number;
   pour: number;
@@ -21,7 +21,7 @@ export type VotesThemeStats = {
   abstention: number;
 };
 
-export type NotableVote = {
+type NotableVote = {
   number: string;
   /** Titre lisible (sans mentions de procédure). L'intitulé officiel reste dans `title`. */
   headline: string;
@@ -39,10 +39,7 @@ export type NotableVote = {
   url: string;
 };
 
-/** `laws` : votes sur l'ensemble d'un projet ou d'une proposition de loi. `all` : tous les scrutins. */
-export type VotesScope = "laws" | "all";
-
-export type ScopeVotes = {
+type ScopeVotes = {
   totals: { scrutins: number; classified: number; unclassified: number };
   themes: VotesThemeStats[];
 };
@@ -53,7 +50,7 @@ export type PartyVotes = {
   groupName: string;
   note?: string;
   period: { from: string; to: string };
-  scopes: Record<VotesScope, ScopeVotes>;
+  scopes: Record<VoteScope, ScopeVotes>;
   notable: Record<string, NotableVote[]>;
 };
 
@@ -65,7 +62,7 @@ type Group = {
 };
 
 // Source unique : lib/data/themes.ts (identique pour le site et les pipelines).
-const THEME_IDS = THEMES.map((t) => t.id) as ThemeId[];
+const THEME_IDS = THEMES.map((t) => t.id);
 
 function readGroups(): Group[] {
   const zipPath = path.join(PATHS.raw, SOURCES.organes.file);
@@ -94,7 +91,7 @@ function themeOf(s: Scrutin, texts: TextThemes): ThemeId | null {
 }
 
 /** Vote final sur l'ensemble d'un projet ou d'une proposition de loi (hors résolutions, motions, amendements). */
-export function isLawVote(s: Scrutin): boolean {
+function isLawVote(s: Scrutin): boolean {
   return (
     s.kind === "ensemble" &&
     !!s.textName &&
@@ -107,11 +104,8 @@ export function isLawVote(s: Scrutin): boolean {
 const NOTABLE_KINDS: Scrutin["kind"][] = ["ensemble", "motion"];
 
 export function buildVotes(): void {
-  const summaries = readJson<Record<string, SummaryEntry>>(SUMMARIES_FILE, {});
-  const store = readJson<ScrutinStore>(STORE_FILE, {
-    version: 1,
-    scrutins: {},
-  });
+  const summaries = readSummaries();
+  const store = readStore();
   const texts = readJson<TextThemes>(TEXT_THEMES_FILE, {});
   const all = Object.values(store.scrutins).sort(
     (a, b) =>
@@ -165,7 +159,7 @@ export function buildVotes(): void {
       };
     };
 
-    const scopes: Record<VotesScope, ScopeVotes> = {
+    const scopes: Record<VoteScope, ScopeVotes> = {
       laws: aggregate(isLawVote),
       all: aggregate(() => true),
     };
@@ -173,7 +167,10 @@ export function buildVotes(): void {
     const byTheme = new Map<ThemeId, Scrutin[]>();
     for (const s of participated) {
       const themeId = themeByScrutin.get(s.id);
-      if (themeId) byTheme.set(themeId, [...(byTheme.get(themeId) ?? []), s]);
+      if (!themeId) continue;
+      const list = byTheme.get(themeId) ?? [];
+      list.push(s);
+      byTheme.set(themeId, list);
     }
 
     const notable: Record<string, NotableVote[]> = {};
@@ -231,10 +228,7 @@ export function buildVotes(): void {
 
   // Les métadonnées ne changent que si les données publiées changent : sans cela,
   // chaque exécution nocturne produirait un diff (horodatage) et une pull request vide.
-  const dataHash = crypto
-    .createHash("sha256")
-    .update(outputs.join("\n"))
-    .digest("hex");
+  const dataHash = sha256(outputs.join("\n"));
   const metaFile = path.join(PATHS.generated, "meta.json");
   const previousMeta = readJson<{ dataHash?: string }>(metaFile, {});
   if (previousMeta.dataHash === dataHash) {

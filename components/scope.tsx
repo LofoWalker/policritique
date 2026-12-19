@@ -1,7 +1,8 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import type { VoteScope } from "@/lib/types";
+import type { ScopeTotals, VoteScope } from "@/lib/types";
+import { formatNumber } from "@/lib/labels";
 
 /**
  * Vue des votes choisie : lois seules (défaut) ou tous les scrutins.
@@ -47,18 +48,19 @@ const DESCRIPTION: Record<VoteScope, string> = {
   all: "Inclut les votes sur chaque modification d'un texte (amendements) : beaucoup plus nombreux et plus techniques.",
 };
 
-const fmt = (n: number) => n.toLocaleString("fr-FR");
-
-export function ScopeToggle({ totals }: { totals: Record<VoteScope, number> }) {
+export function ScopeToggle({ totals }: { totals: ScopeTotals }) {
   const scope = useScope();
   const options: { id: VoteScope; label: string }[] = [
-    { id: "laws", label: `Lois (${fmt(totals.laws)})` },
-    { id: "all", label: `Tout, amendements compris (${fmt(totals.all)})` },
+    { id: "laws", label: `Lois (${formatNumber(totals.laws)})` },
+    {
+      id: "all",
+      label: `Tout, amendements compris (${formatNumber(totals.all)})`,
+    },
   ];
   return (
     <div className="flex flex-col gap-2">
       <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-        <span className="text-sm font-semibold">Votes pris en compte</span>
+        <span className="text-sm font-medium">Votes pris en compte</span>
         <div
           role="group"
           aria-label="Votes pris en compte"
@@ -70,7 +72,7 @@ export function ScopeToggle({ totals }: { totals: Record<VoteScope, number> }) {
               type="button"
               aria-pressed={scope === o.id}
               onClick={() => setScope(o.id)}
-              className={`min-h-10 cursor-pointer rounded-lg px-4 text-sm font-semibold ${
+              className={`min-h-10 cursor-pointer rounded-lg px-4 text-sm font-medium ${
                 scope === o.id ? "bg-ink text-white" : "text-ink"
               }`}
             >

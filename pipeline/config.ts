@@ -15,19 +15,19 @@ export const LEGISLATURE = 17;
 export const SOURCES = {
   scrutins: {
     id: "scrutins",
-    url: "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip",
+    url: `https://data.assemblee-nationale.fr/static/openData/repository/${LEGISLATURE}/loi/scrutins/Scrutins.json.zip`,
     file: "scrutins.zip",
   },
   organes: {
     id: "organes",
-    url: "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_actifs_mandats_actifs_organes/AMO10_deputes_actifs_mandats_actifs_organes.json.zip",
+    url: `https://data.assemblee-nationale.fr/static/openData/repository/${LEGISLATURE}/amo/deputes_actifs_mandats_actifs_organes/AMO10_deputes_actifs_mandats_actifs_organes.json.zip`,
     file: "organes.zip",
   },
   // Historique de tous les acteurs et mandats (députés depuis la XIe législature) :
   // sert à savoir si une personne condamnée est toujours députée.
   acteurs: {
     id: "acteurs",
-    url: "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip",
+    url: `https://data.assemblee-nationale.fr/static/openData/repository/${LEGISLATURE}/amo/tous_acteurs_mandats_organes_xi_legislature/AMO30_tous_acteurs_tous_mandats_tous_organes_historique.json.zip`,
     file: "acteurs.zip",
   },
 } as const;

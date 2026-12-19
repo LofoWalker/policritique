@@ -7,12 +7,12 @@ export default async function HomePage() {
   return (
     <main className="mx-auto flex max-w-[1200px] flex-col gap-12 px-6 pb-[72px] pt-14">
       <section className="flex max-w-[760px] flex-col gap-4">
-        <h1 className="font-display text-[52px] font-bold leading-[1.05] tracking-[-0.02em]">
+        <h1 className="font-display text-5xl font-medium leading-[1.05] tracking-[-0.02em]">
           Ce qu&apos;ils promettent.
           <br />
           Ce qu&apos;ils votent.
         </h1>
-        <p className="text-[19px] leading-normal text-muted">
+        <p className="text-xl leading-normal text-muted">
           Pour chaque parti : la répartition thématique de son programme, celle
           de ses votes à l&apos;Assemblée nationale, et l&apos;historique de ses
           condamnations définitives. Des faits sourcés, sans score ni jugement.
@@ -21,7 +21,7 @@ export default async function HomePage() {
 
       <section className="flex flex-col gap-5">
         <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
-          <h2 className="font-display text-[26px] font-bold">Les partis</h2>
+          <h2 className="font-display text-[28px] font-medium">Les partis</h2>
           <span className="text-sm text-muted">
             {parties.length} partis, de gauche à droite
           </span>
@@ -49,7 +49,7 @@ export default async function HomePage() {
           ],
         ].map(([title, text]) => (
           <div key={title} className="flex flex-col gap-2">
-            <div className="font-display text-lg font-bold">{title}</div>
+            <div className="font-display text-lg font-medium">{title}</div>
             <div className="text-[15px] leading-normal text-muted">{text}</div>
           </div>
         ))}

@@ -1,0 +1,17 @@
+name: Problème sur le site
+description: Une page cassée ou un affichage incorrect.
+labels: [bug]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page concernée
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Ce qui se passe
+      description: Ce que vous voyez, et ce que vous attendiez. Navigateur et appareil si utile.
+    validations:
+      required: true

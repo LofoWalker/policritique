@@ -7,7 +7,7 @@ import type { Scrutin } from "../normalize";
  * faite pour les motions (types peu nombreux, définitions stables).
  * Le résumé d'un texte de loi, lui, vient de pipeline/overrides/summaries.json.
  */
-export type VoteDescription = {
+type VoteDescription = {
   headline: string;
   tags: string[];
   /** Explication fixe (motions). Les résumés de lois sont ajoutés au build. */
@@ -58,6 +58,24 @@ const MOTION_EXPLANATION = {
     "Demande de déclarer le texte contraire à la Constitution : si elle est adoptée, le texte est écarté.",
 } as const;
 
+const MOTIONS = [
+  {
+    match: "rejet préalable",
+    headline: "Motion de rejet préalable",
+    explanation: MOTION_EXPLANATION.rejet,
+  },
+  {
+    match: "renvoi en commission",
+    headline: "Motion de renvoi en commission",
+    explanation: MOTION_EXPLANATION.renvoi,
+  },
+  {
+    match: "irrecevabilité",
+    headline: "Motion d'irrecevabilité",
+    explanation: MOTION_EXPLANATION.irrecevabilite,
+  },
+];
+
 export function describeScrutin(s: Scrutin): VoteDescription {
   if (s.kind === "ensemble" && s.textName) {
     const { title, tags } = cleanText(s.textName);
@@ -82,25 +100,12 @@ export function describeScrutin(s: Scrutin): VoteDescription {
         explanation: MOTION_EXPLANATION.censure,
         textKey: null,
       };
-    if (t.includes("rejet préalable"))
+    const motion = MOTIONS.find((m) => t.includes(m.match));
+    if (motion)
       return {
-        headline: `Motion de rejet préalable${about}`,
+        headline: `${motion.headline}${about}`,
         tags: ["Motion"],
-        explanation: MOTION_EXPLANATION.rejet,
-        ...common,
-      };
-    if (t.includes("renvoi en commission"))
-      return {
-        headline: `Motion de renvoi en commission${about}`,
-        tags: ["Motion"],
-        explanation: MOTION_EXPLANATION.renvoi,
-        ...common,
-      };
-    if (t.includes("irrecevabilité"))
-      return {
-        headline: `Motion d'irrecevabilité${about}`,
-        tags: ["Motion"],
-        explanation: MOTION_EXPLANATION.irrecevabilite,
+        explanation: motion.explanation,
         ...common,
       };
   }

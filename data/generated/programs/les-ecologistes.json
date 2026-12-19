@@ -2,8 +2,8 @@
   "partyId": "les-ecologistes",
   "edition": "Pour une prospérité écologique - Le nouveau programme des Écologistes, juillet 2026 (PDF created 2026-07-15, last modified 2026-08-25)",
   "announcedMeasures": 557,
-  "extractedMeasures": 558,
-  "note": "Les 558 mesures du programme ont été lues.",
+  "extractedMeasures": 557,
+  "note": "Les 557 mesures du programme ont été lues.",
   "classification": {
     "method": "llm-assisted",
     "model": "claude-opus-5-5",
@@ -11,15 +11,19 @@
     "reviewed": false
   },
   "counts": {
-    "economy": 74,
-    "social": 121,
-    "ecology": 93,
-    "agriculture": 34,
-    "security": 52,
+    "economy": 71,
+    "social": 77,
+    "health": 26,
+    "housing": 15,
+    "ecology": 78,
+    "transport": 14,
+    "agriculture": 32,
+    "security": 51,
     "immigration": 11,
     "education": 65,
+    "digital": 15,
     "international": 59,
-    "institutions": 49,
+    "institutions": 43,
     "other": 0
   },
   "measures": [
@@ -169,7 +173,7 @@
     },
     {
       "id": "eco-c1-s2-01",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 1,
       "section": 2,
       "sectionTitle": "Pouvoir se loger décemment",
@@ -181,7 +185,7 @@
     },
     {
       "id": "eco-c1-s2-02",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 1,
       "section": 2,
       "sectionTitle": "Pouvoir se loger décemment",
@@ -193,7 +197,7 @@
     },
     {
       "id": "eco-c1-s2-03",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 1,
       "section": 2,
       "sectionTitle": "Pouvoir se loger décemment",
@@ -205,7 +209,7 @@
     },
     {
       "id": "eco-c1-s2-04",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 1,
       "section": 2,
       "sectionTitle": "Pouvoir se loger décemment",
@@ -217,7 +221,7 @@
     },
     {
       "id": "eco-c1-s2-05",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 1,
       "section": 2,
       "sectionTitle": "Pouvoir se loger décemment",
@@ -229,7 +233,7 @@
     },
     {
       "id": "eco-c1-s2-06",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 1,
       "section": 2,
       "sectionTitle": "Pouvoir se loger décemment",
@@ -241,7 +245,7 @@
     },
     {
       "id": "eco-c1-s2-07",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 1,
       "section": 2,
       "sectionTitle": "Pouvoir se loger décemment",
@@ -289,7 +293,7 @@
     },
     {
       "id": "eco-c1-s2-11",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 1,
       "section": 2,
       "sectionTitle": "Pouvoir se loger décemment",
@@ -301,7 +305,7 @@
     },
     {
       "id": "eco-c1-s2-12",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 1,
       "section": 2,
       "sectionTitle": "Pouvoir se loger décemment",
@@ -313,7 +317,7 @@
     },
     {
       "id": "eco-c1-s3-01",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 1,
       "section": 3,
       "sectionTitle": "Garantir la liberté de se déplacer autrement",
@@ -325,7 +329,7 @@
     },
     {
       "id": "eco-c1-s3-02",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 1,
       "section": 3,
       "sectionTitle": "Garantir la liberté de se déplacer autrement",
@@ -337,7 +341,7 @@
     },
     {
       "id": "eco-c1-s3-03",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 1,
       "section": 3,
       "sectionTitle": "Garantir la liberté de se déplacer autrement",
@@ -349,7 +353,7 @@
     },
     {
       "id": "eco-c1-s3-04",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 1,
       "section": 3,
       "sectionTitle": "Garantir la liberté de se déplacer autrement",
@@ -361,7 +365,7 @@
     },
     {
       "id": "eco-c1-s3-05",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 1,
       "section": 3,
       "sectionTitle": "Garantir la liberté de se déplacer autrement",
@@ -373,7 +377,7 @@
     },
     {
       "id": "eco-c1-s3-06",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 1,
       "section": 3,
       "sectionTitle": "Garantir la liberté de se déplacer autrement",
@@ -385,7 +389,7 @@
     },
     {
       "id": "eco-c1-s3-07",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 1,
       "section": 3,
       "sectionTitle": "Garantir la liberté de se déplacer autrement",
@@ -397,7 +401,7 @@
     },
     {
       "id": "eco-c1-s3-08",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 1,
       "section": 3,
       "sectionTitle": "Garantir la liberté de se déplacer autrement",
@@ -409,7 +413,7 @@
     },
     {
       "id": "eco-c1-s3-09",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 1,
       "section": 3,
       "sectionTitle": "Garantir la liberté de se déplacer autrement",
@@ -421,7 +425,7 @@
     },
     {
       "id": "eco-c1-s3-10",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 1,
       "section": 3,
       "sectionTitle": "Garantir la liberté de se déplacer autrement",
@@ -433,7 +437,7 @@
     },
     {
       "id": "eco-c1-s3-11",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 1,
       "section": 3,
       "sectionTitle": "Garantir la liberté de se déplacer autrement",
@@ -445,7 +449,7 @@
     },
     {
       "id": "eco-c1-s3-12",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 1,
       "section": 3,
       "sectionTitle": "Garantir la liberté de se déplacer autrement",
@@ -1069,7 +1073,7 @@
     },
     {
       "id": "eco-c2-s10-05",
-      "theme": "agriculture",
+      "theme": "housing",
       "chapter": 2,
       "section": 10,
       "sectionTitle": "Préserver la terre",
@@ -1184,18 +1188,6 @@
       "sectionIntro": "16 % de la population française déclare ne pas parvenir à se nourrir en quantité et en qualité suffisante pour des raisons financières. La situation est encore plus préoccupante dans les territoires dits d’Outre-mer, où les produits consommés sont souvent chers, indisponibles et de mauvaise qualité. L’obésité des jeunes a doublé en dix ans. Le recours à l’aide alimentaire a triplé entre 2012 et 2022. Pourtant, l’alimentation de qualité n’est pas un luxe, mais un droit. Chacun·e doit avoir accès à des produits choisis, sains, savoureux et locaux, à un prix juste et abordable. Des produits qui protègent notre santé comme notre planète et qui assurent aux paysan·nes et aux travailleur·ses des filières alimentaires un revenu digne et des conditions de travail décentes. Pour cela, il faut une politique cohérente qui mobilise l’ensemble des leviers disponibles : réglementation, taxation, développement des alternatives, encadrement de la publicité et développement de l’éducation alimentaire. D’autres pays ont réussi à renverser la tendance comme le Portugal sur l’obésité infantile. Pourquoi pas en France ?",
       "key": false,
       "text": "Adopter un plan de réduction progressive de la consommation de produits animaux issue de l’agro-industrie. Atteindre une réduction de 50% de la consommation de protéines animales en 2050. Augmenter les objectifs de consommation de protéines végétales et soutenir la production de légumineuses (soja, lentille, pois chiches).",
-      "sourceUrl": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
-      "archiveUrl": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
-    },
-    {
-      "id": "eco-c2-s11-09",
-      "theme": "agriculture",
-      "chapter": 2,
-      "section": 11,
-      "sectionTitle": "Créer un droit à l’alimentation de qualité",
-      "sectionIntro": "16 % de la population française déclare ne pas parvenir à se nourrir en quantité et en qualité suffisante pour des raisons financières. La situation est encore plus préoccupante dans les territoires dits d’Outre-mer, où les produits consommés sont souvent chers, indisponibles et de mauvaise qualité. L’obésité des jeunes a doublé en dix ans. Le recours à l’aide alimentaire a triplé entre 2012 et 2022. Pourtant, l’alimentation de qualité n’est pas un luxe, mais un droit. Chacun·e doit avoir accès à des produits choisis, sains, savoureux et locaux, à un prix juste et abordable. Des produits qui protègent notre santé comme notre planète et qui assurent aux paysan·nes et aux travailleur·ses des filières alimentaires un revenu digne et des conditions de travail décentes. Pour cela, il faut une politique cohérente qui mobilise l’ensemble des leviers disponibles : réglementation, taxation, développement des alternatives, encadrement de la publicité et développement de l’éducation alimentaire. D’autres pays ont réussi à renverser la tendance comme le Portugal sur l’obésité infantile. Pourquoi pas en France ?",
-      "key": false,
-      "text": "Adopter un plan de réduction progressive de la consommation de produits animaux issue de l’agro-industrie Atteindre une réduction de 50 % de la consommation de protéines animales en 2050. Augmenter les objectifs de consommation de protéines végétales et soutenir la production de légumineuses (soja, lentille, pois chiches).",
       "sourceUrl": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
       "archiveUrl": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
     },
@@ -2245,7 +2237,7 @@
     },
     {
       "id": "eco-c3-s21-01",
-      "theme": "institutions",
+      "theme": "digital",
       "chapter": 3,
       "section": 21,
       "sectionTitle": "Protéger nos techno-diversités numériques",
@@ -2257,7 +2249,7 @@
     },
     {
       "id": "eco-c3-s21-02",
-      "theme": "institutions",
+      "theme": "digital",
       "chapter": 3,
       "section": 21,
       "sectionTitle": "Protéger nos techno-diversités numériques",
@@ -2269,7 +2261,7 @@
     },
     {
       "id": "eco-c3-s21-03",
-      "theme": "institutions",
+      "theme": "digital",
       "chapter": 3,
       "section": 21,
       "sectionTitle": "Protéger nos techno-diversités numériques",
@@ -2281,7 +2273,7 @@
     },
     {
       "id": "eco-c3-s21-04",
-      "theme": "institutions",
+      "theme": "digital",
       "chapter": 3,
       "section": 21,
       "sectionTitle": "Protéger nos techno-diversités numériques",
@@ -2293,7 +2285,7 @@
     },
     {
       "id": "eco-c3-s21-05",
-      "theme": "institutions",
+      "theme": "digital",
       "chapter": 3,
       "section": 21,
       "sectionTitle": "Protéger nos techno-diversités numériques",
@@ -2305,7 +2297,7 @@
     },
     {
       "id": "eco-c3-s21-06",
-      "theme": "social",
+      "theme": "digital",
       "chapter": 3,
       "section": 21,
       "sectionTitle": "Protéger nos techno-diversités numériques",
@@ -2317,7 +2309,7 @@
     },
     {
       "id": "eco-c3-s21-07",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 3,
       "section": 21,
       "sectionTitle": "Protéger nos techno-diversités numériques",
@@ -2329,7 +2321,7 @@
     },
     {
       "id": "eco-c3-s21-08",
-      "theme": "ecology",
+      "theme": "digital",
       "chapter": 3,
       "section": 21,
       "sectionTitle": "Protéger nos techno-diversités numériques",
@@ -2341,7 +2333,7 @@
     },
     {
       "id": "eco-c3-s21-09",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 3,
       "section": 21,
       "sectionTitle": "Protéger nos techno-diversités numériques",
@@ -2353,7 +2345,7 @@
     },
     {
       "id": "eco-c3-s21-10",
-      "theme": "economy",
+      "theme": "digital",
       "chapter": 3,
       "section": 21,
       "sectionTitle": "Protéger nos techno-diversités numériques",
@@ -2401,7 +2393,7 @@
     },
     {
       "id": "eco-c4-s22-04",
-      "theme": "institutions",
+      "theme": "digital",
       "chapter": 4,
       "section": 22,
       "sectionTitle": "Décentraliser les services publics",
@@ -3097,7 +3089,7 @@
     },
     {
       "id": "eco-c5-s28-06",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 28,
       "sectionTitle": "Sortir de la civilisation des toxiques",
@@ -3181,7 +3173,7 @@
     },
     {
       "id": "eco-c5-s29-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 29,
       "sectionTitle": "Améliorer la prévention et le parcours de soin",
@@ -3193,7 +3185,7 @@
     },
     {
       "id": "eco-c5-s29-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 29,
       "sectionTitle": "Améliorer la prévention et le parcours de soin",
@@ -3205,7 +3197,7 @@
     },
     {
       "id": "eco-c5-s29-03",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 29,
       "sectionTitle": "Améliorer la prévention et le parcours de soin",
@@ -3217,7 +3209,7 @@
     },
     {
       "id": "eco-c5-s29-04",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 29,
       "sectionTitle": "Améliorer la prévention et le parcours de soin",
@@ -3229,7 +3221,7 @@
     },
     {
       "id": "eco-c5-s29-05",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 29,
       "sectionTitle": "Améliorer la prévention et le parcours de soin",
@@ -3241,7 +3233,7 @@
     },
     {
       "id": "eco-c5-s29-06",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 29,
       "sectionTitle": "Améliorer la prévention et le parcours de soin",
@@ -3253,7 +3245,7 @@
     },
     {
       "id": "eco-c5-s29-07",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 29,
       "sectionTitle": "Améliorer la prévention et le parcours de soin",
@@ -3265,7 +3257,7 @@
     },
     {
       "id": "eco-c5-s29-08",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 29,
       "sectionTitle": "Améliorer la prévention et le parcours de soin",
@@ -3277,7 +3269,7 @@
     },
     {
       "id": "eco-c5-s30-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 30,
       "sectionTitle": "Rendre accessible une offre de soin de qualité",
@@ -3289,7 +3281,7 @@
     },
     {
       "id": "eco-c5-s30-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 30,
       "sectionTitle": "Rendre accessible une offre de soin de qualité",
@@ -3301,7 +3293,7 @@
     },
     {
       "id": "eco-c5-s30-03",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 30,
       "sectionTitle": "Rendre accessible une offre de soin de qualité",
@@ -3313,7 +3305,7 @@
     },
     {
       "id": "eco-c5-s30-04",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 30,
       "sectionTitle": "Rendre accessible une offre de soin de qualité",
@@ -3325,7 +3317,7 @@
     },
     {
       "id": "eco-c5-s30-05",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 30,
       "sectionTitle": "Rendre accessible une offre de soin de qualité",
@@ -3337,7 +3329,7 @@
     },
     {
       "id": "eco-c5-s30-06",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 30,
       "sectionTitle": "Rendre accessible une offre de soin de qualité",
@@ -3349,7 +3341,7 @@
     },
     {
       "id": "eco-c5-s30-07",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 30,
       "sectionTitle": "Rendre accessible une offre de soin de qualité",
@@ -3361,7 +3353,7 @@
     },
     {
       "id": "eco-c5-s30-08",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 30,
       "sectionTitle": "Rendre accessible une offre de soin de qualité",
@@ -3373,7 +3365,7 @@
     },
     {
       "id": "eco-c5-s30-09",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 30,
       "sectionTitle": "Rendre accessible une offre de soin de qualité",
@@ -3385,7 +3377,7 @@
     },
     {
       "id": "eco-c5-s30-10",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 30,
       "sectionTitle": "Rendre accessible une offre de soin de qualité",
@@ -3493,7 +3485,7 @@
     },
     {
       "id": "eco-c5-s32-02",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 5,
       "section": 32,
       "sectionTitle": "Lutter contre la pauvreté",
@@ -3541,7 +3533,7 @@
     },
     {
       "id": "eco-c5-s32-06",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 5,
       "section": 32,
       "sectionTitle": "Lutter contre la pauvreté",
@@ -3565,7 +3557,7 @@
     },
     {
       "id": "eco-c5-s32-08",
-      "theme": "social",
+      "theme": "digital",
       "chapter": 5,
       "section": 32,
       "sectionTitle": "Lutter contre la pauvreté",
@@ -3829,7 +3821,7 @@
     },
     {
       "id": "eco-c5-s35-06",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 5,
       "section": 35,
       "sectionTitle": "Soutenir l'émancipation des jeunes",
@@ -3901,7 +3893,7 @@
     },
     {
       "id": "eco-c5-s36-04",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 5,
       "section": 36,
       "sectionTitle": "Protéger le très grand âge",
@@ -3949,7 +3941,7 @@
     },
     {
       "id": "eco-c5-s37-01",
-      "theme": "social",
+      "theme": "health",
       "chapter": 5,
       "section": 37,
       "sectionTitle": "Être solidaires face au deuil",
@@ -3973,7 +3965,7 @@
     },
     {
       "id": "eco-c5-s37-03",
-      "theme": "social",
+      "theme": "digital",
       "chapter": 5,
       "section": 37,
       "sectionTitle": "Être solidaires face au deuil",
@@ -4141,7 +4133,7 @@
     },
     {
       "id": "eco-c6-s39-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 6,
       "section": 39,
       "sectionTitle": "Protéger les enfants en danger",
@@ -4213,7 +4205,7 @@
     },
     {
       "id": "eco-c6-s40-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 6,
       "section": 40,
       "sectionTitle": "Amplifier la politique féministe",
@@ -4237,7 +4229,7 @@
     },
     {
       "id": "eco-c6-s40-04",
-      "theme": "social",
+      "theme": "health",
       "chapter": 6,
       "section": 40,
       "sectionTitle": "Amplifier la politique féministe",
@@ -4441,7 +4433,7 @@
     },
     {
       "id": "eco-c6-s42-05",
-      "theme": "social",
+      "theme": "health",
       "chapter": 6,
       "section": 42,
       "sectionTitle": "Bâtir une société antivalidiste",
@@ -4537,7 +4529,7 @@
     },
     {
       "id": "eco-c6-s43-04",
-      "theme": "social",
+      "theme": "digital",
       "chapter": 6,
       "section": 43,
       "sectionTitle": "Combattre le racisme, l'islamophobie, l'antisémitisme et l'antitsiganisme",
@@ -4585,7 +4577,7 @@
     },
     {
       "id": "eco-c6-s43-08",
-      "theme": "social",
+      "theme": "health",
       "chapter": 6,
       "section": 43,
       "sectionTitle": "Combattre le racisme, l'islamophobie, l'antisémitisme et l'antitsiganisme",
@@ -4609,7 +4601,7 @@
     },
     {
       "id": "eco-c6-s44-02",
-      "theme": "social",
+      "theme": "housing",
       "chapter": 6,
       "section": 44,
       "sectionTitle": "Réaliser l’égalité dans les quartiers populaires",
@@ -4621,7 +4613,7 @@
     },
     {
       "id": "eco-c6-s44-03",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 6,
       "section": 44,
       "sectionTitle": "Réaliser l’égalité dans les quartiers populaires",
@@ -4669,7 +4661,7 @@
     },
     {
       "id": "eco-c6-s45-02",
-      "theme": "social",
+      "theme": "health",
       "chapter": 6,
       "section": 45,
       "sectionTitle": "Atteindre l’égalité entre les villes et les ruralités",
@@ -4705,7 +4697,7 @@
     },
     {
       "id": "eco-c6-s45-05",
-      "theme": "ecology",
+      "theme": "transport",
       "chapter": 6,
       "section": 45,
       "sectionTitle": "Atteindre l’égalité entre les villes et les ruralités",
@@ -5221,7 +5213,7 @@
     },
     {
       "id": "eco-c7-s50-08",
-      "theme": "security",
+      "theme": "digital",
       "chapter": 7,
       "section": 50,
       "sectionTitle": "Refonder une police républicaine",

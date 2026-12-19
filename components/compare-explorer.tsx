@@ -3,13 +3,10 @@
 import Link from "next/link";
 import { useState } from "react";
 import type { ThemeShare, VoteScope } from "@/lib/types";
-import { gapWord, signedPoints } from "@/lib/labels";
-import { Donut } from "@/components/donut";
+import { LOW_SAMPLE, gapWord, signedPoints } from "@/lib/labels";
+import { Donut, themeSlices } from "@/components/donut";
 import { scopeQuery } from "@/components/scope";
 import type { ProgramAnalysis } from "@/lib/program";
-
-/** En dessous, une part en % repose sur trop peu de votes pour être lue seule. */
-const LOW_SAMPLE = 10;
 
 const GRID = "grid grid-cols-[1.4fr_1.3fr_1.3fr_1fr_0.6fr] gap-4 px-3";
 
@@ -42,35 +39,27 @@ function ShareBar({
 export function CompareExplorer({
   partyId,
   shares,
-  scope = "laws",
-  analysis = "available",
+  scope,
+  analysis,
 }: {
   partyId: string;
   shares: ThemeShare[];
-  scope?: VoteScope;
-  analysis?: ProgramAnalysis;
+  scope: VoteScope;
+  analysis: ProgramAnalysis;
 }) {
   const query = scopeQuery(scope);
   const [activeId, setActiveId] = useState<string | null>(null);
   const programPublished = analysis === "available";
   const active = shares.find((s) => s.theme.id === activeId) ?? null;
 
-  const programSlices = shares.map((s) => ({
-    id: s.theme.id,
-    color: s.theme.color,
-    value: s.programShare ?? 0,
-  }));
-  const voteSlices = shares.map((s) => ({
-    id: s.theme.id,
-    color: s.theme.color,
-    value: s.voteShare,
-  }));
+  const programSlices = themeSlices(shares, (s) => s.programShare ?? 0);
+  const voteSlices = themeSlices(shares, (s) => s.voteShare);
 
   return (
     <div className="flex flex-col gap-5">
       <div className="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-8">
         <div className="flex flex-col items-center gap-3">
-          <div className="text-base font-semibold">Programme</div>
+          <div className="text-base font-medium">Programme</div>
           {programPublished ? (
             <Donut
               slices={programSlices}
@@ -85,7 +74,7 @@ export function CompareExplorer({
           )}
         </div>
         <div className="flex flex-col items-center gap-3">
-          <div className="text-base font-semibold">
+          <div className="text-base font-medium">
             Votes (Assemblée nationale)
           </div>
           <Donut
@@ -100,7 +89,7 @@ export function CompareExplorer({
       </div>
 
       <div
-        className={`flex min-h-[52px] flex-wrap items-center justify-between gap-x-5 gap-y-2 rounded-xl px-[18px] py-3.5 text-base ${
+        className={`flex min-h-[52px] flex-wrap items-center justify-between gap-x-5 gap-y-2 rounded-xl px-5 py-3.5 text-base ${
           active ? "bg-accent-soft" : "bg-ground"
         }`}
       >
@@ -120,7 +109,7 @@ export function CompareExplorer({
         {active && (
           <Link
             href={`/political-party/${partyId}/program-vs-votes/${active.theme.id}${query}`}
-            className="text-[15px] font-semibold"
+            className="text-[15px] font-medium"
           >
             Voir promis vs voté →
           </Link>
@@ -130,7 +119,7 @@ export function CompareExplorer({
       <div className="overflow-x-auto">
         <div className="flex min-w-[640px] flex-col">
           <div
-            className={`${GRID} border-b border-line pb-2.5 text-[13px] font-semibold text-muted`}
+            className={`${GRID} border-b border-line pb-2.5 text-[13px] font-medium text-muted`}
           >
             <span>Thème</span>
             <span>Part du programme</span>
@@ -144,6 +133,8 @@ export function CompareExplorer({
               href={`/political-party/${partyId}/program-vs-votes/${s.theme.id}${query}`}
               onMouseEnter={() => setActiveId(s.theme.id)}
               onMouseLeave={() => setActiveId(null)}
+              onFocus={() => setActiveId(s.theme.id)}
+              onBlur={() => setActiveId(null)}
               className={`${GRID} min-h-11 items-center border-b border-line-soft py-3 !text-ink no-underline ${
                 activeId === s.theme.id ? "bg-accent-soft" : ""
               }`}
@@ -173,7 +164,7 @@ export function CompareExplorer({
                     : `${s.scrutins} votes`
                 }
               />
-              <span className="text-sm font-semibold leading-tight">
+              <span className="text-sm font-medium leading-tight">
                 {s.programShare === null ? (
                   "—"
                 ) : (
@@ -185,7 +176,7 @@ export function CompareExplorer({
                   </>
                 )}
               </span>
-              <span className="text-right text-sm font-semibold text-accent">
+              <span className="text-right text-sm font-medium text-accent">
                 Détail →
               </span>
             </Link>
@@ -206,7 +197,7 @@ function EmptyProgramDonut({ analysis }: { analysis: ProgramAnalysis }) {
   return (
     <div className="flex aspect-square w-full max-w-[220px] items-center justify-center">
       <div className="flex aspect-square w-[78%] flex-col items-center justify-center gap-1.5 rounded-full border-[3px] border-dashed border-[#B5BCC9] p-4 text-center">
-        <div className="font-display text-lg font-bold">
+        <div className="font-display text-lg font-medium">
           {analysis === "pending"
             ? "Programme publié, analyse à venir"
             : "Pas encore de programme"}

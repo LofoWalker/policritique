@@ -1,0 +1,30 @@
+name: Erreur factuelle
+description: Un vote mal classé, une mesure absente ou déformée, une condamnation inexacte.
+labels: [data]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page concernée
+      description: L'adresse de la page où se trouve l'erreur.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Ce qui est faux
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Ce qui serait juste
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Décision de justice, page officielle ou article de presse.
+    validations:
+      required: true

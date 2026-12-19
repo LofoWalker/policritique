@@ -4,25 +4,19 @@ import type {
   Party,
   Proposition,
   Theme,
+  ScopeTotals,
   ThemeShare,
   VoteScope,
 } from "@/lib/types";
-import { THEMES } from "@/lib/data/themes";
-import { PARTIES, THEME_COUNTS } from "@/lib/data/parties";
+import { THEMES, type ThemeId } from "@/lib/data/themes";
+import { PARTIES } from "@/lib/data/parties";
 import { readProgram } from "@/lib/data/programs";
 import {
   readPartyVotes,
   readVotesMeta,
   type VotesMeta,
 } from "@/lib/data/votes";
-import { buildPropositions } from "@/lib/data/propositions";
 import { readConvictions } from "@/lib/data/convictions";
-
-/**
- * Couche d'accès aux données. Aujourd'hui : données mockées.
- * Plus tard : remplacer les corps de fonctions par la lecture du pipeline
- * (JSON statique ou base), sans toucher aux pages.
- */
 
 function withVotes(base: (typeof PARTIES)[number]): Party {
   const convictions = readConvictions(base.id);
@@ -49,7 +43,7 @@ export async function getVotesMeta(): Promise<VotesMeta> {
 }
 
 export async function getThemes(): Promise<Theme[]> {
-  return THEMES;
+  return [...THEMES];
 }
 
 export async function getTheme(id: string): Promise<Theme | undefined> {
@@ -60,33 +54,34 @@ function pct(value: number, total: number): number {
   return total === 0 ? 0 : Math.round((value / total) * 100);
 }
 
-export type ScopeTotals = Record<VoteScope, number>;
-
 /** Nombre de votes du groupe selon la vue (lois seules, ou tous les scrutins). */
 export async function getVoteTotals(partyId: string): Promise<ScopeTotals> {
   const { scopes } = readPartyVotes(partyId);
   return { laws: scopes.laws.totals.scrutins, all: scopes.all.totals.scrutins };
 }
 
+export async function getScopedShares(partyId: string) {
+  const [laws, all, totals, meta] = await Promise.all([
+    getThemeShares(partyId, "laws"),
+    getThemeShares(partyId, "all"),
+    getVoteTotals(partyId),
+    getVotesMeta(),
+  ]);
+  return { shares: { laws, all }, totals, meta };
+}
+
 export async function getThemeShares(
   partyId: string,
   scope: VoteScope = "laws",
 ): Promise<ThemeShare[]> {
-  // Programme réellement analysé si disponible, sinon données fictives.
   const program = readProgram(partyId);
-  const counts = program
-    ? THEMES.map((t) => ({
-        themeId: t.id,
-        propositions: program.counts[t.id as keyof typeof program.counts] ?? 0,
-      }))
-    : (THEME_COUNTS[partyId] ?? []);
+  const countOf = (themeId: ThemeId) => program?.counts[themeId] ?? 0;
   const votes = readPartyVotes(partyId).scopes[scope];
-  const totalPropositions = counts.reduce((a, c) => a + c.propositions, 0);
+  const totalPropositions = THEMES.reduce((a, t) => a + countOf(t.id), 0);
   // Part des votes calculée sur les votes classés (les autres sont exclus).
   const totalScrutins = votes.totals.classified;
   return THEMES.map((theme) => {
-    const c = counts.find((x) => x.themeId === theme.id);
-    const propositions = c?.propositions ?? 0;
+    const propositions = countOf(theme.id);
     const scrutins =
       votes.themes.find((t) => t.themeId === theme.id)?.scrutins ?? 0;
     return {
@@ -100,32 +95,40 @@ export async function getThemeShares(
   });
 }
 
+export type SectionIntros = Record<string, string>;
+
 export async function getPropositions(
   partyId: string,
   themeId: string,
-): Promise<Proposition[]> {
+): Promise<{ propositions: Proposition[]; sectionIntros: SectionIntros }> {
   const program = readProgram(partyId);
-  if (!program) return buildPropositions(partyId, themeId);
-  return program.measures
+  if (!program) return { propositions: [], sectionIntros: {} };
+  const sectionIntros: SectionIntros = {};
+  const propositions = program.measures
     .filter((m) => m.theme === themeId)
     .sort((a, b) => Number(b.key) - Number(a.key) || a.id.localeCompare(b.id))
-    .map((m) => ({
-      id: m.id,
-      themeId,
-      text: m.text,
-      sourceLabel: `Chapitre ${m.chapter} · ${m.sectionTitle}`,
-      detail: {
-        edition: program.edition,
-        chapter: m.chapter,
-        section: m.section,
-        sectionTitle: m.sectionTitle,
-        sectionIntro: m.sectionIntro,
-      },
-      isKey: m.key,
-      status: "not-matched" as const,
-      matchConfidence: null,
-      linkedVotes: [],
-    }));
+    .map((m) => {
+      const sectionKey = `${m.chapter}-${m.section}`;
+      sectionIntros[sectionKey] = m.sectionIntro;
+      return {
+        id: m.id,
+        themeId,
+        text: m.text,
+        sourceLabel: `Chapitre ${m.chapter} · ${m.sectionTitle}`,
+        detail: {
+          edition: program.edition,
+          chapter: m.chapter,
+          section: m.section,
+          sectionTitle: m.sectionTitle,
+          sectionKey,
+        },
+        isKey: m.key,
+        status: "not-matched" as const,
+        matchConfidence: null,
+        linkedVotes: [],
+      };
+    });
+  return { propositions, sectionIntros };
 }
 
 export type ProgramInfo = {
@@ -166,7 +169,6 @@ export async function getThemeVotes(
   const votes = readPartyVotes(partyId).notable[themeId] ?? [];
   return votes.map((v) => ({
     scrutinNumber: `n°${v.number}`,
-    kindLabel: v.kind === "motion" ? "Motion" : undefined,
     headline: v.headline,
     tags: v.tags,
     summary: v.summary,

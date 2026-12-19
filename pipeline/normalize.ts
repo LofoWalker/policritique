@@ -2,10 +2,10 @@ import fs from "node:fs";
 import path from "node:path";
 import { unzipSync, strFromU8 } from "fflate";
 import { PATHS, SOURCES } from "./config";
-import { log, readJson, writeJson } from "./lib/io";
+import { log, readJson, toArray, writeJson } from "./lib/io";
 import { kindOf, textNameOf, type ScrutinKind } from "./lib/scrutin-text";
 
-export type GroupVote = {
+type GroupVote = {
   /** Position majoritaire du groupe sur ce scrutin. */
   position: "pour" | "contre" | "abstention" | "nonVotant" | null;
   pour: number;
@@ -28,10 +28,11 @@ export type Scrutin = {
 
 export type ScrutinStore = { version: 1; scrutins: Record<string, Scrutin> };
 
-export const STORE_FILE = path.join(PATHS.work, "scrutins.json");
+const STORE_FILE = path.join(PATHS.work, "scrutins.json");
 
-const toArray = <T>(v: T | T[] | null | undefined): T[] =>
-  v == null ? [] : Array.isArray(v) ? v : [v];
+export const readStore = (): ScrutinStore =>
+  readJson<ScrutinStore>(STORE_FILE, { version: 1, scrutins: {} });
+
 const num = (v: unknown): number => Number.parseInt(String(v ?? "0"), 10) || 0;
 
 type RawGroupVote = {
@@ -63,7 +64,7 @@ type RawScrutin = {
 };
 
 /** Transforme un fichier brut de l'Assemblée en enregistrement compact. */
-export function parseScrutin(raw: unknown): Scrutin | null {
+function parseScrutin(raw: unknown): Scrutin | null {
   const s = (raw as { scrutin?: RawScrutin }).scrutin;
   if (!s?.uid) return null;
   const title: string = s.titre ?? s.objet?.libelle ?? "";
@@ -102,10 +103,7 @@ export function parseScrutin(raw: unknown): Scrutin | null {
  * idempotent (clé = identifiant du scrutin).
  */
 export function normalizeScrutins(): { added: number; total: number } {
-  const store = readJson<ScrutinStore>(STORE_FILE, {
-    version: 1,
-    scrutins: {},
-  });
+  const store = readStore();
   const zipPath = path.join(PATHS.raw, SOURCES.scrutins.file);
   if (!fs.existsSync(zipPath))
     throw new Error(

@@ -5,9 +5,9 @@ import { z } from "zod";
 import { PATHS } from "./config";
 import { log, readJson, writeJson } from "./lib/io";
 import { textKey } from "./lib/scrutin-text";
-import { STORE_FILE, type ScrutinStore } from "./normalize";
+import { readStore, type ScrutinStore } from "./normalize";
 
-export type SummaryEntry = {
+type SummaryEntry = {
   summary: string;
   /** « llm-assisted » : rédigé par un modèle ; « manual » : écrit ou corrigé à la main. */
   method: "llm-assisted" | "manual";
@@ -17,7 +17,9 @@ export type SummaryEntry = {
   reviewed?: boolean;
 };
 
-export const SUMMARIES_FILE = path.join(PATHS.overrides, "summaries.json");
+const SUMMARIES_FILE = path.join(PATHS.overrides, "summaries.json");
+export const readSummaries = (): Record<string, SummaryEntry> =>
+  readJson<Record<string, SummaryEntry>>(SUMMARIES_FILE, {});
 const TODO_FILE = path.join(PATHS.work, "summaries-todo.json");
 
 const MODEL = "claude-opus-5-5";
@@ -42,7 +44,7 @@ const Output = z.object({
 });
 
 /** Textes dont le site affiche un résumé : ceux qui ont un vote sur l'ensemble (les motions ont une explication fixe). */
-export function textsNeedingSummary(
+function textsNeedingSummary(
   store: ScrutinStore,
   summaries: Record<string, SummaryEntry>,
 ): { key: string; title: string }[] {
@@ -58,7 +60,7 @@ export function textsNeedingSummary(
 }
 
 /** Rejette un résumé vide ou trop long : mieux vaut aucun résumé qu'un mauvais. */
-export function isAcceptable(summary: string): boolean {
+function isAcceptable(summary: string): boolean {
   const words = summary.trim().split(/\s+/).filter(Boolean).length;
   return words > 0 && words <= MAX_WORDS + 5;
 }
@@ -67,26 +69,23 @@ export type NewSummary = { key: string; title: string; summary: string };
 
 export async function summarizeNewTexts(
   limit = DEFAULT_LIMIT,
-): Promise<NewSummary[]> {
-  const store = readJson<ScrutinStore>(STORE_FILE, {
-    version: 1,
-    scrutins: {},
-  });
-  const summaries = readJson<Record<string, SummaryEntry>>(SUMMARIES_FILE, {});
+): Promise<{ created: NewSummary[]; pending: number }> {
+  const store = readStore();
+  const summaries = readSummaries();
   const pending = textsNeedingSummary(store, summaries);
   writeJson(TODO_FILE, pending);
 
   const created: NewSummary[] = [];
   if (pending.length === 0) {
     log("summarize", "tous les textes ont un résumé");
-    return created;
+    return { created, pending: 0 };
   }
   if (!process.env.ANTHROPIC_API_KEY) {
     log(
       "summarize",
       `${pending.length} textes sans résumé, ANTHROPIC_API_KEY absente : étape ignorée (liste dans ${path.relative(process.cwd(), TODO_FILE)})`,
     );
-    return created;
+    return { created, pending: pending.length };
   }
 
   const client = new Anthropic();
@@ -98,7 +97,6 @@ export async function summarizeNewTexts(
     );
   }
 
-  let written = 0;
   let rejected = 0;
   for (let i = 0; i < todo.length; i += BATCH_SIZE) {
     const batch = todo.slice(i, i + BATCH_SIZE);
@@ -131,7 +129,6 @@ export async function summarizeNewTexts(
           generatedAt: new Date().toISOString(),
           reviewed: false,
         };
-        written++;
         created.push({ key, title: asked.get(key)!, summary: summary.trim() });
       }
       // Sauvegarde à chaque lot : une panne en cours de route ne perd rien.
@@ -158,8 +155,11 @@ export async function summarizeNewTexts(
       throw error;
     }
   }
-  log("summarize", `${written} résumés écrits, ${rejected} rejetés ou ignorés`);
-  return created;
+  log(
+    "summarize",
+    `${created.length} résumés écrits, ${rejected} rejetés ou ignorés`,
+  );
+  return { created, pending: pending.filter((p) => !summaries[p.key]).length };
 }
 
 function sortKeys<T>(obj: Record<string, T>): Record<string, T> {

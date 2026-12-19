@@ -5,16 +5,9 @@
  *
  * Identifiants de thèmes = ceux de lib/data/themes.ts.
  */
-export type ThemeId =
-  | "economy"
-  | "social"
-  | "ecology"
-  | "agriculture"
-  | "security"
-  | "immigration"
-  | "education"
-  | "international"
-  | "institutions";
+import type { ThemeId } from "../../lib/data/themes";
+
+export type { ThemeId };
 
 type Rule = [pattern: RegExp, weight: number];
 
@@ -34,23 +27,43 @@ const RULES: Record<ThemeId, Rule[]> = {
     [/simplification/i, 3],
     [/titre-restaurant|fraudes?|foncier/i, 4],
     [/banc|assurance|logement social/i, 2],
-    [
-      /transport|ferroviaire|num[ée]rique|intelligence artificielle|donn[ée]es/i,
-      2,
-    ],
+    [/donn[ée]es/i, 2],
   ],
   social: [
     [/financement de la s[ée]curit[ée] sociale/i, 10],
     [/s[ée]curit[ée] sociale|assurance maladie|assurance vieillesse/i, 6],
-    [/sant[ée]|soins|h[ôo]pita|m[ée]dic|m[ée]decin|pharmac|infirmi/i, 5],
-    [/fin de vie|aide à mourir|soins palliatifs/i, 6],
     [/handicap|d[ée]pendance|grand [âa]ge|autonomie|retrait|pension/i, 5],
     [
       /famil|enfan|prestations?|allocations?|pauvret[ée]|pr[ée]carit[ée]|aide sociale|sociale?s?\b|sans-abrisme|mal-[êe]tre|suicid/i,
       4,
     ],
-    [/logement|locati|locata|bailleur|copropri[ée]t[ée]|d[ée]cence/i, 4],
     [/femmes|[ée]galit[ée]/i, 2],
+  ],
+  health: [
+    [
+      /sant[ée]|soins|h[ôo]pita|m[ée]dic|m[ée]decin|pharmac|infirmi|soignants?|patients?|maladies?/i,
+      6,
+    ],
+    [/fin de vie|aide à mourir|soins palliatifs/i, 7],
+    [/assurance maladie/i, 4],
+  ],
+  housing: [
+    [
+      /logement|\blocati|\blocata|bailleur|copropri[ée]t[ée]|d[ée]cence|habitat|loyers?|h[ée]bergement|sans-abri/i,
+      7,
+    ],
+  ],
+  transport: [
+    [
+      /transports?|ferroviaire|sncf|autorout|routi[èe]re?|a[ée]rien|a[ée]roport|mobilit[ée]|v[ée]hicules?|permis de conduire|taxis?|vtc/i,
+      7,
+    ],
+  ],
+  digital: [
+    [
+      /num[ée]rique|intelligence artificielle|internet|en ligne|plateformes?|r[ée]seaux sociaux|cyber|t[ée]l[ée]communication|fibre|donn[ée]es personnelles/i,
+      6,
+    ],
   ],
   ecology: [
     [/climat|[ée]nergie|environnement|[ée]colog/i, 6],
@@ -126,7 +139,11 @@ const RULES: Record<ThemeId, Rule[]> = {
 // Ordre de priorité en cas d'égalité de score.
 const PRIORITY: ThemeId[] = [
   "economy",
+  "health",
+  "housing",
   "social",
+  "transport",
+  "digital",
   "security",
   "agriculture",
   "ecology",

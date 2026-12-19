@@ -1,8 +1,7 @@
-import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { PATHS } from "../config";
-import { ensureDir, log, readJson, writeJson } from "../lib/io";
+import { ensureDir, log, readJson, sha256, writeJson } from "../lib/io";
 import { fetchSnapshot, listSnapshots, type Snapshot } from "./archive";
 
 /**
@@ -16,11 +15,9 @@ import { fetchSnapshot, listSnapshots, type Snapshot } from "./archive";
 const PREFIX = "melenchon2027.fr/programme2025/livre/";
 const PARTY_ID = "la-france-insoumise";
 const RAW_DIR = path.join(PATHS.raw, "programs", PARTY_ID);
-export const MEASURES_FILE = path.join(
-  PATHS.work,
-  "programs",
-  `${PARTY_ID}-measures.json`,
-);
+export const measuresFile = (partyId: string) =>
+  path.join(PATHS.work, "programs", `${partyId}-measures.json`);
+const MEASURES_FILE = measuresFile(PARTY_ID);
 
 export type Measure = {
   id: string;
@@ -70,7 +67,7 @@ const clean = (s: string) =>
  * Titre de section et mesures. Dans les pages, chaque mesure est un bloc
  * `<div class="mesure">` ou `<div class="mesure-cle">` (mesure phare).
  */
-export function parseSection(html: string): {
+function parseSection(html: string): {
   title: string;
   intro: string;
   measures: { text: string; key: boolean }[];
@@ -92,10 +89,11 @@ export function parseSection(html: string): {
   return { title, intro, measures };
 }
 
+const parseKey = (k: string) => k.slice(1).split("-s").map(Number);
 const SECTION_URL = /\/programme2025\/livre\/chapitre(\d+)\/s(\d+)\/?$/;
 const sortKeys = (a: string, b: string) => {
-  const [ac, as] = a.slice(1).split("-s").map(Number);
-  const [bc, bs] = b.slice(1).split("-s").map(Number);
+  const [ac, as] = parseKey(a);
+  const [bc, bs] = parseKey(b);
   return ac - bc || as - bs;
 };
 
@@ -126,7 +124,7 @@ async function downloadPages(): Promise<PageMeta[]> {
       key,
       sourceUrl: snap.original,
       archiveUrl,
-      sha256: crypto.createHash("sha256").update(html).digest("hex"),
+      sha256: sha256(html),
       measures: 0,
       title: "",
     });
@@ -134,7 +132,7 @@ async function downloadPages(): Promise<PageMeta[]> {
   return pages;
 }
 
-export async function fetchLfiProgram(offline = false): Promise<void> {
+async function fetchLfiProgram(offline = false): Promise<void> {
   ensureDir(RAW_DIR);
   const pages: PageMeta[] = offline
     ? readJson<{ pages: PageMeta[] }>(MEASURES_FILE, { pages: [] }).pages
@@ -153,7 +151,7 @@ export async function fetchLfiProgram(offline = false): Promise<void> {
       log("programs", `${page.key} : contenu principal introuvable, ignoré`);
       continue;
     }
-    const [chapter, section] = page.key.slice(1).split("-s").map(Number);
+    const [chapter, section] = parseKey(page.key);
     parsed.measures.forEach((m, i) =>
       measures.push({
         id: `lfi-c${chapter}-s${section}-${String(i + 1).padStart(2, "0")}`,

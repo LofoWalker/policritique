@@ -1,9 +1,4 @@
-import {
-  getParty,
-  getThemeShares,
-  getVoteTotals,
-  getVotesMeta,
-} from "@/lib/api";
+import { getParty, getScopedShares } from "@/lib/api";
 import { programAnalysis } from "@/lib/program";
 import { compareBrief } from "@/lib/brief";
 import { Panel } from "@/components/panel";
@@ -13,14 +8,11 @@ export default async function ProgramVsVotesPage({
   params,
 }: PageProps<"/political-party/[id]/program-vs-votes">) {
   const { id } = await params;
-  const party = await getParty(id);
-  const analysis = party ? programAnalysis(party.program) : "unpublished";
-  const [laws, all, totals, meta] = await Promise.all([
-    getThemeShares(id, "laws"),
-    getThemeShares(id, "all"),
-    getVoteTotals(id),
-    getVotesMeta(),
+  const [party, { shares, totals, meta }] = await Promise.all([
+    getParty(id),
+    getScopedShares(id),
   ]);
+  const analysis = programAnalysis(party!.program);
   return (
     <Panel
       title="Ce qu'il promet, ce qu'il vote"
@@ -28,10 +20,10 @@ export default async function ProgramVsVotesPage({
     >
       <CompareView
         partyId={id}
-        shares={{ laws, all }}
+        shares={shares}
         briefs={{
-          laws: compareBrief(laws, "laws", totals.laws, analysis),
-          all: compareBrief(all, "all", totals.all, analysis),
+          laws: compareBrief(shares.laws, "laws", totals.laws, analysis),
+          all: compareBrief(shares.all, "all", totals.all, analysis),
         }}
         totals={totals}
         meta={meta}

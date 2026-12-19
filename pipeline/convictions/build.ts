@@ -6,6 +6,7 @@ import {
   PARTY_IDS,
   PartyConvictionsFileSchema,
   type ConvictionRecord,
+  type PartyConvictionsFile,
 } from "./schema";
 import { deputyStatus, loadActors, sameName } from "./office";
 
@@ -42,6 +43,7 @@ export function buildConvictions(
   today = new Date().toISOString().slice(0, 10),
 ): void {
   const errors: string[] = [];
+  const parties: { partyId: string; data: PartyConvictionsFile }[] = [];
   for (const partyId of PARTY_IDS) {
     const file = path.join(CURATED, `${partyId}.json`);
     const parsed = PartyConvictionsFileSchema.safeParse(
@@ -68,16 +70,20 @@ export function buildConvictions(
           `${partyId}.json › ${r.id} : partyId « ${r.partyId} » ≠ fichier`,
         );
     }
+    parties.push({ partyId, data });
+  }
 
-    const actorIds = data.records.flatMap((r) =>
-      r.anActorId ? [r.anActorId] : [],
-    );
-    const actors = new Map(
-      (actorIds.length ? loadActors(actorIds) : []).map((a) => [a.id, a]),
-    );
+  const actorIds = parties.flatMap(({ data }) =>
+    data.records.flatMap((r) => (r.anActorId ? [r.anActorId] : [])),
+  );
+  const actors = new Map(
+    (actorIds.length ? loadActors(actorIds) : []).map((a) => [a.id, a]),
+  );
+
+  for (const { partyId, data } of parties) {
     const records: PublishedRecord[] = data.records
-      .map((r) => ({ ...r, reviewed: !r.verifiedBy.startsWith("[") }))
-      .map((r) => {
+      .map((record) => {
+        const r = { ...record, reviewed: !record.verifiedBy.startsWith("[") };
         if (!r.anActorId) {
           return {
             ...r,

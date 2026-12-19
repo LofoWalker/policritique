@@ -1,10 +1,9 @@
-import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { PATHS, SOURCES } from "./config";
-import { ensureDir, log, readJson, writeJson } from "./lib/io";
+import { ensureDir, log, readJson, sha256, writeJson } from "./lib/io";
 
-export type RawManifestEntry = {
+type RawManifestEntry = {
   url: string;
   etag: string | null;
   lastModified: string | null;
@@ -12,7 +11,7 @@ export type RawManifestEntry = {
   bytes: number;
   retrievedAt: string;
 };
-export type RawManifest = Record<string, RawManifestEntry>;
+type RawManifest = Record<string, RawManifestEntry>;
 
 const MANIFEST = path.join(PATHS.raw, "manifest.json");
 
@@ -28,49 +27,51 @@ export async function fetchSources(
   const manifest = readJson<RawManifest>(MANIFEST, {});
   let changed = false;
 
-  for (const source of Object.values(SOURCES)) {
-    const file = path.join(PATHS.raw, source.file);
-    const known = manifest[source.id];
+  await Promise.all(
+    Object.values(SOURCES).map(async (source) => {
+      const file = path.join(PATHS.raw, source.file);
+      const known = manifest[source.id];
 
-    if (!force && known && fs.existsSync(file)) {
-      const head = await fetch(source.url, { method: "HEAD" });
-      const etag = head.headers.get("etag");
-      const lastModified = head.headers.get("last-modified");
-      const same =
-        head.ok &&
-        ((etag && etag === known.etag) ||
-          (!etag && lastModified && lastModified === known.lastModified));
-      if (same) {
-        log("fetch", `${source.id} : inchangé, ignoré`);
-        continue;
+      if (!force && known && fs.existsSync(file)) {
+        const head = await fetch(source.url, { method: "HEAD" });
+        const etag = head.headers.get("etag");
+        const lastModified = head.headers.get("last-modified");
+        const same =
+          head.ok &&
+          ((etag && etag === known.etag) ||
+            (!etag && lastModified && lastModified === known.lastModified));
+        if (same) {
+          log("fetch", `${source.id} : inchangé, ignoré`);
+          return;
+        }
       }
-    }
 
-    log("fetch", `${source.id} : téléchargement…`);
-    const res = await fetch(source.url);
-    if (!res.ok) throw new Error(`${source.url} → HTTP ${res.status}`);
-    const buf = Buffer.from(await res.arrayBuffer());
-    const sha256 = crypto.createHash("sha256").update(buf).digest("hex");
+      log("fetch", `${source.id} : téléchargement…`);
+      const res = await fetch(source.url);
+      if (!res.ok) throw new Error(`${source.url} → HTTP ${res.status}`);
+      const buf = Buffer.from(await res.arrayBuffer());
+      const hash = sha256(buf);
 
-    if (known && known.sha256 === sha256 && fs.existsSync(file)) {
-      log("fetch", `${source.id} : contenu identique (empreinte inchangée)`);
-    } else {
-      fs.writeFileSync(file, buf);
-      changed = true;
-      log(
-        "fetch",
-        `${source.id} : ${(buf.length / 1e6).toFixed(1)} Mo enregistrés`,
-      );
-    }
-    manifest[source.id] = {
-      url: source.url,
-      etag: res.headers.get("etag"),
-      lastModified: res.headers.get("last-modified"),
-      sha256,
-      bytes: buf.length,
-      retrievedAt: new Date().toISOString(),
-    };
-  }
+      if (known && known.sha256 === hash && fs.existsSync(file)) {
+        log("fetch", `${source.id} : contenu identique (empreinte inchangée)`);
+      } else {
+        fs.writeFileSync(file, buf);
+        changed = true;
+        log(
+          "fetch",
+          `${source.id} : ${(buf.length / 1e6).toFixed(1)} Mo enregistrés`,
+        );
+      }
+      manifest[source.id] = {
+        url: source.url,
+        etag: res.headers.get("etag"),
+        lastModified: res.headers.get("last-modified"),
+        sha256: hash,
+        bytes: buf.length,
+        retrievedAt: new Date().toISOString(),
+      };
+    }),
+  );
 
   writeJson(MANIFEST, manifest);
   return { changed };

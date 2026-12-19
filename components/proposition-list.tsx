@@ -2,7 +2,12 @@
 
 import { useState } from "react";
 import type { Proposition, PropositionStatus } from "@/lib/types";
-import { CONFIDENCE_LABEL, STATUS_LABEL, STATUS_STYLE } from "@/lib/labels";
+import {
+  CONFIDENCE_LABEL,
+  STATUS_LABEL,
+  STATUS_STYLE,
+  badgeStyle,
+} from "@/lib/labels";
 import { PositionBadge, ResultLabel } from "@/components/vote-badges";
 
 const FILTERS: ("all" | PropositionStatus)[] = [
@@ -18,9 +23,11 @@ const PAGE = 12;
 
 export function PropositionList({
   propositions,
+  sectionIntros,
   themeColor,
 }: {
   propositions: Proposition[];
+  sectionIntros: Record<string, string>;
   themeColor: string;
 }) {
   // Tant que le rapprochement avec les votes n'est pas fait, on liste simplement
@@ -29,23 +36,29 @@ export function PropositionList({
   return matched ? (
     <PromisedVsVoted propositions={propositions} themeColor={themeColor} />
   ) : (
-    <MeasureList propositions={propositions} themeColor={themeColor} />
+    <MeasureList
+      propositions={propositions}
+      sectionIntros={sectionIntros}
+      themeColor={themeColor}
+    />
   );
 }
 
 /** Mesures du programme sur ce thème, avant rapprochement avec les votes. */
 function MeasureList({
   propositions,
+  sectionIntros,
   themeColor,
 }: {
   propositions: Proposition[];
+  sectionIntros: Record<string, string>;
   themeColor: string;
 }) {
   const [expanded, setExpanded] = useState(false);
   const shown = expanded ? propositions : propositions.slice(0, PAGE);
   return (
     <section className="flex flex-col gap-4">
-      <h2 className="flex items-center gap-3 font-display text-[26px] font-bold">
+      <h2 className="flex items-center gap-3 font-display text-[28px] font-medium">
         <span
           className="h-7 w-1.5 rounded-full"
           style={{ background: themeColor }}
@@ -62,7 +75,12 @@ function MeasureList({
       </p>
       <ul className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,420px),1fr))] gap-3">
         {shown.map((p) => (
-          <MeasureCard key={p.id} proposition={p} themeColor={themeColor} />
+          <MeasureCard
+            key={p.id}
+            proposition={p}
+            sectionIntro={p.detail && sectionIntros[p.detail.sectionKey]}
+            themeColor={themeColor}
+          />
         ))}
       </ul>
       {propositions.length > PAGE && (
@@ -70,7 +88,7 @@ function MeasureList({
           type="button"
           aria-expanded={expanded}
           onClick={() => setExpanded((v) => !v)}
-          className="min-h-11 cursor-pointer self-start rounded-[10px] border border-[#B5BCC9] bg-surface px-4 text-sm font-semibold text-ink"
+          className="min-h-11 cursor-pointer self-start rounded-[10px] border border-[#B5BCC9] bg-surface px-4 text-sm font-medium text-ink"
         >
           {expanded
             ? "Réduire"
@@ -87,9 +105,11 @@ function MeasureList({
  */
 function MeasureCard({
   proposition: p,
+  sectionIntro,
   themeColor,
 }: {
   proposition: Proposition;
+  sectionIntro?: string;
   themeColor: string;
 }) {
   const [open, setOpen] = useState(false);
@@ -100,7 +120,7 @@ function MeasureCard({
       style={{ borderTop: `4px solid ${themeColor}` }}
     >
       {p.isKey && (
-        <span className="self-start rounded-full bg-ink px-2.5 py-0.5 text-xs font-bold text-white">
+        <span className="self-start rounded-full bg-ink px-2.5 py-0.5 text-xs font-semibold text-white">
           Mesure phare
         </span>
       )}
@@ -113,7 +133,7 @@ function MeasureCard({
             aria-expanded={open}
             aria-controls={panelId}
             onClick={() => setOpen((v) => !v)}
-            className="min-h-11 cursor-pointer self-start rounded-[10px] border border-[#B5BCC9] bg-surface px-3.5 text-sm font-semibold text-ink"
+            className="min-h-11 cursor-pointer self-start rounded-[10px] border border-[#B5BCC9] bg-surface px-3.5 text-sm font-medium text-ink"
           >
             {open ? "Masquer le détail" : "Voir le détail"}
           </button>
@@ -127,9 +147,9 @@ function MeasureCard({
                 chapitre {p.detail.chapter}, section {p.detail.section} «{" "}
                 {p.detail.sectionTitle} ».
               </p>
-              {p.detail.sectionIntro && (
-                <blockquote className="border-l-2 border-line pl-3 italic">
-                  {p.detail.sectionIntro}
+              {sectionIntro && (
+                <blockquote className="border-l-2 border-line pl-3">
+                  {sectionIntro}
                 </blockquote>
               )}
               <blockquote
@@ -164,8 +184,8 @@ function PromisedVsVoted({
 
   return (
     <>
-      <section className="flex flex-wrap items-center gap-x-5 gap-y-3 rounded-xl border border-line bg-surface px-[18px] py-3.5">
-        <span className="text-sm font-semibold">Filtrer</span>
+      <section className="flex flex-wrap items-center gap-x-5 gap-y-3 rounded-xl border border-line bg-surface px-5 py-3.5">
+        <span className="text-sm font-medium">Filtrer</span>
         <div
           role="group"
           aria-label="Filtrer par statut"
@@ -177,7 +197,7 @@ function PromisedVsVoted({
               type="button"
               aria-pressed={filter === f}
               onClick={() => setFilter(f)}
-              className={`min-h-11 cursor-pointer rounded-full border px-4 text-sm font-semibold ${
+              className={`min-h-11 cursor-pointer rounded-full border px-4 text-sm font-medium ${
                 filter === f
                   ? "border-ink bg-ink text-white"
                   : "border-[#B5BCC9] bg-surface text-ink"
@@ -190,12 +210,12 @@ function PromisedVsVoted({
       </section>
 
       <section className="flex flex-col gap-4">
-        <h2 className="font-display text-[26px] font-bold">
+        <h2 className="font-display text-[28px] font-medium">
           Promis, puis voté
         </h2>
         <div className="overflow-x-auto">
           <div className="flex min-w-[760px] flex-col gap-3">
-            <div className="grid grid-cols-2 gap-5 px-1 text-[13px] font-semibold text-muted">
+            <div className="grid grid-cols-2 gap-5 px-1 text-[13px] font-medium text-muted">
               <span>Dans le programme</span>
               <span>Dans les votes</span>
             </div>
@@ -209,12 +229,8 @@ function PromisedVsVoted({
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <span
-                        className="rounded-full px-3 py-1 text-[13px] font-bold"
-                        style={{
-                          background: style.bg,
-                          color: style.fg,
-                          border: `1px ${style.border} ${style.fg}`,
-                        }}
+                        className="rounded-full px-3 py-1 text-[13px] font-semibold"
+                        style={badgeStyle(style)}
                       >
                         {STATUS_LABEL[p.status]}
                       </span>
